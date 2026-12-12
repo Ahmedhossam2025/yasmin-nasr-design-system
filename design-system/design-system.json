@@ -1,0 +1,420 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-22T18:30:55Z"
+ },
+ "title": "Yasmin Nasr — Design System",
+ "namespace": "YasminNasr",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Podcast",
+  "Brand",
+  "Templates"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "m",
+   "order": [
+    "logo-horizontal-gradient.png",
+    "logo-horizontal-lavender.png",
+    "logo-horizontal-reversed-offwhite.png",
+    "logo-horizontal-tagline-lavender.png",
+    "logo-stacked-gradient.png",
+    "logo-stacked-lavender.png",
+    "logo-stacked-reversed-offwhite.png",
+    "logo-stacked-tagline-lavender.png",
+    "symbol-phoenix-gradient.png",
+    "symbol-phoenix-offwhite.png"
+   ],
+   "files": {
+    "logo-horizontal-gradient.png": {
+     "name": "logo-horizontal-gradient.png",
+     "blob": "0249ab136856088e022e7e2fd3700404",
+     "size": 183956,
+     "type": "image/png"
+    },
+    "logo-horizontal-lavender.png": {
+     "name": "logo-horizontal-lavender.png",
+     "blob": "5c2268c8e135e299b7a33325596dacf0",
+     "size": 182142,
+     "type": "image/png"
+    },
+    "logo-horizontal-reversed-offwhite.png": {
+     "name": "logo-horizontal-reversed-offwhite.png",
+     "blob": "888e3878b460f813d29261cee40a5160",
+     "size": 158445,
+     "type": "image/png"
+    },
+    "logo-horizontal-tagline-lavender.png": {
+     "name": "logo-horizontal-tagline-lavender.png",
+     "blob": "ad457d4937912ff8fe391ef9fe714e8d",
+     "size": 169781,
+     "type": "image/png"
+    },
+    "logo-stacked-gradient.png": {
+     "name": "logo-stacked-gradient.png",
+     "blob": "1a21a9364f67883fff01f56b2359a0fc",
+     "size": 306521,
+     "type": "image/png"
+    },
+    "logo-stacked-lavender.png": {
+     "name": "logo-stacked-lavender.png",
+     "blob": "49c8a11c504caf659305d18f10b53a12",
+     "size": 304538,
+     "type": "image/png"
+    },
+    "logo-stacked-reversed-offwhite.png": {
+     "name": "logo-stacked-reversed-offwhite.png",
+     "blob": "12c0b6b05ae14f483a749501a2a74260",
+     "size": 268230,
+     "type": "image/png"
+    },
+    "logo-stacked-tagline-lavender.png": {
+     "name": "logo-stacked-tagline-lavender.png",
+     "blob": "61839418371a6fcc8be688b62f191ce5",
+     "size": 250377,
+     "type": "image/png"
+    },
+    "symbol-phoenix-gradient.png": {
+     "name": "symbol-phoenix-gradient.png",
+     "blob": "012137c4212734110fe1fce2d6162de0",
+     "size": 315145,
+     "type": "image/png"
+    },
+    "symbol-phoenix-offwhite.png": {
+     "name": "symbol-phoenix-offwhite.png",
+     "blob": "78d771129fba6f46480e989e5e55fcee",
+     "size": 278882,
+     "type": "image/png"
+    }
+   }
+  },
+  "Podcast": {
+   "name": "Podcast",
+   "tile": "m",
+   "order": [
+    "podcast-logo-karma-lavender.png",
+    "podcast-logo-karma-offwhite.png"
+   ],
+   "files": {
+    "podcast-logo-karma-lavender.png": {
+     "name": "podcast-logo-karma-lavender.png",
+     "blob": "4d05e8a7ece1b25124ae20890d5afb81",
+     "size": 239810,
+     "type": "image/png"
+    },
+    "podcast-logo-karma-offwhite.png": {
+     "name": "podcast-logo-karma-offwhite.png",
+     "blob": "1799721faa8df43f5d1a85bcc83181e4",
+     "size": 130085,
+     "type": "image/png"
+    }
+   }
+  },
+  "Brand": {
+   "name": "Brand",
+   "tile": "m",
+   "order": [
+    "frame-layout-gradient.png",
+    "yasmin-portrait-cutout-01.png"
+   ],
+   "files": {
+    "frame-layout-gradient.png": {
+     "name": "frame-layout-gradient.png",
+     "blob": "90264dc109932bf181270a8b893aa5a8",
+     "size": 27623,
+     "type": "image/png"
+    },
+    "yasmin-portrait-cutout-01.png": {
+     "name": "yasmin-portrait-cutout-01.png",
+     "blob": "ecf2a7d4797e6c3df718ec6ae2397762",
+     "size": 935110,
+     "type": "image/png"
+    }
+   }
+  },
+  "Templates": {
+   "name": "Templates",
+   "tile": "s",
+   "order": [
+    "ref-E01.jpg",
+    "ref-E01-EN.jpg",
+    "ref-S01.jpg",
+    "ref-S02.jpg",
+    "ref-S03.jpg",
+    "ref-S04.jpg",
+    "ref-E02.jpg",
+    "ref-E03.jpg",
+    "ref-E04.jpg",
+    "ref-P01-A.jpg",
+    "ref-P01-B.jpg",
+    "ref-P01-C.jpg",
+    "ref-P01-D.jpg",
+    "ref-P01-E.jpg",
+    "ref-P02.jpg",
+    "ref-O01.jpg",
+    "ref-O01-B.jpg",
+    "ref-O01-C.jpg",
+    "ref-O01-D.jpg",
+    "ref-O02.jpg",
+    "ref-C-01.jpg",
+    "ref-C-02.jpg",
+    "ref-C-03.jpg",
+    "ref-C-04.jpg",
+    "ref-C-05.jpg",
+    "ref-R01.jpg",
+    "ref-R02.jpg",
+    "ref-R03.jpg",
+    "ref-R04.jpg",
+    "ref-K01.jpg",
+    "ref-K02.jpg",
+    "ref-K03.jpg",
+    "ref-K05.jpg",
+    "ref-K06.jpg",
+    "ref-K07.jpg",
+    "ref-K08.jpg",
+    "ref-K09.jpg"
+   ],
+   "files": {
+    "ref-E01.jpg": {
+     "name": "ref-E01.jpg",
+     "blob": "5443e94ec42735dcf701efbf324c6145",
+     "size": 65540,
+     "type": "image/jpeg"
+    },
+    "ref-E01-EN.jpg": {
+     "name": "ref-E01-EN.jpg",
+     "blob": "e58b72a32b95fda114a63b6cb8dbfd65",
+     "size": 67187,
+     "type": "image/jpeg"
+    },
+    "ref-S01.jpg": {
+     "name": "ref-S01.jpg",
+     "blob": "7a2f4e6ab633d7437c1700ff7b94cb3f",
+     "size": 60434,
+     "type": "image/jpeg"
+    },
+    "ref-S02.jpg": {
+     "name": "ref-S02.jpg",
+     "blob": "5709be9df4ca368d83c26fff121a400b",
+     "size": 55590,
+     "type": "image/jpeg"
+    },
+    "ref-S03.jpg": {
+     "name": "ref-S03.jpg",
+     "blob": "1616c4fecaebdd23e6b8cc5738c5dc37",
+     "size": 69060,
+     "type": "image/jpeg"
+    },
+    "ref-S04.jpg": {
+     "name": "ref-S04.jpg",
+     "blob": "47a2cbc7964a231b4026360156434492",
+     "size": 49165,
+     "type": "image/jpeg"
+    },
+    "ref-E02.jpg": {
+     "name": "ref-E02.jpg",
+     "blob": "7c765850c94c1dec542601935cd3b12e",
+     "size": 64556,
+     "type": "image/jpeg"
+    },
+    "ref-E03.jpg": {
+     "name": "ref-E03.jpg",
+     "blob": "2b1889c1a98523f1e8a01fd9e6880b4f",
+     "size": 54465,
+     "type": "image/jpeg"
+    },
+    "ref-E04.jpg": {
+     "name": "ref-E04.jpg",
+     "blob": "272741ae0717ff907d9370ca96244fe9",
+     "size": 77528,
+     "type": "image/jpeg"
+    },
+    "ref-P01-A.jpg": {
+     "name": "ref-P01-A.jpg",
+     "blob": "02f0a977840d786fb8deac1def76fff5",
+     "size": 142985,
+     "type": "image/jpeg"
+    },
+    "ref-P01-B.jpg": {
+     "name": "ref-P01-B.jpg",
+     "blob": "e5eaf2f2b64fdc55a76413de8e46bea9",
+     "size": 173683,
+     "type": "image/jpeg"
+    },
+    "ref-P01-C.jpg": {
+     "name": "ref-P01-C.jpg",
+     "blob": "c937ad6c74b5751ea29b3520322d6c0f",
+     "size": 137105,
+     "type": "image/jpeg"
+    },
+    "ref-P01-D.jpg": {
+     "name": "ref-P01-D.jpg",
+     "blob": "e383f7b163a8f1fdef4bd3e1983ae428",
+     "size": 159242,
+     "type": "image/jpeg"
+    },
+    "ref-P01-E.jpg": {
+     "name": "ref-P01-E.jpg",
+     "blob": "50e820633d4c9d4c354726b866da2525",
+     "size": 130886,
+     "type": "image/jpeg"
+    },
+    "ref-P02.jpg": {
+     "name": "ref-P02.jpg",
+     "blob": "07f6d260c8f9bf8781ac29671b2f082f",
+     "size": 60567,
+     "type": "image/jpeg"
+    },
+    "ref-O01.jpg": {
+     "name": "ref-O01.jpg",
+     "blob": "9f8dcaba85a5370bb928be256ff5e6c2",
+     "size": 103597,
+     "type": "image/jpeg"
+    },
+    "ref-O01-B.jpg": {
+     "name": "ref-O01-B.jpg",
+     "blob": "fab8d64220a92791480650061394715d",
+     "size": 103392,
+     "type": "image/jpeg"
+    },
+    "ref-O01-C.jpg": {
+     "name": "ref-O01-C.jpg",
+     "blob": "09257dd2798d1cd42dc5226956c46cea",
+     "size": 103110,
+     "type": "image/jpeg"
+    },
+    "ref-O01-D.jpg": {
+     "name": "ref-O01-D.jpg",
+     "blob": "ee15d982ab169501db6c2f689baa4c64",
+     "size": 112229,
+     "type": "image/jpeg"
+    },
+    "ref-O02.jpg": {
+     "name": "ref-O02.jpg",
+     "blob": "5656c8ca59a8a4eadd1a9fee8186c7ce",
+     "size": 76815,
+     "type": "image/jpeg"
+    },
+    "ref-C-01.jpg": {
+     "name": "ref-C-01.jpg",
+     "blob": "1b0b63fe118ccc2facc46a980519a5aa",
+     "size": 55659,
+     "type": "image/jpeg"
+    },
+    "ref-C-02.jpg": {
+     "name": "ref-C-02.jpg",
+     "blob": "9cd2ae11dd1c80fef336a1b8ab53c049",
+     "size": 61054,
+     "type": "image/jpeg"
+    },
+    "ref-C-03.jpg": {
+     "name": "ref-C-03.jpg",
+     "blob": "8d35bc88411f2508a04be4f49b46550b",
+     "size": 69363,
+     "type": "image/jpeg"
+    },
+    "ref-C-04.jpg": {
+     "name": "ref-C-04.jpg",
+     "blob": "5e46b8b76c7b257cadca12e54125a002",
+     "size": 72104,
+     "type": "image/jpeg"
+    },
+    "ref-C-05.jpg": {
+     "name": "ref-C-05.jpg",
+     "blob": "6df9b425cf79181b974f00023014b9cc",
+     "size": 47372,
+     "type": "image/jpeg"
+    },
+    "ref-R01.jpg": {
+     "name": "ref-R01.jpg",
+     "blob": "bfdf1a2a5312665550f5a268fe1b79a5",
+     "size": 116069,
+     "type": "image/jpeg"
+    },
+    "ref-R02.jpg": {
+     "name": "ref-R02.jpg",
+     "blob": "502eebea9b3fad6c83e84e4e09db5b47",
+     "size": 99247,
+     "type": "image/jpeg"
+    },
+    "ref-R03.jpg": {
+     "name": "ref-R03.jpg",
+     "blob": "f59b19925a608748613f4fd07c487afc",
+     "size": 206037,
+     "type": "image/jpeg"
+    },
+    "ref-R04.jpg": {
+     "name": "ref-R04.jpg",
+     "blob": "09b6946cde377e090fb967b42b2466f8",
+     "size": 227816,
+     "type": "image/jpeg"
+    },
+    "ref-K01.jpg": {
+     "name": "ref-K01.jpg",
+     "blob": "505ec6438bd0a3ed9aa5520e10eb9541",
+     "size": 78564,
+     "type": "image/jpeg"
+    },
+    "ref-K02.jpg": {
+     "name": "ref-K02.jpg",
+     "blob": "daca9af6fc6a4035f04723a7bd8158cf",
+     "size": 104135,
+     "type": "image/jpeg"
+    },
+    "ref-K03.jpg": {
+     "name": "ref-K03.jpg",
+     "blob": "834b55431dd63ecf5402f3a44ee813e9",
+     "size": 84444,
+     "type": "image/jpeg"
+    },
+    "ref-K05.jpg": {
+     "name": "ref-K05.jpg",
+     "blob": "05c5f4ceb6294f15dcde0c1c2c62e145",
+     "size": 60166,
+     "type": "image/jpeg"
+    },
+    "ref-K06.jpg": {
+     "name": "ref-K06.jpg",
+     "blob": "60f5faf45adc4d91c04231de5e754755",
+     "size": 168719,
+     "type": "image/jpeg"
+    },
+    "ref-K07.jpg": {
+     "name": "ref-K07.jpg",
+     "blob": "0090ddeb4132ff8d161dce975001bbe7",
+     "size": 88951,
+     "type": "image/jpeg"
+    },
+    "ref-K08.jpg": {
+     "name": "ref-K08.jpg",
+     "blob": "f7a924265f780699a97df0aa389a7c04",
+     "size": 61991,
+     "type": "image/jpeg"
+    },
+    "ref-K09.jpg": {
+     "name": "ref-K09.jpg",
+     "blob": "7020294d0cfb703ada25400887f54fc5",
+     "size": 109568,
+     "type": "image/jpeg"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-11-22T18:30:55Z",
+  "via": "Claude (chat)",
+  "note": "Created from the approved social template system v1.0.0 (37 templates, tokens, logos, podcast kit)."
+ }
+}
