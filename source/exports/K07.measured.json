@@ -1,0 +1,99 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/podcast/K07.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "elements": [
+    {
+      "id": "cover-art",
+      "box": {
+        "x": 153,
+        "y": 260,
+        "w": 720,
+        "h": 720
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "episode-info",
+      "box": {
+        "x": 96,
+        "y": 1010,
+        "w": 834,
+        "h": 118.59
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحب مش إنك تنسي نفسك\nالحلقة 03",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "waveform",
+      "box": {
+        "x": 153,
+        "y": 1170,
+        "w": 720,
+        "h": 150
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "captions",
+      "box": {
+        "x": 96,
+        "y": 1340,
+        "w": 834,
+        "h": 74.8
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "إنتي تستاهلي حب ما يطلبش منك تختفي",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

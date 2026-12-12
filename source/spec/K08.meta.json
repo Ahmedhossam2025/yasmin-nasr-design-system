@@ -1,0 +1,69 @@
+{
+ "name": "YouTube Thumbnail",
+ "group": "Podcast · كرمة",
+ "purpose": "Full-episode thumbnail on YouTube — must read at 168×94",
+ "use_cases": [
+  "every full كرمة episode on YouTube"
+ ],
+ "type": "static",
+ "ground": "Muted Lavender + Soft Blush glow behind Yasmin",
+ "image": {
+  "role": "host",
+  "frame": {
+   "x": 40,
+   "y": 70,
+   "w": 520,
+   "h": 735
+  },
+  "treatment": "Yasmin cut-out, grayscale, contrast 1.05, on the LEFT, bleeding off the bottom",
+  "generation_prompt": "never generate — a frame or photo of Yasmin, background removed"
+ },
+ "elements": {
+  "glow": {
+   "kind": "background",
+   "status": "fixed"
+  },
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable"
+  },
+  "text-column": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "right column x 564–1224, vertically centred in 48–672"
+  },
+  "show-logo": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "250×154 at the top of the column"
+  },
+  "episode-number": {
+   "kind": "label",
+   "style": "Off-White pill, Tajawal Bold 28 plum-deep",
+   "status": "fixed",
+   "required": true
+  },
+  "title": {
+   "kind": "text",
+   "style": "Lyon Black 100 / 1.12 off-white, #79689C under-bars",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 24,
+   "note": "≤ 3 words per line"
+  }
+ },
+ "fixed": [
+  "photo left / text right",
+  "show logo + episode pill + barred title",
+  "bottom-right corner empty (duration stamp)"
+ ],
+ "adaptable": [
+  "title",
+  "episode number",
+  "portrait/frame"
+ ],
+ "optional": []
+}

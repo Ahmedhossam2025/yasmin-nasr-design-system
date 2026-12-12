@@ -1,0 +1,93 @@
+{
+ "name": "Episode Details",
+ "group": "Podcast · كرمة",
+ "purpose": "What the episode is about: number, title, one-line description, 3 topics, where/how long/when",
+ "use_cases": [
+  "episode launch post (2nd slide or standalone)",
+  "YouTube community post image"
+ ],
+ "type": "static",
+ "ground": "Off-White → lavender mist; Muted Lavender header 1080×400 with rounded bottom corners",
+ "image": null,
+ "elements": {
+  "header": {
+   "kind": "background",
+   "status": "fixed"
+  },
+  "show-logo": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "370×228 centred at y 100"
+  },
+  "episode-number": {
+   "kind": "label",
+   "style": "Off-White pill straddling the header edge, Tajawal Bold 30 plum-deep, soft shadow",
+   "status": "fixed",
+   "required": true
+  },
+  "content-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "right-aligned, w 888, top 488"
+  },
+  "title": {
+   "kind": "text",
+   "style": "Lyon Medium 80 plum",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 40
+  },
+  "description": {
+   "kind": "text",
+   "style": "Tajawal 36 / 1.65 lavender-deep",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 3,
+   "max_chars": 110
+  },
+  "topics-label": {
+   "kind": "label",
+   "style": "ar-label",
+   "status": "fixed"
+  },
+  "topics": {
+   "kind": "text",
+   "style": "Tajawal Medium 36 / 1.6 plum, 14px blush dot per row",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 4,
+   "max_chars": 38,
+   "note": "3–4 topics, one line each"
+  },
+  "details-chips": {
+   "kind": "shape",
+   "status": "adaptable",
+   "required": true,
+   "note": "row at y 1120: '#79689C' YouTube chip (off-white text + play-screen icon) first, then off-white chips with line icons: duration, date"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true,
+   "note": "175×56 bottom-left — ties the podcast to Yasmin's brand"
+  }
+ },
+ "fixed": [
+  "lavender header + show logo",
+  "pill on the header edge",
+  "title → description → topics → chips",
+  "Yasmin Nasr logo bottom-left"
+ ],
+ "adaptable": [
+  "all copy",
+  "3–4 topics",
+  "chips"
+ ],
+ "optional": [
+  "date chip"
+ ]
+}

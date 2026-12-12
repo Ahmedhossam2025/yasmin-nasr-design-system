@@ -1,0 +1,149 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/P01-B.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "photo",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1440
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "text-scrim",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1440
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "story-block",
+      "box": {
+        "x": 96,
+        "y": 904.41,
+        "w": 888,
+        "h": 295.59
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "من رحلتي\n\nالتعافي بيبدأ من جوّه…\nمش من اللي حواليّا.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "series-label",
+      "box": {
+        "x": 840.11,
+        "y": 904.41,
+        "w": 143.89,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "من رحلتي",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "story",
+      "box": {
+        "x": 96,
+        "y": 962.41,
+        "w": 888,
+        "h": 237.59
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "التعافي بيبدأ من جوّه…\nمش من اللي حواليّا.",
+      "font_family": "Lyon",
+      "font_size": 88,
+      "font_weight": "500",
+      "line_height": "118.8px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 347,
+        "y": 972,
+        "w": 634,
+        "h": 236
+      }
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

@@ -1,0 +1,95 @@
+{
+ "name": "Testimonial",
+ "group": "Story & proof",
+ "purpose": "A client's words about her change, with one concrete result and a discreet identity",
+ "use_cases": [
+  "client testimonials",
+  "program results",
+  "social proof before launches"
+ ],
+ "type": "static",
+ "language_variants": [
+  "ar (built)",
+  "en (LTR mirror)"
+ ],
+ "ground": "Lavender shade #79689C flat, full bleed — all text off-white",
+ "image": null,
+ "elements": {
+  "series-label": {
+   "kind": "label",
+   "style": "ar-label in off-white + blush dot",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 20
+  },
+  "quote-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "right-aligned, w 888, top 360"
+  },
+  "testimonial": {
+   "kind": "text",
+   "style": "Lyon Regular 64 / 1.55, off-white",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 5,
+   "max_chars": 140,
+   "note": "the client's own words, lightly edited only for length; no quote marks needed"
+  },
+  "result-pill": {
+   "kind": "label",
+   "style": "blush-tint #F6DEDD pill; 'النتيجة:' Tajawal Bold 30 + result Tajawal Medium 30, plum-deep",
+   "status": "optional",
+   "max_chars": 36,
+   "note": "48px below the testimonial; one concrete change, in her words"
+  },
+  "client": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "row at top 968: initials circle (start side) + 28px + name/context"
+  },
+  "initials": {
+   "kind": "portrait",
+   "style": "112px circle, Soft Blush fill, Lyon Medium 44 plum-deep",
+   "status": "fixed",
+   "required": true,
+   "note": "initials by default for privacy; a client photo only with written consent"
+  },
+  "client-name": {
+   "kind": "text",
+   "style": "Lyon Medium 44 / 1.3, off-white",
+   "status": "adaptable",
+   "required": true,
+   "max_chars": 20,
+   "note": "first name + initial, or anonymous by request"
+  },
+  "client-context": {
+   "kind": "text",
+   "style": "Tajawal Medium 28, off-white",
+   "status": "optional",
+   "max_chars": 32
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-reversed-offwhite.png",
+   "status": "fixed",
+   "required": true
+  }
+ },
+ "fixed": [
+  "#79689C ground, off-white text",
+  "testimonial → result pill → client row",
+  "blush initials circle",
+  "reversed logo"
+ ],
+ "adaptable": [
+  "testimonial 3-5 lines",
+  "result",
+  "name/context"
+ ],
+ "optional": [
+  "result pill",
+  "client context",
+  "client photo instead of initials (consent only)"
+ ]
+}

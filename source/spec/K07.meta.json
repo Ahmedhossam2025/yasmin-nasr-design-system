@@ -1,0 +1,52 @@
+{
+ "name": "Audiogram (9:16)",
+ "group": "Podcast · كرمة",
+ "type": "frame",
+ "purpose": "Audio-only clips (for audio platforms later): cover art, episode, waveform, captions",
+ "use_cases": [
+  "audio snippets when the podcast reaches Spotify/Apple"
+ ],
+ "ground": "Muted Lavender → #9A8ABF",
+ "image": null,
+ "elements": {
+  "cover-art": {
+   "kind": "logo",
+   "file": "exports/K01.png",
+   "status": "fixed",
+   "required": true,
+   "note": "K01 at 720×720, radius 40, (153,260), shadow"
+  },
+  "episode-info": {
+   "kind": "text",
+   "style": "title Lyon Medium 52 off-white + 'الحلقة NN' off-white pill",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 1,
+   "max_chars": 28
+  },
+  "waveform": {
+   "kind": "shape",
+   "status": "adaptable",
+   "required": true,
+   "note": "40 rounded bars 10px wide across x 153–873, y 1170–1320; played part Soft Blush, rest off-white 90%; animate with the audio"
+  },
+  "captions": {
+   "kind": "text",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 40,
+   "note": "R04 caption style at 44px: off-white on #79689C blocks"
+  }
+ },
+ "fixed": [
+  "cover art on top",
+  "waveform",
+  "caption style"
+ ],
+ "adaptable": [
+  "episode info",
+  "captions"
+ ],
+ "optional": []
+}

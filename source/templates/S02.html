@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>S02 · Journaling Prompt — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* ground: off-white melting into a lavender mist at the bottom */
+  body{background:linear-gradient(180deg,#F1F2F2 0%,#F1F2F2 35%,#E4DEF0 100%)}
+  .series{right:var(--m)}
+  /* oversized question mark: graphic anchor at the end side (left in RTL) */
+  .qmark{position:absolute;left:80px;top:136px;font-family:"Lyon";font-weight:300;font-size:520px;
+    line-height:1;color:var(--blush);opacity:.9}
+  .question{position:absolute;right:var(--m);top:376px;width:744px;text-align:right}
+  .question .ar-h1{}
+  /* answer space: an empty, quiet field waiting for her words */
+  .space{position:absolute;left:var(--m);right:var(--m);top:800px;height:384px;border-radius:40px;
+    background:rgba(255,255,255,.55);padding:48px 64px;display:flex;flex-direction:column;justify-content:space-between;text-align:right}
+  .space .ar-label{color:var(--lavender-deep)}
+  .space .ar-caption{}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="qmark" data-el="qmark" lang="ar">؟</div>
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="ar ar-label" lang="ar">اسألي نفسك</span>
+  </div>
+
+  <div class="question" data-el="question-block">
+    <p class="ar ar-h1 balance" data-el="question" data-ink data-sample lang="ar">إمتى آخر مرة قلتي «لأ» من غير ما تحسّي بالذنب؟</p>
+  </div>
+
+  <div class="space" data-el="answer-space">
+    <span class="ar ar-label" data-el="space-label" lang="ar">مساحتك</span>
+    <span class="ar ar-caption" data-el="space-hint" data-sample lang="ar">اكتبي إجابتك في دفترك، أو شاركيها معايا في التعليقات.</span>
+  </div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-gradient.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

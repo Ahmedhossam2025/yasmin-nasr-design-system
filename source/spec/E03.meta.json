@@ -1,0 +1,82 @@
+{
+ "name": "The Old Story → The New Story",
+ "group": "Educational",
+ "purpose": "Show a mindset shift: the limiting belief below, the rewritten story above — space and hierarchy carry the change",
+ "use_cases": [
+  "rewiring inner narratives",
+  "before/after beliefs",
+  "reframes"
+ ],
+ "type": "static",
+ "language_variants": [
+  "ar (built)",
+  "en (centred, unchanged)"
+ ],
+ "ground": "vertical gradient: lavender mist #E4DEF0 bottom → #ECEAF2 40% → offwhite #F1F2F2 70%+ (light at the top = the new story)",
+ "image": null,
+ "elements": {
+  "series-label": {
+   "kind": "label",
+   "style": "ar-label + blush dot, centred",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 24
+  },
+  "new-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "centred; stack (new → 128px space → old) centred in y 200–1216"
+  },
+  "new-label": {
+   "kind": "label",
+   "style": "ar-label",
+   "status": "fixed",
+   "required": true
+  },
+  "new-story": {
+   "kind": "text",
+   "style": "ar-h1 centred, max width 840",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 45
+  },
+  "old-block": {
+   "kind": "shape",
+   "status": "fixed"
+  },
+  "old-label": {
+   "kind": "label",
+   "style": "ar-label",
+   "status": "fixed",
+   "required": true
+  },
+  "old-story": {
+   "kind": "text",
+   "style": "ar-h2 at Lyon Light 300, centred, max width 760",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 50,
+   "note": "quieter than the new story: lighter weight and smaller size, never struck through"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true
+  }
+ },
+ "fixed": [
+  "new story on top, old below (hierarchy = the new story wins)",
+  "128px of space between them, nothing in it",
+  "gradient light-at-top",
+  "logo"
+ ],
+ "adaptable": [
+  "both stories 1-2 lines"
+ ],
+ "optional": [
+  "series label"
+ ]
+}

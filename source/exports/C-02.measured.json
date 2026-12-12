@@ -1,0 +1,215 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/C-02.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "runner",
+      "box": {
+        "x": 842.73,
+        "y": 96,
+        "w": 141.27,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "3 علامات",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "step-number",
+      "box": {
+        "x": 861,
+        "y": 150,
+        "w": 135,
+        "h": 300
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "1",
+      "font_family": "Lyon",
+      "font_size": 300,
+      "font_weight": "900",
+      "line_height": "300px",
+      "letter_spacing": "normal",
+      "color": "rgb(236, 188, 186)",
+      "font_loaded": true
+    },
+    {
+      "id": "content-block",
+      "box": {
+        "x": 96,
+        "y": 500,
+        "w": 888,
+        "h": 473.59
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "بتقولي «آه» وإنتي عايزة تقولي «لأ»\n\nبتوافقي عشان محدش يزعل، حتى لو ده على حساب وقتك وطاقتك وراحتك. ومع الوقت بتحسّي إنك مش موجودة.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "point-title",
+      "box": {
+        "x": 96,
+        "y": 500,
+        "w": 888,
+        "h": 237.59
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "بتقولي «آه» وإنتي عايزة تقولي «لأ»",
+      "font_family": "Lyon",
+      "font_size": 88,
+      "font_weight": "500",
+      "line_height": "118.8px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 501,
+        "y": 519,
+        "w": 480,
+        "h": 227
+      }
+    },
+    {
+      "id": "point-body",
+      "box": {
+        "x": 96,
+        "y": 769.59,
+        "w": 888,
+        "h": 204
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "بتوافقي عشان محدش يزعل، حتى لو ده على حساب وقتك وطاقتك وراحتك. ومع الوقت بتحسّي إنك مش موجودة.",
+      "font_family": "Tajawal",
+      "font_size": 40,
+      "font_weight": "400",
+      "line_height": "68px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 96,
+        "y": 1288,
+        "w": 175,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "nav",
+      "box": {
+        "x": 829.16,
+        "y": 1288,
+        "w": 154.84,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "02 / 05",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "counter",
+      "box": {
+        "x": 829.16,
+        "y": 1301,
+        "w": 82.84,
+        "h": 30
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "02 / 05",
+      "font_family": "Tajawal",
+      "font_size": 26,
+      "font_weight": "500",
+      "line_height": "26px",
+      "letter_spacing": "1.04px",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "swipe-arrow",
+      "box": {
+        "x": 928,
+        "y": 1288,
+        "w": 56,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

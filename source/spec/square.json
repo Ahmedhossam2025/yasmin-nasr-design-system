@@ -1,0 +1,482 @@
+{
+  "brand": "Yasmin Nasr",
+  "system": "social-template-system · podcast cover art (square 3000)",
+  "version": "1.0.0",
+  "status": "approved",
+  "updated": "2026-11-22",
+  "sources": {
+    "confirmed": [
+      "Palette #A696C8 / #ECBCBA / #F1F2F2 and 30/10/60 usage (brand guidelines v1.0)",
+      "Logo files supplied: horizontal, stacked, symbol, reversed, gradient",
+      "Logo min 160px wide, clear space 0.5x logo height",
+      "AA contrast; no white text on blush",
+      "Fonts: Lyon Arabic Display (headlines/subheads) + Tajawal (body) for AR and EN (user, 2026-11-22)",
+      "One language per post: Arabic-only or English-only (user)",
+      "Sign as Yasmin Nasr (user)"
+    ],
+    "proposed": [
+      "Plum ink #3D3352",
+      "Lavender-deep #6E5F94 for labels",
+      "96px margins",
+      "12-col grid",
+      "Logo bottom-centre, not mirrored",
+      "Type scale"
+    ]
+  },
+  "grid": {
+    "columns": 12,
+    "gutter": 24,
+    "column_width": 52,
+    "baseline": 8
+  },
+  "spacing": {
+    "unit": 8,
+    "scale": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      56,
+      64,
+      96,
+      128
+    ]
+  },
+  "colors": [
+    {
+      "name": "offwhite",
+      "hex": "#F1F2F2",
+      "role": "canvas ground (60%)",
+      "confirmed": true
+    },
+    {
+      "name": "lavender",
+      "hex": "#A696C8",
+      "role": "brand colour (30%): shapes, rules, logo, large fields; never text on off-white (2.4:1)",
+      "confirmed": true
+    },
+    {
+      "name": "blush",
+      "hex": "#ECBCBA",
+      "role": "accent (10%): feeling/highlight fields, dots; never white text on it",
+      "confirmed": true
+    },
+    {
+      "name": "plum",
+      "hex": "#3D3352",
+      "role": "TEXT INK ONLY on light grounds (10.4:1 on off-white). Never a ground, panel, button or overlay (user rule 2026-11-22).",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-deep",
+      "hex": "#6E5F94",
+      "role": "labels and secondary text on off-white (5.0:1)",
+      "confirmed": false
+    },
+    {
+      "name": "plum-deep",
+      "hex": "#2F2742",
+      "role": "TEXT INK ONLY on Muted Lavender grounds/buttons (5.25:1). Never a fill.",
+      "confirmed": false
+    },
+    {
+      "name": "bar-lavender",
+      "hex": "#79689C",
+      "role": "= lavender-shade: highlight bars in the house-frame style AND full backgrounds (with off-white text)",
+      "confirmed": true
+    },
+    {
+      "name": "studio-grey",
+      "hex": "#CACACA",
+      "role": "top of the portrait-hero gradient (sampled from Yasmin's posts)",
+      "confirmed": true
+    },
+    {
+      "name": "lavender-tint",
+      "hex": "#CBC4DD",
+      "role": "lavender 50% into off-white — soft fields",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-mist",
+      "hex": "#E4DEF0",
+      "role": "lavender 25% — gradient ends, quiet grounds",
+      "confirmed": false
+    },
+    {
+      "name": "blush-tint",
+      "hex": "#F6DEDD",
+      "role": "blush 50% — pills, soft highlights",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-shade",
+      "hex": "#79689C",
+      "role": "full-background colour (also the house-frame bars). On it ALL text is Off-White #F1F2F2 (4.38:1 — keep text ≥ 26px and Medium weight or heavier); accents in Soft Blush.",
+      "confirmed": true
+    }
+  ],
+  "typography": {
+    "fonts": [
+      {
+        "family": "Lyon Arabic Display",
+        "css_family": "Lyon",
+        "files": [
+          "fonts/COMM_-_Lyon_Arabic_Display_Light.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Regular.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Medium.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Bold.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Black.otf"
+        ],
+        "language": [
+          "ar",
+          "en"
+        ],
+        "use": "headlines, subheads, quotes",
+        "confirmed": true
+      },
+      {
+        "family": "Tajawal",
+        "files": [
+          "fonts/Tajawal-Light.ttf",
+          "fonts/Tajawal-Regular.ttf",
+          "fonts/Tajawal-Medium.ttf",
+          "fonts/Tajawal-Bold.ttf"
+        ],
+        "language": [
+          "ar",
+          "en"
+        ],
+        "use": "body, labels, captions",
+        "confirmed": true
+      }
+    ],
+    "styles": [
+      {
+        "name": "ar-display",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 104,
+        "line_height": 1.35,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-h1",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 88,
+        "line_height": 1.35,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-h2",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 400,
+        "size": 56,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-body",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 40,
+        "line_height": 1.7,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-label",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 500,
+        "size": 30,
+        "line_height": 1.4,
+        "letter_spacing": 0,
+        "color": "lavender-deep (plum on blush)"
+      },
+      {
+        "name": "ar-caption",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 28,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "lavender-deep"
+      },
+      {
+        "name": "en-display",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 96,
+        "line_height": 1.1,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-h1",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 80,
+        "line_height": 1.12,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-h2",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 400,
+        "size": 50,
+        "line_height": 1.3,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-body",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 36,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-label",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 500,
+        "size": 26,
+        "line_height": 1.3,
+        "letter_spacing": "0.12em",
+        "transform": "uppercase",
+        "color": "lavender-deep"
+      },
+      {
+        "name": "en-caption",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 26,
+        "line_height": 1.4,
+        "letter_spacing": 0,
+        "color": "lavender-deep"
+      }
+    ]
+  },
+  "logo": {
+    "files": [
+      {
+        "file": "brand/logo-horizontal-gradient.png",
+        "use_on": [
+          "offwhite",
+          "blush-free light grounds"
+        ],
+        "default": true
+      },
+      {
+        "file": "brand/logo-horizontal-lavender.png",
+        "use_on": [
+          "offwhite",
+          "photo with light overlay"
+        ]
+      },
+      {
+        "file": "brand/logo-horizontal-reversed-offwhite.png",
+        "use_on": [
+          "plum",
+          "lavender",
+          "dark photo overlay"
+        ]
+      },
+      {
+        "file": "brand/logo-stacked-gradient.png",
+        "use_on": [
+          "covers and closing slides on offwhite"
+        ]
+      },
+      {
+        "file": "brand/logo-stacked-reversed-offwhite.png",
+        "use_on": [
+          "covers/closing on plum or lavender"
+        ]
+      },
+      {
+        "file": "brand/symbol-phoenix-gradient.png",
+        "use_on": [
+          "large background watermark at low opacity; hero symbol"
+        ]
+      }
+    ],
+    "primary_position": {
+      "x": 440,
+      "y": 1280,
+      "w": 200,
+      "h": 64
+    },
+    "mirrors_in_rtl": false,
+    "clear_space": {
+      "rule": "0.5 x logo height",
+      "px": 32
+    },
+    "min_width": 160
+  },
+  "language": {
+    "mode": "single-language per post: arabic-only (RTL) or english-only (LTR mirror)",
+    "numerals": "tbd",
+    "rules": [
+      "Arabic letter-spacing 0",
+      "no isolated last word",
+      "Arabic samples in warm Egyptian colloquial, matching the brand plan's Pain Language Grid"
+    ]
+  },
+  "color_rule": "Grounds, panels, cards, buttons and overlays use only Muted Lavender #A696C8, Soft Blush #ECBCBA, Soft Off-White #F1F2F2 and their tints (plus #79689C bars / #CACACA grey from Yasmin's own house frame). Plum and Plum-Deep are text ink only. When the full background is #79689C, every text element is Off-White #F1F2F2 (user rule 2026-11-22).",
+  "brand_handles": {
+    "instagram": "@coachyasminnasr"
+  },
+  "canvas": {
+    "width": 3000,
+    "height": 3000,
+    "unit": "px",
+    "origin": "top-left",
+    "margins": {
+      "top": 240,
+      "right": 240,
+      "bottom": 240,
+      "left": 240
+    },
+    "safe_zone": {
+      "x": 240,
+      "y": 240,
+      "w": 2520,
+      "h": 2520
+    },
+    "crop_bands": {},
+    "notes": "Shown as small as 55px in apps: the show logo must read at that size. Spotify/Apple may round corners — keep essentials ≥ 240px from edges."
+  },
+  "navigation": {
+    "static_posts": "none"
+  },
+  "templates": [
+    {
+      "name": "Podcast Cover Art (كرمة)",
+      "group": "Podcast · كرمة",
+      "purpose": "The show artwork for YouTube (channel/playlist) now and audio platforms later — must read at 55px",
+      "use_cases": [
+        "YouTube playlist/channel art (crop to need)",
+        "Spotify / Apple / Anghami show cover later"
+      ],
+      "type": "static",
+      "ground": "Muted Lavender #A696C8 + Soft Blush radial glow behind Yasmin",
+      "image": {
+        "role": "humanises — the host",
+        "frame": {
+          "x": 820,
+          "y": 1560,
+          "w": 1360,
+          "h": 1922
+        },
+        "treatment": "Yasmin cut-out, grayscale, bleeds off the bottom edge",
+        "generation_prompt": "never generate — supplied photo of Yasmin"
+      },
+      "fixed": [
+        "lavender ground + blush glow",
+        "show logo top, off-white, 74% of width",
+        "host pill"
+      ],
+      "adaptable": [
+        "portrait"
+      ],
+      "optional": [],
+      "id": "K01",
+      "elements": [
+        {
+          "id": "glow",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 3000,
+            "h": 3000
+          },
+          "status": "fixed",
+          "note": "2400px circle at (300,1250): blush 85% → 45% at 40% → 0 at 68%; clipped by the canvas",
+          "required": false
+        },
+        {
+          "id": "show-logo",
+          "kind": "logo",
+          "box": {
+            "x": 390,
+            "y": 300,
+            "w": 2220,
+            "h": 1366
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "2220×1366 at (390,300) — the hero; never redraw or recolour",
+          "file": "brand/podcast-logo-karma-offwhite.png"
+        },
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 3000,
+            "h": 3000
+          },
+          "status": "adaptable",
+          "note": "(820,1560) 1360×1922 inside a canvas-size clip; bleeds off the bottom",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "host",
+          "kind": "label",
+          "box": {
+            "x": 240,
+            "y": 2570,
+            "w": 2520,
+            "h": 172.8
+          },
+          "style": "Off-White pill, Tajawal Bold 96 plum-deep, centred at y 2570",
+          "status": "fixed",
+          "required": true,
+          "note": "'مع ياسمين نصر'"
+        }
+      ],
+      "files": {
+        "html": "templates/podcast/K01.html",
+        "png": "exports/K01.png",
+        "annotated": "exports/K01.annotated.png",
+        "prompt": "prompts/K01.md"
+      }
+    }
+  ],
+  "podcast": {
+    "name": "كرمة بودكاست",
+    "logos": [
+      "brand/podcast-logo-karma-lavender.png",
+      "brand/podcast-logo-karma-offwhite.png"
+    ],
+    "platforms_now": [
+      "YouTube"
+    ],
+    "format": "video podcast; audio platforms later",
+    "host": "Yasmin Nasr (solo)"
+  }
+}

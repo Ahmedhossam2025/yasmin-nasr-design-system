@@ -1,0 +1,155 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/S01.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "phoenix-watermark",
+      "box": {
+        "x": 201,
+        "y": 168,
+        "w": 678,
+        "h": 1060
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "series-label",
+      "box": {
+        "x": 472.3,
+        "y": 96,
+        "w": 135.39,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "فلسفتي",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "statement-block",
+      "box": {
+        "x": 96,
+        "y": 248,
+        "w": 888,
+        "h": 968
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الخزي وسيلة دفاع،\nمش حكم إلهي.\n\nوالذنب ممكن يتحوّل لنمو، لما نبصّ له برحمة.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "statement",
+      "box": {
+        "x": 213.91,
+        "y": 533.61,
+        "w": 652.19,
+        "h": 280.78
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الخزي وسيلة دفاع،\nمش حكم إلهي.",
+      "font_family": "Lyon",
+      "font_size": 104,
+      "font_weight": "500",
+      "line_height": "140.4px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 218,
+        "y": 560,
+        "w": 642,
+        "h": 265
+      }
+    },
+    {
+      "id": "support-line",
+      "box": {
+        "x": 178.94,
+        "y": 862.39,
+        "w": 722.13,
+        "h": 68
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "والذنب ممكن يتحوّل لنمو، لما نبصّ له برحمة.",
+      "font_family": "Tajawal",
+      "font_size": 40,
+      "font_weight": "400",
+      "line_height": "68px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true,
+      "ink": {
+        "x": 182,
+        "y": 873,
+        "w": 716,
+        "h": 37
+      }
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

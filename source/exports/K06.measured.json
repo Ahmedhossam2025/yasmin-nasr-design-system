@@ -1,0 +1,99 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/podcast/K06.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "elements": [
+    {
+      "id": "video-frame",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1920
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "frame-shade",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1920
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "podcast-badge",
+      "box": {
+        "x": 96,
+        "y": 240,
+        "w": 409.19,
+        "h": 131
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "الحلقة 03",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "hook",
+      "box": {
+        "x": 96,
+        "y": 1080,
+        "w": 834,
+        "h": 265.19
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "إنتي مش أنانية\nلما تختاري نفسك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

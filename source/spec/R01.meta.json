@@ -1,0 +1,60 @@
+{
+ "group": "Reels",
+ "type": "static",
+ "ground": "vertical gradient studio grey #CACACA → #C4C2C8 → #A7A1B2 → Muted Lavender #A696C8",
+ "image": {
+  "role": "humanises — Yasmin as host",
+  "treatment": "Yasmin cut-out, grayscale, contained & top-anchored, mask opaque to 48% → transparent at 70%",
+  "generation_prompt": "never generate — supplied photo of Yasmin, background removed",
+  "frame": {
+   "x": 63,
+   "y": 304,
+   "w": 900,
+   "h": 1272
+  }
+ },
+ "name": "Reel Cover (9:16)",
+ "purpose": "The Reel's cover frame: Yasmin + a short hook, designed so the 3:4 grid crop (y 240–1680) still works and nothing sits under Instagram's UI",
+ "use_cases": [
+  "every Reel by Yasmin"
+ ],
+ "elements": {
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable",
+   "note": "(63,304) 900×1272; centred on the hook axis x 513"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-stacked-reversed-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "stacked off-white 150×119 at (96,272) — inside the grid crop"
+  },
+  "hook-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "x 96–930, top 1124"
+  },
+  "hook": {
+   "kind": "text",
+   "style": "Lyon Black 124 / 1.14 off-white, #79689C under-bars",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 24
+  }
+ },
+ "fixed": [
+  "gradient",
+  "cut-out photo",
+  "stacked logo top-left inside the grid crop",
+  "barred hook inside the safe zone"
+ ],
+ "adaptable": [
+  "photo",
+  "hook"
+ ],
+ "optional": [],
+ "vertical_balance": "photo-top → hook-ink-bottom block centred in the safe band (equal gaps ±10px); photo and hook share one centre axis"
+}

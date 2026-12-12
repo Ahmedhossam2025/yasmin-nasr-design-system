@@ -1,0 +1,171 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/C-05.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "closing-block",
+      "box": {
+        "x": 96,
+        "y": 248,
+        "w": 888,
+        "h": 944
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو البوست ده لمسك، احفظيه… وابعتيه لحد محتاج يسمعه.\n\nاحفظي البوست\nشاركيه\n\n@coachyasminnasr",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 390,
+        "y": 379.5,
+        "w": 300,
+        "h": 237
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "closing-line",
+      "box": {
+        "x": 140,
+        "y": 688.5,
+        "w": 800,
+        "h": 168
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو البوست ده لمسك، احفظيه… وابعتيه لحد محتاج يسمعه.",
+      "font_family": "Lyon",
+      "font_size": 56,
+      "font_weight": "400",
+      "line_height": "84px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 260,
+        "y": 707,
+        "w": 561,
+        "h": 146
+      }
+    },
+    {
+      "id": "cta-pills",
+      "box": {
+        "x": 300.72,
+        "y": 904.5,
+        "w": 478.56,
+        "h": 80
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "احفظي البوست\nشاركيه",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "handle",
+      "box": {
+        "x": 417.86,
+        "y": 1024.5,
+        "w": 244.3,
+        "h": 36
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "@coachyasminnasr",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "nav",
+      "box": {
+        "x": 900.56,
+        "y": 1288,
+        "w": 83.44,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "05 / 05",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "counter",
+      "box": {
+        "x": 900.56,
+        "y": 1301,
+        "w": 83.44,
+        "h": 30
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "05 / 05",
+      "font_family": "Tajawal",
+      "font_size": 26,
+      "font_weight": "500",
+      "line_height": "26px",
+      "letter_spacing": "1.04px",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

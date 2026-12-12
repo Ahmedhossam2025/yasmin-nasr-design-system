@@ -1,0 +1,83 @@
+{
+ "name": "Guide / Program",
+ "group": "Offers & invitations",
+ "purpose": "Promote a free guide (lead magnet) or the 3-month program: a cover mockup built from brand parts, the promise, one CTA",
+ "use_cases": [
+  "free guide '5 Hidden Blocks'",
+  "3-month program launch (cover → program name)",
+  "workbooks, journals"
+ ],
+ "type": "static",
+ "language_variants": [
+  "ar (built)",
+  "en (LTR mirror; cover text left-aligned)"
+ ],
+ "ground": "offwhite with a blush stage panel 1080x800 at top (bottom corners radius 80)",
+ "image": null,
+ "elements": {
+  "blush-stage": {
+   "kind": "background",
+   "status": "fixed"
+  },
+  "series-label": {
+   "kind": "label",
+   "style": "ar-label in plum + offwhite dot",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 20
+  },
+  "guide-cover": {
+   "kind": "shape",
+   "status": "adaptable",
+   "required": true,
+   "note": "live book mockup in box (300,148) 480x600, rotated -3°: off-white page block offset 14px left / 12px down with fine page lines on the left and bottom edges; lavender cover 452x576 radius 6/18/18/6, gradient 160° #BCB0DA→#A696C8→#9384B9, shadow 18 26 44 lavender-deep 30%; 26px shaded spine on the right; white sheen 115° 28%→0 at 40%; off-white phoenix ghost at 22% bleeding off the cover's left. Cover content centred: off-white pill tag (Tajawal Bold 22 plum-deep), 56px, title Lyon Medium 62/1.25 plum-deep (2-3 lines), 24px, sub Tajawal Medium 26 plum-deep, author 'ياسمين نصر' Lyon 28 plum-deep 80% at the bottom."
+  },
+  "copy-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "centred, top 840"
+  },
+  "headline": {
+   "kind": "text",
+   "style": "Lyon Medium 80 / 1.35 plum, centred",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 32,
+   "note": "the promise / hook"
+  },
+  "subtitle": {
+   "kind": "text",
+   "style": "Tajawal Medium 36 / 1.5 lavender-deep, centred",
+   "status": "optional",
+   "max_lines": 1,
+   "max_chars": 45
+  },
+  "cta-button": {
+   "kind": "shape",
+   "status": "fixed",
+   "required": true,
+   "note": "Muted Lavender pill 720x104 centred at y 1140; Tajawal Bold 38 plum-deep + off-white ←"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true
+  }
+ },
+ "fixed": [
+  "blush stage + tilted plum cover",
+  "centred promise → CTA",
+  "logo bottom-centre"
+ ],
+ "adaptable": [
+  "cover title/tag",
+  "headline",
+  "CTA wording"
+ ],
+ "optional": [
+  "subtitle",
+  "real cover image of the product instead of the live mockup (same box, same tilt)"
+ ]
+}

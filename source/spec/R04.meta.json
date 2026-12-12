@@ -1,0 +1,47 @@
+{
+ "name": "Captions + Lower Third",
+ "group": "Reels",
+ "type": "overlay",
+ "purpose": "Name strip for the first seconds + the caption style for the whole talking video",
+ "use_cases": [
+  "talking-head Reels",
+  "podcast clips"
+ ],
+ "ground": "transparent (video underneath)",
+ "exports": {
+  "transparent": "exports/overlays/R04-overlay-transparent.png"
+ },
+ "elements": {
+  "video-frame": {
+   "kind": "image",
+   "status": "adaptable",
+   "note": "PREVIEW ONLY"
+  },
+  "lower-third": {
+   "kind": "shape",
+   "status": "fixed",
+   "required": true,
+   "note": "Off-White pill at (96,1036), padding 14/36/14/18, shadow; gradient phoenix 64×100 + 'ياسمين نصر' Lyon Medium 42 plum + 'كوتش تفكير حسّي' Tajawal Medium 26 lavender-deep. Left side on purpose: Instagram's buttons cover the right at this height. Show 0–4 s, fade in/out 300 ms."
+  },
+  "captions": {
+   "kind": "text",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 40,
+   "note": "centred on x 513, top 1250: Tajawal Bold 54/1.75 Off-White on #79689C blocks (radius 14, padding 6/20/2, per line); the word being spoken on a Soft Blush chip with plum-deep text. Max 2 lines, ~6–8 words per screen."
+  }
+ },
+ "fixed": [
+  "caption position y 1250–1480",
+  "#79689C blocks + off-white text",
+  "blush active word",
+  "lower third left"
+ ],
+ "adaptable": [
+  "caption text"
+ ],
+ "optional": [
+  "active-word highlight"
+ ]
+}

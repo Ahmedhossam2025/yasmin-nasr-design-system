@@ -1,0 +1,193 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/O01-D.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "photo",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1440
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "house-frame",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1440
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "kicker",
+      "box": {
+        "x": 96,
+        "y": 544,
+        "w": 888,
+        "h": 62
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ماستر كلاس مجاني · أونلاين",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title-block",
+      "box": {
+        "x": 96,
+        "y": 616,
+        "w": 888,
+        "h": 372.69
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "استرجعي قوّتك\nوقيمتك\n\nساعة مع ياسمين تفهمي فيها ليه بتنسي نفسك في علاقاتك، وإزاي ترجعي لها خطوة بخطوة.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title",
+      "box": {
+        "x": 96,
+        "y": 616,
+        "w": 888,
+        "h": 237.09
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "استرجعي قوّتك\nوقيمتك",
+      "font_family": "Lyon",
+      "font_size": 104,
+      "font_weight": "900",
+      "line_height": "118.56px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true,
+      "ink": {
+        "x": 244,
+        "y": 624,
+        "w": 592,
+        "h": 231
+      }
+    },
+    {
+      "id": "subtitle",
+      "box": {
+        "x": 140,
+        "y": 877.09,
+        "w": 800,
+        "h": 111.59
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ساعة مع ياسمين تفهمي فيها ليه بتنسي نفسك في علاقاتك، وإزاي ترجعي لها خطوة بخطوة.",
+      "font_family": "Tajawal",
+      "font_size": 36,
+      "font_weight": "500",
+      "line_height": "55.8px",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    },
+    {
+      "id": "details-chips",
+      "box": {
+        "x": 96,
+        "y": 1040,
+        "w": 888,
+        "h": 72
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الخميس 4 ديسمبر\n8 مساءً\nعلى زووم",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "cta-button",
+      "box": {
+        "x": 160,
+        "y": 1180,
+        "w": 760,
+        "h": 112
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "احجزي مكانك مجانًا\n←",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

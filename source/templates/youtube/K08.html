@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>K08 · YouTube Thumbnail — كرمة بودكاست — Yasmin Nasr</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+  @font-face{font-family:"Lyon";src:url("../../fonts/COMM_-_Lyon_Arabic_Display_Black.otf");font-weight:900}
+  html,body{width:1280px;height:720px}
+  body{background:var(--lavender)}
+  .bleed{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden}
+  .glow{position:absolute;left:-160px;top:40px;width:900px;height:900px;border-radius:50%;
+    background:radial-gradient(circle,rgba(236,188,186,.9) 0%,rgba(236,188,186,.45) 42%,rgba(236,188,186,0) 70%)}
+  /* Yasmin on the end side (left in RTL), bleeding off the bottom */
+  .photo{position:absolute;left:40px;top:70px;width:520px;height:735px}
+  .photo img{width:100%;height:100%;object-fit:contain;object-position:50% 0;display:block;filter:grayscale(1) contrast(1.05)}
+  /* text column on the start side (right) */
+  .col{position:absolute;right:56px;top:48px;bottom:48px;width:660px;text-align:right;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  .show{width:250px;height:154px;margin-inline-start:0;display:block;margin-right:0}
+  .show img{width:100%;height:100%;display:block}
+  .ep{display:inline-block;margin-top:24px;background:var(--offwhite);color:var(--plum-deep);border-radius:999px;padding:8px 24px 4px;
+    font-family:"Tajawal";font-weight:700;font-size:28px;line-height:1.4}
+  .hl{margin-top:14px;font-family:"Lyon";font-weight:900;font-size:100px;line-height:1.12;color:var(--offwhite)}
+  .hl span{background:linear-gradient(to bottom,transparent 58%,#79689C 58%,#79689C 88%,transparent 88%);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 16px}
+</style>
+</head>
+<body data-canvas="1280x720">
+  <div class="bleed" data-el="glow"><div class="glow"></div></div>
+  <div class="bleed" data-el="photo" data-sample><div class="photo"><img src="../../brand/yasmin-portrait-cutout-01.png" alt="Yasmin Nasr"></div></div>
+  <div class="col" data-el="text-column">
+    <div class="show" data-el="show-logo"><img src="../../brand/podcast-logo-karma-offwhite.png" alt="كرمة بودكاست"></div>
+    <span class="ep ar" data-el="episode-number" lang="ar" data-sample>الحلقة 03</span>
+    <p class="hl ar" data-el="title" data-ink data-sample lang="ar"><span>الحب مش إنك</span><br><span>تنسي نفسك</span></p>
+  </div>
+</body>
+</html>

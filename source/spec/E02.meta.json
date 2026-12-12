@@ -1,0 +1,88 @@
+{
+ "name": "Concept Explainer",
+ "group": "Educational",
+ "purpose": "Define one concept simply, then list its signs or key points — a dictionary entry with warmth",
+ "use_cases": [
+  "codependency, shame vs guilt, masculine/feminine energy, somatic thinking",
+  "definitions",
+  "'what does X mean'"
+ ],
+ "type": "static",
+ "language_variants": [
+  "ar (built)",
+  "en (LTR mirror: left-aligned, numbers on the left)"
+ ],
+ "ground": "split: Muted Lavender band 0–584 full-bleed / offwhite below",
+ "image": null,
+ "elements": {
+  "plum-band": {
+   "kind": "background",
+   "status": "fixed",
+   "note": "full-bleed Muted Lavender #A696C8, height 584"
+  },
+  "series-label": {
+   "kind": "label",
+   "style": "ar-label in plum-deep + offwhite dot",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 20
+  },
+  "term": {
+   "kind": "text",
+   "style": "ar-display in plum-deep",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 28,
+   "note": "bottom-anchored in the band: last baseline sits 72px above the band edge; 2 lines grow upward"
+  },
+  "body-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "right-aligned, w 888, top 664"
+  },
+  "definition": {
+   "kind": "text",
+   "style": "ar-body",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 3,
+   "max_chars": 120
+  },
+  "points-label": {
+   "kind": "label",
+   "style": "ar-label",
+   "status": "optional",
+   "max_chars": 20
+  },
+  "points": {
+   "kind": "text",
+   "style": "ar-body rows; numerals Lyon Medium 44 lavender-deep, Western digits",
+   "status": "adaptable",
+   "max_lines": 4,
+   "max_chars": 40,
+   "note": "3-4 one-line points, 8px between rows; gap 48 before label, 16 after"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true
+  }
+ },
+ "fixed": [
+  "plum band height 584",
+  "term bottom-anchored in band in plum-deep",
+  "definition → label → numbered points order",
+  "logo"
+ ],
+ "adaptable": [
+  "term 1-2 lines",
+  "definition 2-3 lines",
+  "3-4 points"
+ ],
+ "optional": [
+  "points (definition-only post)",
+  "points label"
+ ]
+}

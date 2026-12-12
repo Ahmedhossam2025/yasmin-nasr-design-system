@@ -1,0 +1,21 @@
+/* Carousel navigation — identical on every slide */
+.nav{position:absolute;right:96px;top:1288px;height:56px;display:flex;align-items:center;gap:16px;direction:ltr}
+.nav .count{font-family:"Tajawal";font-weight:500;font-size:26px;line-height:1;letter-spacing:.04em;padding-top:4px}
+.nav .arrow{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.nav .arrow svg{width:28px;height:28px;display:block}
+/* light grounds */
+.nav.on-light .count{color:var(--lavender-deep)}
+.nav.on-light .arrow{background:var(--lavender);color:var(--plum-deep)}
+/* dark grounds */
+.nav.on-dark .count{color:var(--plum-deep)}
+.nav.on-dark .arrow{background:var(--offwhite);color:var(--plum-deep)}
+/* running header on inner slides */
+.runner{position:absolute;right:96px;top:96px;display:flex;align-items:center;gap:16px}
+.runner .dot{width:14px;height:14px;border-radius:50%;background:var(--blush)}
+/* inner slides anchor to a fixed top so numbers/headlines line up on swipe */
+.anchor{position:absolute;right:96px;top:216px;width:888px;text-align:right}
+.logo-sm{position:absolute;left:96px;top:1288px;width:175px;height:56px}
+.logo-sm img{width:100%;height:100%;display:block}
+/* #79689C grounds: everything off-white */
+.nav.on-shade .count{color:var(--offwhite)}
+.nav.on-shade .arrow{background:var(--offwhite);color:var(--lavender-shade)}

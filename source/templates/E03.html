@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>E03 · The Old Story → The New Story — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* ground: light at the top (the new story), lavender mist at the bottom (where we rose from) */
+  body{background:linear-gradient(0deg,#E4DEF0 0%,#ECEAF2 40%,#F1F2F2 70%)}
+  .series{right:50%;transform:translateX(50%)}
+  .stack{position:absolute;left:var(--m);right:var(--m);top:200px;bottom:224px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .new .ar-h1{margin-top:16px;max-width:840px}
+  .old{margin-top:128px}
+  .old .ar-label{}
+  .old .ar-h2{margin-top:16px;font-weight:300;max-width:760px}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="ar ar-label" lang="ar">أعيدي كتابة قصتك</span>
+  </div>
+
+  <div class="stack">
+    <div class="new" data-el="new-block">
+      <span class="ar ar-label" data-el="new-label" lang="ar">القصة الجديدة</span>
+      <p class="ar ar-h1 balance" data-el="new-story" data-ink data-sample lang="ar">احتياجاتي مهمة، وكلمة «لأ» بتحميني.</p>
+    </div>
+    <div class="old" data-el="old-block">
+      <span class="ar ar-label" data-el="old-label" lang="ar">القصة القديمة</span>
+      <p class="ar ar-h2 balance" data-el="old-story" data-ink data-sample lang="ar">لو قلت «لأ» هبقى أنانية ومحدش هيحبني.</p>
+    </div>
+  </div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-gradient.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

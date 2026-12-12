@@ -1,0 +1,50 @@
+{
+ "name": "Episode Clip Hook (9:16)",
+ "group": "Podcast · كرمة",
+ "type": "frame+overlay",
+ "purpose": "First frame / first 3 s of a vertical clip cut from the episode: podcast badge + hook",
+ "use_cases": [
+  "every vertical clip from a كرمة episode"
+ ],
+ "ground": "the clip itself + lavender shade from 45% down",
+ "exports": {
+  "transparent": "exports/overlays/K06-overlay-transparent.png"
+ },
+ "elements": {
+  "video-frame": {
+   "kind": "image",
+   "status": "adaptable",
+   "note": "PREVIEW — the clip's frame"
+  },
+  "frame-shade": {
+   "kind": "background",
+   "status": "fixed",
+   "note": "lavender 0% at 45% → 55% at 70% → 85% at bottom"
+  },
+  "podcast-badge": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "#79689C capsule top-left at (96,240): off-white show logo 180×111 + off-white 'الحلقة NN' pill; never over the face"
+  },
+  "hook": {
+   "kind": "text",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 26,
+   "note": "centred on x 513, top 1080: line blocks — first #79689C with off-white Lyon Black 92, key line Off-White with plum-deep"
+  }
+ },
+ "fixed": [
+  "badge top-left on #79689C capsule",
+  "hook blocks inside the Reels safe zone",
+  "lavender shade at the bottom"
+ ],
+ "adaptable": [
+  "hook",
+  "clip"
+ ],
+ "optional": []
+}

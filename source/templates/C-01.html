@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>C01 · Cover — Yasmin Nasr carousel</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="carousel.css">
+<style>
+  @font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Black.otf");font-weight:900}
+  body{background:var(--lavender-shade);color:var(--offwhite)}
+  .wings{position:absolute;left:0;top:0;width:1080px;height:1440px;overflow:hidden}
+  .wings img{position:absolute;left:-260px;top:700px;width:1000px;height:1565px;opacity:.09}
+  .series{right:96px}
+  .series .dot{background:var(--blush)}
+  .series .ar-label{color:var(--offwhite)}
+  .hook{position:absolute;right:96px;top:360px;width:888px;text-align:right}
+  .hook .hl{font-family:"Lyon";font-weight:900;font-size:120px;line-height:1.2}
+  .hook .hl span{background:linear-gradient(to bottom,transparent 90%,#ECBCBA 90%,#ECBCBA 97%,transparent 97%);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 16px}
+  .hook .sub{margin-top:40px;font-family:"Tajawal";font-weight:500;font-size:38px;line-height:1.55;color:var(--offwhite);max-width:720px}
+</style>
+</head>
+<body data-canvas="1080x1440">
+  <div class="series" data-el="series-label"><span class="dot"></span><span class="ar ar-label" lang="ar">ما وراء الكلام</span></div>
+  <div class="hook" data-el="hook-block">
+    <p class="hl ar" data-el="hook" data-ink data-sample lang="ar"><span>3 علامات</span><br>إنك بتحبي<br>على حساب نفسك</p>
+    <p class="sub ar balance" data-el="hook-sub" data-sample lang="ar">ولو شفتي نفسك فيهم… ده مش عيب، ده بداية.</p>
+  </div>
+  <div class="logo-sm" data-el="logo"><img src="../brand/logo-horizontal-reversed-offwhite.png" alt="Yasmin Nasr"></div>
+  <div class="nav on-shade" data-el="nav">
+    <span class="count" data-el="counter">01 / 05</span>
+    <span class="arrow" data-el="swipe-arrow"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14h18M16 7l7 7-7 7"/></svg></span>
+  </div>
+</body>
+</html>

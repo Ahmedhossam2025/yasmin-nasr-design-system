@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>O01-D · Masterclass Invitation — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  @font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Black.otf");font-weight:900}
+  body{background:#C9C9C9}
+  .photo{position:absolute;left:0;top:0;width:1080px;height:1440px;overflow:hidden}
+  .photo img{position:absolute;object-fit:contain;object-position:50% 0;filter:grayscale(1)}
+  .frame{position:absolute;left:0;top:0;width:1080px;height:1440px}
+  .frame img{width:100%;height:100%;display:block}
+  .kicker span{display:inline-block;background:var(--offwhite);color:var(--plum-deep);border-radius:999px;
+    padding:12px 32px 8px;font-family:"Tajawal";font-weight:700;font-size:30px;line-height:1.4}
+  .hl{font-family:"Lyon";font-weight:900;color:var(--offwhite)}
+  .hl span{background:linear-gradient(to bottom,transparent 58%,#79689C 58%,#79689C 86%,transparent 86%);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 20px}
+  .ico{width:44px;height:44px;display:block}
+  .ico svg{width:100%;height:100%;display:block}
+  /* D · centred, title + subtitle, inline icon chips, plum button */
+  .photo img{left:250px;top:72px;width:580px;height:820px;
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 48%,transparent 68%);mask-image:linear-gradient(to bottom,#000 0%,#000 48%,transparent 68%)}
+  .kicker{position:absolute;left:var(--m);right:var(--m);top:544px;text-align:center}
+  .title{position:absolute;left:var(--m);right:var(--m);top:616px;text-align:center}
+  .hl{font-size:104px;line-height:1.14}
+  .subtitle{margin:24px auto 0;max-width:800px;font-family:"Tajawal";font-weight:500;font-size:36px;line-height:1.55;color:var(--plum-deep)}
+  .chips{position:absolute;left:var(--m);right:var(--m);top:1040px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+  .chip{display:inline-flex;align-items:center;gap:12px;height:72px;padding:0 24px;border-radius:999px;background:var(--offwhite);color:var(--lavender-deep)}
+  .chip .ico{width:34px;height:34px}
+  .chip .t{font-family:"Tajawal";font-weight:500;font-size:30px;line-height:1;padding-top:5px;color:var(--plum)}
+  .cta{position:absolute;left:160px;right:160px;top:1180px;height:112px;border-radius:999px;background:var(--offwhite);
+    display:flex;align-items:center;justify-content:center;gap:20px;color:var(--plum-deep);box-shadow:0 0 0 6px rgba(236,188,186,.75)}
+  .cta .t{font-family:"Tajawal";font-weight:700;font-size:40px;line-height:1;padding-top:6px}
+  .cta .arr{font-family:"Tajawal";font-weight:700;font-size:44px;line-height:1;color:var(--lavender-deep)}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="photo" data-el="photo" data-sample><img src="../brand/yasmin-portrait-cutout-01.png" alt="Yasmin Nasr"></div>
+
+  <div class="frame" data-el="house-frame"><img src="../brand/frame-layout-gradient.png" alt=""></div>
+
+  <div class="kicker" data-el="kicker"><span class="ar" lang="ar" data-sample>ماستر كلاس مجاني · أونلاين</span></div>
+
+  <div class="title" data-el="title-block">
+    <p class="hl ar" data-el="title" data-ink data-sample lang="ar"><span>استرجعي قوّتك</span><br><span>وقيمتك</span></p>
+    <p class="subtitle ar balance" data-el="subtitle" data-sample lang="ar">ساعة مع ياسمين تفهمي فيها ليه بتنسي نفسك في علاقاتك، وإزاي ترجعي لها خطوة بخطوة.</p>
+  </div>
+
+  <div class="chips" data-el="details-chips" data-sample>
+    <span class="chip"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="31" rx="7"/><path d="M7 19h34M16 6v8M32 6v8"/><circle cx="17" cy="28" r="1.6" fill="currentColor"/><circle cx="24" cy="28" r="1.6" fill="currentColor"/><circle cx="31" cy="28" r="1.6" fill="currentColor"/></svg></span><span class="ar t" lang="ar">الخميس 4 ديسمبر</span></span>
+    <span class="chip"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="17"/><path d="M24 14v10l7 5"/></svg></span><span class="ar t" lang="ar">8 مساءً</span></span>
+    <span class="chip"><span class="ico"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="13" width="27" height="22" rx="6"/><path d="M32 21l11-6v18l-11-6z"/></svg></span><span class="ar t" lang="ar">على زووم</span></span>
+  </div>
+
+  <div class="cta" data-el="cta-button" data-sample><span class="ar t" lang="ar">احجزي مكانك مجانًا</span><span class="arr">←</span></div>
+
+</body>
+</html>

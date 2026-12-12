@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>E01-EN · What We Say / What We Feel — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .series{left:var(--m)}
+  /* vertical flow: say → descent → feel */
+  .flow{position:absolute;top:248px;bottom:224px;left:var(--m);right:var(--m);
+    display:flex;flex-direction:column;align-items:stretch;justify-content:center}
+  .say{text-align:left}
+  .say .ar-label{display:block}
+  .say .en-display{margin-top:24px}
+  /* what we really feel */
+  .feel{margin-top:96px;background:var(--blush);border-radius:40px;padding:56px 64px 64px;text-align:left}
+  .feel .en-label{color:var(--plum);display:block}
+  .feel .en-h2{margin-top:24px}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="en-label" lang="en">Beneath the words</span>
+  </div>
+
+  <div class="flow">
+  <div class="say" data-el="say-block">
+    <span class="en-label" data-el="say-label" lang="en">What we say</span>
+    <p class="en-display balance" data-el="say-text" data-ink data-sample lang="en">“I’m scared to be alone.”</p>
+  </div>
+
+  <div class="feel" data-el="feel-card">
+    <span class="en-label" data-el="feel-label" lang="en">What we really feel</span>
+    <p class="en-h2 balance" data-el="feel-text" data-ink data-sample lang="en">If I’m alone, I’m not worthy of love. I don’t even know if I can enjoy my own company.</p>
+  </div>
+  </div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-gradient.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

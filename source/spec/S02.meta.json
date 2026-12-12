@@ -1,0 +1,13 @@
+{"name":"Journaling Prompt","group":"Statements & reflection","purpose":"Ask one reflective question and leave visible, quiet space for the answer","use_cases":["weekly journaling ritual","self-reflection questions","comment prompts"],"type":"static","language_variants":["ar (built)","en (LTR mirror: ? mark moves to right side, text left-aligned)"],"ground":"gradient: #F1F2F2 0–35% → lavender mist #E4DEF0 100% (vertical)","image":null,
+"elements":{
+"qmark":{"kind":"shape","style":"Lyon Light 520, blush 90%","status":"fixed","note":"oversized Arabic question mark at the end side (left in RTL), decorative; may sit inside the outer margin"},
+"series-label":{"kind":"label","style":"ar-label + blush dot","status":"fixed","required":true,"max_chars":20},
+"question-block":{"kind":"shape","status":"fixed","note":"right-aligned, width 744 (10 cols), top 376"},
+"question":{"kind":"text","style":"ar-h1","status":"adaptable","required":true,"max_lines":3,"max_chars":60},
+"answer-space":{"kind":"shape","status":"fixed","note":"white 55% field, radius 40, 888x384 at y 800; deliberately empty — no lines"},
+"space-label":{"kind":"label","style":"ar-label","status":"fixed","required":true,"max_chars":12},
+"space-hint":{"kind":"text","style":"ar-caption","status":"adaptable","max_lines":2,"max_chars":70},
+"logo":{"kind":"logo","file":"brand/logo-horizontal-gradient.png","status":"fixed","required":true}},
+"fixed":["lavender-mist gradient ground","blush ؟ graphic","empty answer field","logo"],
+"adaptable":["question 2-3 lines","hint text"],
+"optional":["space-hint"]}

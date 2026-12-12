@@ -1,0 +1,14 @@
+{"name":"Yasmin's Words","group":"Statements & reflection","purpose":"A personal sentence from Yasmin, signed with her face and name — her own voice","use_cases":["Yasmin's lessons and sayings","story fragments","faith-infused reflections"],"type":"static","language_variants":["ar (built)","en (LTR mirror: « → “ graphic top-left, signature row left-aligned, portrait on the left)"],"ground":"gradient: blush #ECBCBA 0% → #EFC9C8 55% → offwhite #F1F2F2 92% (vertical) so the logo sits on off-white","image":{"role":"humanises — Yasmin's portrait","frame":{"x":840,"y":976,"w":144,"h":144},"focal":"face centred in circle, eyes at ~40% from top","treatment":"full colour, circular crop, 3px solid offwhite ring when real photo is placed (dashed lavender = placeholder only)","generation_prompt":"never generate — use a supplied photo of Yasmin"},
+"elements":{
+"quote-mark":{"kind":"shape","style":"Lyon Regular 340, white 70%","status":"fixed","note":"opening Arabic guillemet « (renders as » in RTL) as soft graphic above the quote, start side"},
+"series-label":{"kind":"label","style":"ar-label in plum + offwhite dot","status":"fixed","required":true,"max_chars":20},
+"quote-block":{"kind":"shape","status":"fixed"},
+"quote":{"kind":"text","style":"ar-h1 at weight 400 (Lyon Regular 88/1.35)","status":"adaptable","required":true,"max_lines":4,"max_chars":80},
+"signature":{"kind":"shape","status":"fixed","note":"row: portrait (start) + 32px + name/role, right-aligned at y 976"},
+"portrait":{"kind":"portrait","status":"optional","note":"144px circle; if no photo supplied, remove portrait and keep name/role"},
+"name":{"kind":"text","style":"Lyon Medium 44/1.3 plum","status":"fixed","required":true},
+"role":{"kind":"text","style":"ar-caption in plum","status":"adaptable","max_chars":30,"note":"default: كوتش تفكير حسّي (approved Arabic for Somatic Thinking Coach)"},
+"logo":{"kind":"logo","file":"brand/logo-horizontal-gradient.png","status":"fixed","required":true}},
+"fixed":["blush→offwhite gradient","white « graphic","quote right-aligned under it","signature row","logo on the off-white end"],
+"adaptable":["quote 2-4 lines","role line"],
+"optional":["portrait","series label"]}

@@ -1,0 +1,11 @@
+{"name":"Affirmation","group":"Statements & reflection","purpose":"A short first-person affirmation to repeat, held in a halo of light — calm, ritual, rising","use_cases":["weekly affirmations","ritual close","faith re-anchoring"],"type":"static","language_variants":["ar (built)","en (centred, unchanged; en-display 96)"],"ground":"gradient 45°: blush #ECBCBA (bottom-left) → #D9B6CC 45% → lavender #A696C8 (top-right)","image":null,
+"elements":{
+"halo":{"kind":"background","status":"fixed","note":"900px circle centred at (540,720): radial off-white 92% → 75% at 45% → 0 at 70%; text must sit inside its bright core"},
+"series-label":{"kind":"label","style":"ar-label in plum + offwhite dot, centred","status":"fixed","required":true,"max_chars":20},
+"affirmation-block":{"kind":"shape","status":"fixed","note":"centred both ways in y 248–1216"},
+"affirmation":{"kind":"text","style":"ar-display centred, max width 720","status":"adaptable","required":true,"max_lines":3,"max_chars":36,"note":"first person, present tense, starts with أنا where natural"},
+"breath-cue":{"kind":"text","style":"ar-caption in plum, centred","status":"optional","max_lines":1,"max_chars":40},
+"logo":{"kind":"logo","file":"brand/logo-horizontal-reversed-offwhite.png","status":"fixed","required":true}},
+"fixed":["45° blush→lavender gradient","off-white halo centred","centred type","reversed off-white logo"],
+"adaptable":["affirmation 2-3 lines"],
+"optional":["breath cue","series label"]}

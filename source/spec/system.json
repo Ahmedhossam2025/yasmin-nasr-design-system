@@ -1,0 +1,4959 @@
+{
+  "brand": "Yasmin Nasr",
+  "system": "social-template-system",
+  "version": "1.0.0",
+  "status": "approved",
+  "updated": "2026-11-22",
+  "sources": {
+    "confirmed": [
+      "Palette #A696C8 / #ECBCBA / #F1F2F2 and 30/10/60 usage (brand guidelines v1.0)",
+      "Logo files supplied: horizontal, stacked, symbol, reversed, gradient",
+      "Logo min 160px wide, clear space 0.5x logo height",
+      "AA contrast; no white text on blush",
+      "Fonts: Lyon Arabic Display (headlines/subheads) + Tajawal (body) for AR and EN (user, 2026-11-22)",
+      "One language per post: Arabic-only or English-only (user)",
+      "Sign as Yasmin Nasr (user)"
+    ],
+    "proposed": [
+      "Plum ink #3D3352",
+      "Lavender-deep #6E5F94 for labels",
+      "96px margins",
+      "12-col grid",
+      "Logo bottom-centre, not mirrored",
+      "Type scale"
+    ]
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "unit": "px",
+    "origin": "top-left",
+    "margins": {
+      "top": 96,
+      "right": 96,
+      "bottom": 96,
+      "left": 96
+    },
+    "safe_zone": {
+      "x": 96,
+      "y": 96,
+      "w": 888,
+      "h": 1248
+    },
+    "crop_bands": {
+      "4:5": {
+        "top": 45,
+        "bottom": 45
+      },
+      "1:1": {
+        "top": 180,
+        "bottom": 180
+      }
+    }
+  },
+  "grid": {
+    "columns": 12,
+    "gutter": 24,
+    "column_width": 52,
+    "baseline": 8
+  },
+  "spacing": {
+    "unit": 8,
+    "scale": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      56,
+      64,
+      96,
+      128
+    ]
+  },
+  "colors": [
+    {
+      "name": "offwhite",
+      "hex": "#F1F2F2",
+      "role": "canvas ground (60%)",
+      "confirmed": true
+    },
+    {
+      "name": "lavender",
+      "hex": "#A696C8",
+      "role": "brand colour (30%): shapes, rules, logo, large fields; never text on off-white (2.4:1)",
+      "confirmed": true
+    },
+    {
+      "name": "blush",
+      "hex": "#ECBCBA",
+      "role": "accent (10%): feeling/highlight fields, dots; never white text on it",
+      "confirmed": true
+    },
+    {
+      "name": "plum",
+      "hex": "#3D3352",
+      "role": "TEXT INK ONLY on light grounds (10.4:1 on off-white). Never a ground, panel, button or overlay (user rule 2026-11-22).",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-deep",
+      "hex": "#6E5F94",
+      "role": "labels and secondary text on off-white (5.0:1)",
+      "confirmed": false
+    },
+    {
+      "name": "plum-deep",
+      "hex": "#2F2742",
+      "role": "TEXT INK ONLY on Muted Lavender grounds/buttons (5.25:1). Never a fill.",
+      "confirmed": false
+    },
+    {
+      "name": "bar-lavender",
+      "hex": "#79689C",
+      "role": "= lavender-shade: highlight bars in the house-frame style AND full backgrounds (with off-white text)",
+      "confirmed": true
+    },
+    {
+      "name": "studio-grey",
+      "hex": "#CACACA",
+      "role": "top of the portrait-hero gradient (sampled from Yasmin's posts)",
+      "confirmed": true
+    },
+    {
+      "name": "lavender-tint",
+      "hex": "#CBC4DD",
+      "role": "lavender 50% into off-white — soft fields",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-mist",
+      "hex": "#E4DEF0",
+      "role": "lavender 25% — gradient ends, quiet grounds",
+      "confirmed": false
+    },
+    {
+      "name": "blush-tint",
+      "hex": "#F6DEDD",
+      "role": "blush 50% — pills, soft highlights",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-shade",
+      "hex": "#79689C",
+      "role": "full-background colour (also the house-frame bars). On it ALL text is Off-White #F1F2F2 (4.38:1 — keep text ≥ 26px and Medium weight or heavier); accents in Soft Blush.",
+      "confirmed": true
+    }
+  ],
+  "typography": {
+    "fonts": [
+      {
+        "family": "Lyon Arabic Display",
+        "css_family": "Lyon",
+        "files": [
+          "fonts/COMM_-_Lyon_Arabic_Display_Light.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Regular.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Medium.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Bold.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Black.otf"
+        ],
+        "language": [
+          "ar",
+          "en"
+        ],
+        "use": "headlines, subheads, quotes",
+        "confirmed": true
+      },
+      {
+        "family": "Tajawal",
+        "files": [
+          "fonts/Tajawal-Light.ttf",
+          "fonts/Tajawal-Regular.ttf",
+          "fonts/Tajawal-Medium.ttf",
+          "fonts/Tajawal-Bold.ttf"
+        ],
+        "language": [
+          "ar",
+          "en"
+        ],
+        "use": "body, labels, captions",
+        "confirmed": true
+      }
+    ],
+    "styles": [
+      {
+        "name": "ar-display",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 104,
+        "line_height": 1.35,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-h1",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 88,
+        "line_height": 1.35,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-h2",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 400,
+        "size": 56,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-body",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 40,
+        "line_height": 1.7,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-label",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 500,
+        "size": 30,
+        "line_height": 1.4,
+        "letter_spacing": 0,
+        "color": "lavender-deep (plum on blush)"
+      },
+      {
+        "name": "ar-caption",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 28,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "lavender-deep"
+      },
+      {
+        "name": "en-display",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 96,
+        "line_height": 1.1,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-h1",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 80,
+        "line_height": 1.12,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-h2",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 400,
+        "size": 50,
+        "line_height": 1.3,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-body",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 36,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-label",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 500,
+        "size": 26,
+        "line_height": 1.3,
+        "letter_spacing": "0.12em",
+        "transform": "uppercase",
+        "color": "lavender-deep"
+      },
+      {
+        "name": "en-caption",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 26,
+        "line_height": 1.4,
+        "letter_spacing": 0,
+        "color": "lavender-deep"
+      }
+    ]
+  },
+  "logo": {
+    "files": [
+      {
+        "file": "brand/logo-horizontal-gradient.png",
+        "use_on": [
+          "offwhite",
+          "blush-free light grounds"
+        ],
+        "default": true
+      },
+      {
+        "file": "brand/logo-horizontal-lavender.png",
+        "use_on": [
+          "offwhite",
+          "photo with light overlay"
+        ]
+      },
+      {
+        "file": "brand/logo-horizontal-reversed-offwhite.png",
+        "use_on": [
+          "plum",
+          "lavender",
+          "dark photo overlay"
+        ]
+      },
+      {
+        "file": "brand/logo-stacked-gradient.png",
+        "use_on": [
+          "covers and closing slides on offwhite"
+        ]
+      },
+      {
+        "file": "brand/logo-stacked-reversed-offwhite.png",
+        "use_on": [
+          "covers/closing on plum or lavender"
+        ]
+      },
+      {
+        "file": "brand/symbol-phoenix-gradient.png",
+        "use_on": [
+          "large background watermark at low opacity; hero symbol"
+        ]
+      }
+    ],
+    "primary_position": {
+      "x": 440,
+      "y": 1280,
+      "w": 200,
+      "h": 64
+    },
+    "mirrors_in_rtl": false,
+    "clear_space": {
+      "rule": "0.5 x logo height",
+      "px": 32
+    },
+    "min_width": 160
+  },
+  "language": {
+    "mode": "single-language per post: arabic-only (RTL) or english-only (LTR mirror)",
+    "numerals": "tbd",
+    "rules": [
+      "Arabic letter-spacing 0",
+      "no isolated last word",
+      "Arabic samples in warm Egyptian colloquial, matching the brand plan's Pain Language Grid"
+    ]
+  },
+  "navigation": {
+    "arrow": {
+      "glyph": "→ (line icon in a 56px circle)",
+      "size": 56,
+      "position": "physical-right",
+      "box": {
+        "x": 928,
+        "y": 1288,
+        "w": 56,
+        "h": 56
+      },
+      "colors": {
+        "light": "Muted Lavender circle, Plum-Deep arrow",
+        "lavender": "Off-White circle, Plum-Deep arrow",
+        "lavender-shade": "Off-White circle, #79689C arrow; counter Off-White"
+      }
+    },
+    "counter": {
+      "format": "{nn} / {NN} (zero-padded, Western digits)",
+      "style": "Tajawal Medium 26, letter-spacing .04em; lavender-deep on light grounds, plum-deep on lavender",
+      "gap_to_arrow": 16
+    },
+    "logo_in_carousels": "horizontal logo 175x56 bottom-left at (96,1288) on cover and inner slides; stacked logo centred on the closing slide",
+    "static_posts": "none",
+    "closing_slide": "no arrow; counter shows NN / NN"
+  },
+  "templates": [
+    {
+      "name": "What We Say / What We Feel",
+      "group": "Educational",
+      "purpose": "Reveal the real feeling hidden under a sentence people say out loud (Pain Language Grid)",
+      "use_cases": [
+        "Pain Language Grid entries",
+        "recognition posts",
+        "series ما وراء الكلام"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror, stage 4)"
+      ],
+      "ground": "offwhite",
+      "image": null,
+      "fixed": [
+        "series label top-right",
+        "label → statement → blush card order, 96px gap",
+        "logo bottom-centre 200x64",
+        "96px margins",
+        "plum ink, lavender-deep labels"
+      ],
+      "adaptable": [
+        "say-text 1-2 lines",
+        "feel-text 2-4 lines (card grows upward; whole flow re-centres between y 248 and 1216)",
+        "series name"
+      ],
+      "optional": [
+        "series label can be removed for one-off posts"
+      ],
+      "id": "E01",
+      "elements": [
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 791.5,
+            "y": 96,
+            "w": 192.4,
+            "h": 42
+          },
+          "style": "ar-label + blush dot 14px",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20,
+          "note": "series name; text adaptable, position fixed top-right (RTL start)"
+        },
+        {
+          "id": "say-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 365.8,
+            "w": 888,
+            "h": 198.4
+          },
+          "status": "fixed",
+          "note": "container: say-label + say-text, right-aligned",
+          "required": false
+        },
+        {
+          "id": "say-label",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 365.8,
+            "w": 888,
+            "h": 42
+          },
+          "style": "ar-label",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "say-text",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 423.8,
+            "w": 888,
+            "h": 140.4
+          },
+          "ink": {
+            "x": 148,
+            "y": 438,
+            "w": 832,
+            "h": 127
+          },
+          "style": "ar-display",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 40,
+          "note": "the sentence people say, in « »; 1-2 lines; drop to ar-h1 (88) only if 3 lines are unavoidable",
+          "sample": true,
+          "sample_text": "«أنا خايفة أكون لوحدي»"
+        },
+        {
+          "id": "feel-card",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 660.2,
+            "w": 888,
+            "h": 438
+          },
+          "status": "fixed",
+          "note": "blush field, radius 40, padding 56/64/64, 96px below say-text; height adapts to content; flow centred in y 248–1216",
+          "required": false
+        },
+        {
+          "id": "feel-label",
+          "kind": "label",
+          "box": {
+            "x": 160,
+            "y": 716.2,
+            "w": 760,
+            "h": 42
+          },
+          "style": "ar-label in plum (on blush)",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 24
+        },
+        {
+          "id": "feel-text",
+          "kind": "text",
+          "box": {
+            "x": 160,
+            "y": 782.2,
+            "w": 760,
+            "h": 252
+          },
+          "ink": {
+            "x": 374,
+            "y": 794,
+            "w": 544,
+            "h": 240
+          },
+          "style": "ar-h2",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 4,
+          "max_chars": 110,
+          "note": "what they really feel, first person, 2-4 lines",
+          "sample": true,
+          "sample_text": "لو فضلت لوحدي، يبقى أنا مش مستاهلة الحب. ومش عارفة أصلًا أستمتع بصحبة نفسي."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/E01.html",
+        "png": "exports/E01.png",
+        "annotated": "exports/E01.annotated.png",
+        "prompt": "prompts/E01.md"
+      }
+    },
+    {
+      "name": "What We Say / What We Feel (English)",
+      "group": "Educational",
+      "purpose": "Reveal the real feeling hidden under a sentence people say out loud (Pain Language Grid)",
+      "use_cases": [
+        "Pain Language Grid entries",
+        "recognition posts",
+        "series ما وراء الكلام"
+      ],
+      "type": "static",
+      "language_variants": [
+        "en (LTR mirror of E01)"
+      ],
+      "ground": "offwhite",
+      "image": null,
+      "fixed": [
+        "series label top-left",
+        "label → statement → blush card order, 96px gap",
+        "logo bottom-centre 200x64",
+        "96px margins",
+        "plum ink, lavender-deep labels"
+      ],
+      "adaptable": [
+        "say-text 1-2 lines",
+        "feel-text 2-4 lines (card grows upward; whole flow re-centres between y 248 and 1216)",
+        "series name"
+      ],
+      "optional": [
+        "series label can be removed for one-off posts"
+      ],
+      "variant_of": "E01",
+      "language": "en",
+      "id": "E01-EN",
+      "elements": [
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 96,
+            "w": 327.1,
+            "h": 33.8
+          },
+          "style": "en-label + blush dot 14px",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20,
+          "note": "top-left (LTR start)"
+        },
+        {
+          "id": "say-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 359.6,
+            "w": 888,
+            "h": 276.0
+          },
+          "status": "fixed",
+          "note": "container: say-label + say-text, right-aligned",
+          "required": false
+        },
+        {
+          "id": "say-label",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 369.6,
+            "w": 190.6,
+            "h": 26
+          },
+          "style": "en-label",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "say-text",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 424.4,
+            "w": 888,
+            "h": 211.2
+          },
+          "ink": {
+            "x": 96,
+            "y": 438,
+            "w": 493,
+            "h": 177
+          },
+          "style": "en-display",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 36,
+          "note": "sentence in curly quotes “ ”, 1-2 lines",
+          "sample": true,
+          "sample_text": "“I’m scared to be alone.”"
+        },
+        {
+          "id": "feel-card",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 731.6,
+            "w": 888,
+            "h": 372.8
+          },
+          "status": "fixed",
+          "note": "blush field, radius 40, padding 56/64/64, 96px below say-text; height adapts to content; flow centred in y 248–1216",
+          "required": false
+        },
+        {
+          "id": "feel-label",
+          "kind": "label",
+          "box": {
+            "x": 160,
+            "y": 787.6,
+            "w": 760,
+            "h": 33.8
+          },
+          "style": "en-label in plum (on blush)",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 24
+        },
+        {
+          "id": "feel-text",
+          "kind": "text",
+          "box": {
+            "x": 160,
+            "y": 845.4,
+            "w": 760,
+            "h": 195
+          },
+          "ink": {
+            "x": 161,
+            "y": 857,
+            "w": 557,
+            "h": 178
+          },
+          "style": "en-h2",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 4,
+          "max_chars": 100,
+          "note": "what they really feel, first person, 2-4 lines",
+          "sample": true,
+          "sample_text": "If I’m alone, I’m not worthy of love. I don’t even know if I can enjoy my own company."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/E01-EN.html",
+        "png": "exports/E01-EN.png",
+        "annotated": "exports/E01-EN.annotated.png",
+        "prompt": "prompts/E01-EN.md"
+      }
+    },
+    {
+      "name": "Phoenix Statement",
+      "group": "Statements & reflection",
+      "purpose": "One strong belief or philosophy line, held by the rising phoenix",
+      "use_cases": [
+        "Yasmin's philosophy",
+        "beliefs from the Tribe Thesis",
+        "reframes of shame/guilt"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR: centred layout unchanged, en-display 96 / en-body 36)"
+      ],
+      "ground": "offwhite",
+      "image": null,
+      "fixed": [
+        "whole phoenix watermark centred at 13%",
+        "centred composition",
+        "series label top-centre",
+        "logo bottom-centre"
+      ],
+      "adaptable": [
+        "statement 2-3 lines",
+        "series name"
+      ],
+      "optional": [
+        "support line",
+        "series label"
+      ],
+      "id": "S01",
+      "elements": [
+        {
+          "id": "phoenix-watermark",
+          "kind": "background",
+          "box": {
+            "x": 201,
+            "y": 168,
+            "w": 678,
+            "h": 1060
+          },
+          "status": "fixed",
+          "note": "whole symbol, never cropped, 678x1060 centred at x 201, y 168, opacity 13%; ends above logo clear space",
+          "file": "brand/symbol-phoenix-gradient.png",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 472.3,
+            "y": 96,
+            "w": 135.4,
+            "h": 42
+          },
+          "style": "ar-label + blush dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20,
+          "note": "centred top"
+        },
+        {
+          "id": "statement-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 248,
+            "w": 888,
+            "h": 968
+          },
+          "status": "fixed",
+          "note": "flex container y 248–1216, content centred both ways",
+          "required": false
+        },
+        {
+          "id": "statement",
+          "kind": "text",
+          "box": {
+            "x": 213.9,
+            "y": 533.6,
+            "w": 652.2,
+            "h": 280.8
+          },
+          "ink": {
+            "x": 218,
+            "y": 560,
+            "w": 642,
+            "h": 265
+          },
+          "style": "ar-display centred",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 45,
+          "note": "max width 792; break lines by meaning",
+          "sample": true,
+          "sample_text": "الخزي وسيلة دفاع،\nمش حكم إلهي."
+        },
+        {
+          "id": "support-line",
+          "kind": "text",
+          "box": {
+            "x": 178.9,
+            "y": 862.4,
+            "w": 722.1,
+            "h": 68
+          },
+          "ink": {
+            "x": 182,
+            "y": 873,
+            "w": 716,
+            "h": 37
+          },
+          "style": "ar-body in lavender-deep, centred",
+          "status": "optional",
+          "max_lines": 2,
+          "max_chars": 60,
+          "note": "48px below statement, max width 760",
+          "required": false,
+          "sample": true,
+          "sample_text": "والذنب ممكن يتحوّل لنمو، لما نبصّ له برحمة."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/S01.html",
+        "png": "exports/S01.png",
+        "annotated": "exports/S01.annotated.png",
+        "prompt": "prompts/S01.md"
+      }
+    },
+    {
+      "name": "Journaling Prompt",
+      "group": "Statements & reflection",
+      "purpose": "Ask one reflective question and leave visible, quiet space for the answer",
+      "use_cases": [
+        "weekly journaling ritual",
+        "self-reflection questions",
+        "comment prompts"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror: ? mark moves to right side, text left-aligned)"
+      ],
+      "ground": "gradient: #F1F2F2 0–35% → lavender mist #E4DEF0 100% (vertical)",
+      "image": null,
+      "fixed": [
+        "lavender-mist gradient ground",
+        "blush ؟ graphic",
+        "empty answer field",
+        "logo"
+      ],
+      "adaptable": [
+        "question 2-3 lines",
+        "hint text"
+      ],
+      "optional": [
+        "space-hint"
+      ],
+      "id": "S02",
+      "elements": [
+        {
+          "id": "qmark",
+          "kind": "shape",
+          "box": {
+            "x": 80,
+            "y": 136,
+            "w": 168.5,
+            "h": 520
+          },
+          "style": "Lyon Light 520, blush 90%",
+          "status": "fixed",
+          "note": "oversized Arabic question mark at the end side (left in RTL), decorative; may sit inside the outer margin",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 786.0,
+            "y": 96,
+            "w": 198.0,
+            "h": 42
+          },
+          "style": "ar-label + blush dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "question-block",
+          "kind": "shape",
+          "box": {
+            "x": 240,
+            "y": 376,
+            "w": 744,
+            "h": 237.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, width 744 (10 cols), top 376",
+          "required": false
+        },
+        {
+          "id": "question",
+          "kind": "text",
+          "box": {
+            "x": 240,
+            "y": 376,
+            "w": 744,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 252,
+            "y": 391,
+            "w": 730,
+            "h": 231
+          },
+          "style": "ar-h1",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 60,
+          "sample": true,
+          "sample_text": "إمتى آخر مرة قلتي «لأ» من غير ما تحسّي بالذنب؟"
+        },
+        {
+          "id": "answer-space",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 800,
+            "w": 888,
+            "h": 384
+          },
+          "status": "fixed",
+          "note": "white 55% field, radius 40, 888x384 at y 800; deliberately empty — no lines",
+          "required": false
+        },
+        {
+          "id": "space-label",
+          "kind": "label",
+          "box": {
+            "x": 160,
+            "y": 848,
+            "w": 760,
+            "h": 42
+          },
+          "style": "ar-label",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 12
+        },
+        {
+          "id": "space-hint",
+          "kind": "text",
+          "box": {
+            "x": 160,
+            "y": 1094,
+            "w": 760,
+            "h": 42
+          },
+          "style": "ar-caption",
+          "status": "adaptable",
+          "max_lines": 2,
+          "max_chars": 70,
+          "required": false,
+          "sample": true,
+          "sample_text": "اكتبي إجابتك في دفترك، أو شاركيها معايا في التعليقات."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/S02.html",
+        "png": "exports/S02.png",
+        "annotated": "exports/S02.annotated.png",
+        "prompt": "prompts/S02.md"
+      }
+    },
+    {
+      "name": "Yasmin's Words",
+      "group": "Statements & reflection",
+      "purpose": "A personal sentence from Yasmin, signed with her face and name — her own voice",
+      "use_cases": [
+        "Yasmin's lessons and sayings",
+        "story fragments",
+        "faith-infused reflections"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror: « → “ graphic top-left, signature row left-aligned, portrait on the left)"
+      ],
+      "ground": "gradient: blush #ECBCBA 0% → #EFC9C8 55% → offwhite #F1F2F2 92% (vertical) so the logo sits on off-white",
+      "image": {
+        "role": "humanises — Yasmin's portrait",
+        "frame": {
+          "x": 840,
+          "y": 976,
+          "w": 144,
+          "h": 144
+        },
+        "focal": "face centred in circle, eyes at ~40% from top",
+        "treatment": "full colour, circular crop, 3px solid offwhite ring when real photo is placed (dashed lavender = placeholder only)",
+        "generation_prompt": "never generate — use a supplied photo of Yasmin"
+      },
+      "fixed": [
+        "blush→offwhite gradient",
+        "white « graphic",
+        "quote right-aligned under it",
+        "signature row",
+        "logo on the off-white end"
+      ],
+      "adaptable": [
+        "quote 2-4 lines",
+        "role line"
+      ],
+      "optional": [
+        "portrait",
+        "series label"
+      ],
+      "id": "S03",
+      "elements": [
+        {
+          "id": "quote-mark",
+          "kind": "shape",
+          "box": {
+            "x": 848.4,
+            "y": 176,
+            "w": 151.6,
+            "h": 340
+          },
+          "style": "Lyon Regular 340, white 70%",
+          "status": "fixed",
+          "note": "opening Arabic guillemet « (renders as » in RTL) as soft graphic above the quote, start side",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 851.4,
+            "y": 96,
+            "w": 132.6,
+            "h": 42
+          },
+          "style": "ar-label in plum + offwhite dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "quote-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 448,
+            "w": 888,
+            "h": 356.4
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "quote",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 448,
+            "w": 888,
+            "h": 356.4
+          },
+          "ink": {
+            "x": 285,
+            "y": 469,
+            "w": 697,
+            "h": 342
+          },
+          "style": "ar-h1 at weight 400 (Lyon Regular 88/1.35)",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 4,
+          "max_chars": 80,
+          "sample": true,
+          "sample_text": "لو ربنا خلقني بالتحدي ده، فهو كمان إداني الأدوات اللي أقوم بيها من جديد."
+        },
+        {
+          "id": "signature",
+          "kind": "shape",
+          "box": {
+            "x": 599.2,
+            "y": 976,
+            "w": 384.8,
+            "h": 144
+          },
+          "status": "fixed",
+          "note": "row: portrait (start) + 32px + name/role, right-aligned at y 976",
+          "required": false
+        },
+        {
+          "id": "portrait",
+          "kind": "portrait",
+          "box": {
+            "x": 840,
+            "y": 976,
+            "w": 144,
+            "h": 144
+          },
+          "status": "optional",
+          "note": "144px circle; if no photo supplied, remove portrait and keep name/role",
+          "required": false
+        },
+        {
+          "id": "name",
+          "kind": "text",
+          "box": {
+            "x": 599.2,
+            "y": 998.4,
+            "w": 208.8,
+            "h": 57.2
+          },
+          "style": "Lyon Medium 44/1.3 plum",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "role",
+          "kind": "text",
+          "box": {
+            "x": 599.2,
+            "y": 1055.6,
+            "w": 208.8,
+            "h": 42
+          },
+          "style": "ar-caption in plum",
+          "status": "adaptable",
+          "max_chars": 30,
+          "note": "default: كوتش تفكير حسّي (approved Arabic for Somatic Thinking Coach)",
+          "required": false,
+          "sample": true,
+          "sample_text": "كوتش تفكير حسّي"
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/S03.html",
+        "png": "exports/S03.png",
+        "annotated": "exports/S03.annotated.png",
+        "prompt": "prompts/S03.md"
+      }
+    },
+    {
+      "name": "Affirmation",
+      "group": "Statements & reflection",
+      "purpose": "A short first-person affirmation to repeat, held in a halo of light — calm, ritual, rising",
+      "use_cases": [
+        "weekly affirmations",
+        "ritual close",
+        "faith re-anchoring"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (centred, unchanged; en-display 96)"
+      ],
+      "ground": "gradient 45°: blush #ECBCBA (bottom-left) → #D9B6CC 45% → lavender #A696C8 (top-right)",
+      "image": null,
+      "fixed": [
+        "45° blush→lavender gradient",
+        "off-white halo centred",
+        "centred type",
+        "reversed off-white logo"
+      ],
+      "adaptable": [
+        "affirmation 2-3 lines"
+      ],
+      "optional": [
+        "breath cue",
+        "series label"
+      ],
+      "id": "S04",
+      "elements": [
+        {
+          "id": "halo",
+          "kind": "background",
+          "box": {
+            "x": 90,
+            "y": 270,
+            "w": 900,
+            "h": 900
+          },
+          "status": "fixed",
+          "note": "900px circle centred at (540,720): radial off-white 92% → 75% at 45% → 0 at 70%; text must sit inside its bright core",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 458.6,
+            "y": 96,
+            "w": 162.8,
+            "h": 42
+          },
+          "style": "ar-label in plum + offwhite dot, centred",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "affirmation-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 248,
+            "w": 888,
+            "h": 968
+          },
+          "status": "fixed",
+          "note": "centred both ways in y 248–1216",
+          "required": false
+        },
+        {
+          "id": "affirmation",
+          "kind": "text",
+          "box": {
+            "x": 274.4,
+            "y": 550.6,
+            "w": 531.2,
+            "h": 280.8
+          },
+          "ink": {
+            "x": 278,
+            "y": 565,
+            "w": 524,
+            "h": 267
+          },
+          "style": "ar-display centred, max width 720",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 36,
+          "note": "first person, present tense, starts with أنا where natural",
+          "sample": true,
+          "sample_text": "أنا أستاهل حب\nهادي وآمن."
+        },
+        {
+          "id": "breath-cue",
+          "kind": "text",
+          "box": {
+            "x": 316.9,
+            "y": 871.4,
+            "w": 446.1,
+            "h": 42
+          },
+          "style": "ar-caption in plum, centred",
+          "status": "optional",
+          "max_lines": 1,
+          "max_chars": 40,
+          "required": false,
+          "sample": true,
+          "sample_text": "خدي نفس عميق… وقوليها بصوت عالي."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-reversed-offwhite.png"
+        }
+      ],
+      "files": {
+        "html": "templates/S04.html",
+        "png": "exports/S04.png",
+        "annotated": "exports/S04.annotated.png",
+        "prompt": "prompts/S04.md"
+      }
+    },
+    {
+      "name": "The Old Story → The New Story",
+      "group": "Educational",
+      "purpose": "Show a mindset shift: the limiting belief below, the rewritten story above — space and hierarchy carry the change",
+      "use_cases": [
+        "rewiring inner narratives",
+        "before/after beliefs",
+        "reframes"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (centred, unchanged)"
+      ],
+      "ground": "vertical gradient: lavender mist #E4DEF0 bottom → #ECEAF2 40% → offwhite #F1F2F2 70%+ (light at the top = the new story)",
+      "image": null,
+      "fixed": [
+        "new story on top, old below (hierarchy = the new story wins)",
+        "128px of space between them, nothing in it",
+        "gradient light-at-top",
+        "logo"
+      ],
+      "adaptable": [
+        "both stories 1-2 lines"
+      ],
+      "optional": [
+        "series label"
+      ],
+      "id": "E03",
+      "elements": [
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 409.1,
+            "y": 96,
+            "w": 261.8,
+            "h": 42
+          },
+          "style": "ar-label + blush dot, centred",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 24
+        },
+        {
+          "id": "new-block",
+          "kind": "shape",
+          "box": {
+            "x": 120,
+            "y": 423.2,
+            "w": 840,
+            "h": 297.6
+          },
+          "status": "fixed",
+          "note": "centred; stack (new → 128px space → old) centred in y 200–1216",
+          "required": false
+        },
+        {
+          "id": "new-label",
+          "kind": "label",
+          "box": {
+            "x": 449.6,
+            "y": 431.2,
+            "w": 180.7,
+            "h": 30
+          },
+          "style": "ar-label",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "new-story",
+          "kind": "text",
+          "box": {
+            "x": 120,
+            "y": 483.2,
+            "w": 840,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 251,
+            "y": 504,
+            "w": 579,
+            "h": 225
+          },
+          "style": "ar-h1 centred, max width 840",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 45,
+          "sample": true,
+          "sample_text": "احتياجاتي مهمة، وكلمة «لأ» بتحميني."
+        },
+        {
+          "id": "old-block",
+          "kind": "shape",
+          "box": {
+            "x": 178.1,
+            "y": 848.8,
+            "w": 723.9,
+            "h": 144
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "old-label",
+          "kind": "label",
+          "box": {
+            "x": 449.1,
+            "y": 856.8,
+            "w": 181.9,
+            "h": 30
+          },
+          "style": "ar-label",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "old-story",
+          "kind": "text",
+          "box": {
+            "x": 178.1,
+            "y": 908.8,
+            "w": 723.9,
+            "h": 84
+          },
+          "ink": {
+            "x": 181,
+            "y": 922,
+            "w": 719,
+            "h": 71
+          },
+          "style": "ar-h2 at Lyon Light 300, centred, max width 760",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 50,
+          "note": "quieter than the new story: lighter weight and smaller size, never struck through",
+          "sample": true,
+          "sample_text": "لو قلت «لأ» هبقى أنانية ومحدش هيحبني."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/E03.html",
+        "png": "exports/E03.png",
+        "annotated": "exports/E03.annotated.png",
+        "prompt": "prompts/E03.md"
+      }
+    },
+    {
+      "name": "Self Check-in",
+      "group": "Educational",
+      "purpose": "A gentle self-recognition checklist: 'do you do this?' with tickable rows, ending in a kind note",
+      "use_cases": [
+        "signs of codependency",
+        "people-pleasing patterns",
+        "weekly check-in ritual"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror: checkbox on the left)"
+      ],
+      "ground": "Muted Lavender #A696C8 flat, full bleed",
+      "image": null,
+      "fixed": [
+        "lavender ground",
+        "off-white rows with empty lavender checkboxes",
+        "plum-deep text on lavender",
+        "reversed logo"
+      ],
+      "adaptable": [
+        "headline 1-2 lines",
+        "4-6 rows"
+      ],
+      "optional": [
+        "footnote",
+        "series label"
+      ],
+      "id": "E04",
+      "elements": [
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 753.1,
+            "y": 96,
+            "w": 230.9,
+            "h": 42
+          },
+          "style": "ar-label in plum-deep + offwhite dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "headline",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 200,
+            "w": 888,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 436,
+            "y": 220,
+            "w": 545,
+            "h": 218
+          },
+          "style": "ar-h1 in plum-deep",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 40,
+          "sample": true,
+          "sample_text": "بتعملي كده من غير ما تاخدي بالك؟"
+        },
+        {
+          "id": "checklist",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 488,
+            "w": 888,
+            "h": 584
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "4–6 rows; each row 888x104 offwhite, radius 28, padding 0 40, 16px apart; checkbox 44x44 radius 12 3px lavender border at the start side, 28px gap; text ar-body (Tajawal 40/1.3) in plum, one line, max 34 chars. 6 rows → move headline to 1 line or drop footnote",
+          "sample": true,
+          "sample_text": "بتعتذري حتى لما مش غلطانة\nبتوافقي عشان تتجنّبي الزعل\nبتحسّي إنك مسؤولة عن مشاعر الكل\nبتأجّلي احتياجاتك لآخر اليوم\nبتقلقي لو حد سكت فجأة"
+        },
+        {
+          "id": "footnote",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1112,
+            "w": 888,
+            "h": 42
+          },
+          "style": "ar-caption in plum-deep",
+          "status": "optional",
+          "max_lines": 2,
+          "max_chars": 75,
+          "note": "kind closing note, never a diagnosis; 40px below the last row",
+          "required": false,
+          "sample": true,
+          "sample_text": "لو علّمتي على 3 أو أكتر… ده مش عيب، ده نداء إنك تهتمي بنفسك."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-reversed-offwhite.png"
+        }
+      ],
+      "files": {
+        "html": "templates/E04.html",
+        "png": "exports/E04.png",
+        "annotated": "exports/E04.annotated.png",
+        "prompt": "prompts/E04.md"
+      }
+    },
+    {
+      "name": "Story with a Photo · C Grayscale + radial glow",
+      "group": "Story & proof",
+      "variant_of": "P01",
+      "purpose": "Yasmin's journey or a real moment: one full photo + one short story line",
+      "use_cases": [
+        "Yasmin's story",
+        "life moments",
+        "reflections with a photo"
+      ],
+      "use_when": "busy photos that need a calm area; softer, lighter mood",
+      "type": "static",
+      "ground": "photo",
+      "image": {
+        "role": "humanises / sets mood",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440
+        },
+        "focal": {
+          "x": 120,
+          "y": 80,
+          "w": 840,
+          "h": 640
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 880,
+            "w": 888,
+            "h": 336
+          }
+        ],
+        "treatment": "Grayscale photo (brightness 1.08, contrast .9) with a light lavender→blush tint at 28%, then a radial glow behind the text: ellipse 120%×62% at (50%, 92%) Off-White 97% → 93% at 38% → Soft Blush 55% at 62% → 0 at 80%. Text Plum.",
+        "placement_options": [
+          "bottom text band (built)",
+          "top band if subject is low: mirror scrim direction"
+        ],
+        "generation_prompt": "Only for non-person mood photos (never a stand-in for Yasmin): [scene], soft natural light, warm muted tones, subject in the upper half, lower 40% calm and low-detail, vertical 3:4, no text, no logos."
+      },
+      "fixed": [
+        "text bottom-right band",
+        "logo bottom-centre",
+        "treatment recipe for this variant"
+      ],
+      "adaptable": [
+        "photo",
+        "story 2-3 lines"
+      ],
+      "optional": [
+        "series label"
+      ],
+      "id": "P01-C",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "note": "supplied photo; object-fit cover, focal point 50% 20%",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "gradient-wash",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "text-glow",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "story-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 904.4,
+            "w": 888,
+            "h": 295.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, bottom edge at y 1200 (D: top 952)",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 840.1,
+            "y": 904.4,
+            "w": 143.9,
+            "h": 42
+          },
+          "style": "ar-label in lavender-deep + blush dot, sits directly above the story",
+          "status": "optional",
+          "max_chars": 20,
+          "required": false
+        },
+        {
+          "id": "story",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 962.4,
+            "w": 888,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 347,
+            "y": 972,
+            "w": 634,
+            "h": 236
+          },
+          "style": "ar-h1 in plum",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 55,
+          "sample": true,
+          "sample_text": "التعافي بيبدأ من جوّه…\nمش من اللي حواليّا."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/P01-C.html",
+        "png": "exports/P01-C.png",
+        "annotated": "exports/P01-C.annotated.png",
+        "prompt": "prompts/P01-C.md"
+      }
+    },
+    {
+      "name": "Story with a Photo · D Full colour, no gradient + off-white panel",
+      "group": "Story & proof",
+      "variant_of": "P01",
+      "purpose": "Yasmin's journey or a real moment: one full photo + one short story line",
+      "use_cases": [
+        "Yasmin's story",
+        "life moments",
+        "reflections with a photo"
+      ],
+      "use_when": "photos that must be shown exactly as they are (events, real moments, client work)",
+      "type": "static",
+      "ground": "photo",
+      "image": {
+        "role": "humanises / sets mood",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 872
+        },
+        "focal": {
+          "x": 120,
+          "y": 80,
+          "w": 840,
+          "h": 640
+        },
+        "quiet_areas": [
+          {
+            "x": 0,
+            "y": 872,
+            "w": 1080,
+            "h": 568
+          }
+        ],
+        "treatment": "Photo untouched, full colour, occupying the top 1080×872. Solid Soft Off-White panel 1080×568 below it holds the text. No gradient, no overlay.",
+        "placement_options": [
+          "bottom text band (built)",
+          "top band if subject is low: mirror scrim direction"
+        ],
+        "generation_prompt": "Only for non-person mood photos (never a stand-in for Yasmin): [scene], soft natural light, warm muted tones, subject in the upper half, lower 40% calm and low-detail, vertical 3:4, no text, no logos."
+      },
+      "fixed": [
+        "text bottom-right band",
+        "logo bottom-centre",
+        "treatment recipe for this variant"
+      ],
+      "adaptable": [
+        "photo",
+        "story 2-3 lines"
+      ],
+      "optional": [
+        "series label"
+      ],
+      "id": "P01-D",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 872
+          },
+          "status": "adaptable",
+          "note": "supplied photo; object-fit cover, focal point 50% 20%",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "text-panel",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 872,
+            "w": 1080,
+            "h": 568
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "story-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 952,
+            "w": 888,
+            "h": 295.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, bottom edge at y 1200 (D: top 952)",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 840.1,
+            "y": 952,
+            "w": 143.9,
+            "h": 42
+          },
+          "style": "ar-label in lavender-deep + blush dot, sits directly above the story",
+          "status": "optional",
+          "max_chars": 20,
+          "required": false
+        },
+        {
+          "id": "story",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1010,
+            "w": 888,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 347,
+            "y": 1020,
+            "w": 634,
+            "h": 236
+          },
+          "style": "ar-h1 in plum",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 55,
+          "sample": true,
+          "sample_text": "التعافي بيبدأ من جوّه…\nمش من اللي حواليّا."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/P01-D.html",
+        "png": "exports/P01-D.png",
+        "annotated": "exports/P01-D.annotated.png",
+        "prompt": "prompts/P01-D.md"
+      }
+    },
+    {
+      "name": "Story with a Photo · E House frame (Yasmin's layout file)",
+      "group": "Story & proof",
+      "variant_of": "P01",
+      "purpose": "Yasmin's own layout file is the template: any grayscale photo of her underneath, the frame (gradient + logo lockup mark) on top, a barred headline as content",
+      "use_cases": [
+        "statements and invitations with Yasmin's photo",
+        "offers",
+        "announcements"
+      ],
+      "use_when": "any post led by a photo of Yasmin; the house look of her existing feed",
+      "type": "static",
+      "ground": "photo + brand/frame-layout-gradient.png overlay (transparent grey at top → solid #9587B4 lavender from y≈1150)",
+      "image": {
+        "role": "humanises — Yasmin's photo",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440
+        },
+        "focal": {
+          "x": 300,
+          "y": 200,
+          "w": 520,
+          "h": 460
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 936,
+            "w": 888,
+            "h": 400
+          }
+        ],
+        "treatment": "grayscale, full bleed, object-fit cover, anchored top; face in the upper half (y 160–700) so the frame's gradient fades her body into lavender. A plain/studio background works best; a cut-out on #C9C9C9 also works.",
+        "generation_prompt": "never generate — use a supplied photo of Yasmin"
+      },
+      "fixed": [
+        "house frame layer (gradient + logo lockup) exactly as supplied",
+        "grayscale photo underneath",
+        "headline position and bar style"
+      ],
+      "adaptable": [
+        "photo",
+        "headline 1-2 lines"
+      ],
+      "optional": [
+        "phoenix wings",
+        "sub-line"
+      ],
+      "id": "P01-E",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "required": false,
+          "note": "content slot: any photo of Yasmin, grayscale; sample = her cut-out on studio grey",
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "house-frame",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "note": "THE TEMPLATE LAYER — Yasmin's supplied layout PNG, placed 1:1 at (0,0) over the photo. Contains the gradient, the stacked logo + 'Codependency Coach' (50,59 → 240,181). Never edit, move or redraw its parts.",
+          "file": "brand/frame-layout-gradient.png",
+          "required": false
+        },
+        {
+          "id": "phoenix-wings",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "optional",
+          "note": "1020x1596 at (30,860), 26% opacity, clipped by the canvas; wings frame the headline",
+          "file": "brand/symbol-phoenix-offwhite.png",
+          "required": false
+        },
+        {
+          "id": "story-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 936,
+            "w": 888,
+            "h": 370.7
+          },
+          "status": "fixed",
+          "note": "centred, top 936",
+          "required": false
+        },
+        {
+          "id": "story",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 936,
+            "w": 888,
+            "h": 286.7
+          },
+          "ink": {
+            "x": 251,
+            "y": 923,
+            "w": 578,
+            "h": 303
+          },
+          "style": "Lyon Black 900, 128 / 1.12, off-white, centred; a #79689C bar under each line covering 58–86% of the line height, 24px side padding",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 28,
+          "sample": true,
+          "sample_text": "التعافي بيبدأ\nمن جوّه"
+        },
+        {
+          "id": "sub-line",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1238.7,
+            "w": 888,
+            "h": 68
+          },
+          "style": "ar-body in plum-deep, centred",
+          "status": "optional",
+          "max_lines": 2,
+          "max_chars": 60,
+          "required": false,
+          "sample": true,
+          "sample_text": "مش من اللي حواليّا."
+        }
+      ],
+      "files": {
+        "html": "templates/P01-E.html",
+        "png": "exports/P01-E.png",
+        "annotated": "exports/P01-E.annotated.png",
+        "prompt": "prompts/P01-E.md"
+      }
+    },
+    {
+      "name": "Masterclass Invitation",
+      "group": "Offers & invitations",
+      "purpose": "Invite to a masterclass, live session or free discovery calls: Yasmin's face, the title, the when/where, one CTA — in the house frame",
+      "use_cases": [
+        "free masterclass",
+        "live sessions",
+        "free coaching calls",
+        "workshops"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (same centred layout)"
+      ],
+      "ground": "studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+      "image": {
+        "role": "humanises — Yasmin as host",
+        "frame": {
+          "x": 200,
+          "y": 72,
+          "w": 680,
+          "h": 961
+        },
+        "focal": {
+          "x": 380,
+          "y": 160,
+          "w": 360,
+          "h": 360
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 672,
+            "w": 888,
+            "h": 672
+          }
+        ],
+        "treatment": "Yasmin cut-out, grayscale, contained top-anchored in the frame; mask opaque to 50% → transparent at 70% (she fades out above the kicker)",
+        "generation_prompt": "never generate — use a supplied photo of Yasmin, background removed"
+      },
+      "fixed": [
+        "house frame layer",
+        "kicker pill → barred title → details card → CTA",
+        "Yasmin cut-out fading above the kicker"
+      ],
+      "adaptable": [
+        "title",
+        "date/time/place values",
+        "kicker and CTA wording"
+      ],
+      "optional": [
+        "2-column details",
+        "price in place of 'المكان' for paid events"
+      ],
+      "id": "O01",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "note": "cut-out of Yasmin, face between y 160 and 560",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "house-frame",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "note": "Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo.",
+          "file": "brand/frame-layout-gradient.png",
+          "required": false
+        },
+        {
+          "id": "kicker",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 672,
+            "w": 888,
+            "h": 62
+          },
+          "style": "off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 30,
+          "note": "event type · format"
+        },
+        {
+          "id": "title-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 752,
+            "w": 888,
+            "h": 255.3
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 752,
+            "w": 888,
+            "h": 255.3
+          },
+          "ink": {
+            "x": 219,
+            "y": 760,
+            "w": 642,
+            "h": 249
+          },
+          "style": "Lyon Black 112 / 1.14 off-white, #79689C under-bars 58–86% (as P01-E)",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 26,
+          "sample": true,
+          "sample_text": "استرجعي قوّتك\nوقيمتك"
+        },
+        {
+          "id": "details-card",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1056,
+            "w": 888,
+            "h": 152
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "off-white card 888x152 radius 32 at y 1056; 3 equal columns: label Tajawal Medium 26 lavender-deep + value Lyon Medium 40 plum; values max 16 chars each (date / time / place). 2 columns if only two facts.",
+          "sample": true,
+          "sample_text": "اليوم\nالخميس 4 ديسمبر\nالساعة\n8 مساءً\nالمكان\nعلى زووم"
+        },
+        {
+          "id": "cta",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1248,
+            "w": 888,
+            "h": 47.6
+          },
+          "style": "Tajawal Bold 34 plum-deep, centred",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 32,
+          "note": "single action",
+          "sample": true,
+          "sample_text": "سجّلي من اللينك في البايو"
+        }
+      ],
+      "files": {
+        "html": "templates/O01.html",
+        "png": "exports/O01.png",
+        "annotated": "exports/O01.annotated.png",
+        "prompt": "prompts/O01.md"
+      }
+    },
+    {
+      "name": "Masterclass Invitation · C Centred + icon cards + blush button",
+      "group": "Offers & invitations",
+      "purpose": "Centred invitation: details as three icon cards and a highlighted blush CTA button",
+      "use_cases": [
+        "free masterclass",
+        "live sessions",
+        "free coaching calls",
+        "workshops"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (same centred layout)"
+      ],
+      "ground": "studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+      "image": {
+        "role": "humanises — Yasmin as host",
+        "frame": {
+          "x": 230,
+          "y": 64,
+          "w": 620,
+          "h": 876
+        },
+        "focal": {
+          "x": 380,
+          "y": 160,
+          "w": 360,
+          "h": 360
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 672,
+            "w": 888,
+            "h": 672
+          }
+        ],
+        "treatment": "Yasmin cut-out, grayscale, contained top-anchored in the frame; mask opaque to 50% → transparent at 70% (she fades out above the kicker)",
+        "generation_prompt": "never generate — use a supplied photo of Yasmin, background removed"
+      },
+      "fixed": [
+        "house frame",
+        "centred stack",
+        "3 icon cards",
+        "blush highlighted CTA button"
+      ],
+      "adaptable": [
+        "title",
+        "date/time/place values",
+        "kicker and CTA wording"
+      ],
+      "optional": [
+        "4th row/card for price",
+        "note under time (e.g. بتوقيت القاهرة)"
+      ],
+      "variant_of": "O01",
+      "id": "O01-C",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "house-frame",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "note": "Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo.",
+          "file": "brand/frame-layout-gradient.png",
+          "required": false
+        },
+        {
+          "id": "kicker",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 600,
+            "w": 888,
+            "h": 62
+          },
+          "style": "off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 30,
+          "note": "centred at y 600"
+        },
+        {
+          "id": "title-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 676,
+            "w": 888,
+            "h": 246.2
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 676,
+            "w": 888,
+            "h": 246.2
+          },
+          "ink": {
+            "x": 234,
+            "y": 684,
+            "w": 612,
+            "h": 239
+          },
+          "style": "Lyon Black 108 / 1.14 off-white, #79689C under-bars, centred at y 676",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 26,
+          "sample": true,
+          "sample_text": "استرجعي قوّتك\nوقيمتك"
+        },
+        {
+          "id": "details-cards",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 984,
+            "w": 888,
+            "h": 176
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "3 equal cards in a row at y 984, 20px gap, 176 tall, off-white 92%, radius 28: line icon 48px lavender-deep over value Lyon Medium 38 plum, max 15 chars",
+          "sample": true,
+          "sample_text": "الخميس 4 ديسمبر\n8 مساءً\nعلى زووم"
+        },
+        {
+          "id": "cta-button",
+          "kind": "shape",
+          "box": {
+            "x": 200,
+            "y": 1208,
+            "w": 680,
+            "h": 108
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "blush pill 680x108 centred at y 1208 with a 6px off-white 55% halo ring; Tajawal Bold 40 plum-deep + arrow ←",
+          "sample": true,
+          "sample_text": "سجّلي دلوقتي\n←"
+        }
+      ],
+      "files": {
+        "html": "templates/O01-C.html",
+        "png": "exports/O01-C.png",
+        "annotated": "exports/O01-C.annotated.png",
+        "prompt": "prompts/O01-C.md"
+      }
+    },
+    {
+      "id": "C",
+      "name": "Carousel sequence (C01–C05)",
+      "group": "Carousel",
+      "purpose": "A coordinated swipe sequence: cover → numbered points → explanation/example → practice → closing",
+      "use_cases": [
+        "lists of signs/blocks/steps",
+        "the '5 Hidden Blocks' series",
+        "teaching posts"
+      ],
+      "type": "carousel",
+      "total_slides": 5,
+      "files": {
+        "prompt": "prompts/C.md"
+      },
+      "ground": "cover #79689C (off-white text); inner off-white / lavender mist; closing blush→off-white",
+      "image": null,
+      "slides": [
+        {
+          "n": 1,
+          "role": "cover",
+          "description": "Cover — #79689C ground, off-white Lyon Black 120 hook, key phrase underlined with a Soft Blush bar",
+          "files": {
+            "html": "templates/C-01.html",
+            "png": "exports/C-01.png",
+            "annotated": "exports/C-01.annotated.png"
+          },
+          "elements": [
+            {
+              "id": "series-label",
+              "kind": "label",
+              "box": {
+                "x": 791.5,
+                "y": 96,
+                "w": 192.4,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "hook-block",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 360,
+                "w": 888,
+                "h": 589.8
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "hook",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 360,
+                "w": 888,
+                "h": 432
+              },
+              "status": "adaptable",
+              "required": false,
+              "ink": {
+                "x": 183,
+                "y": 381,
+                "w": 801,
+                "h": 412
+              },
+              "sample": true,
+              "sample_text": "3 علامات\nإنك بتحبي\nعلى حساب نفسك"
+            },
+            {
+              "id": "hook-sub",
+              "kind": "text",
+              "box": {
+                "x": 264,
+                "y": 832,
+                "w": 720,
+                "h": 117.8
+              },
+              "status": "adaptable",
+              "required": false,
+              "sample": true,
+              "sample_text": "ولو شفتي نفسك فيهم… ده مش عيب، ده بداية."
+            },
+            {
+              "id": "logo",
+              "kind": "logo",
+              "box": {
+                "x": 96,
+                "y": 1288,
+                "w": 175,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            },
+            {
+              "id": "nav",
+              "kind": "text",
+              "box": {
+                "x": 831.9,
+                "y": 1288,
+                "w": 152.1,
+                "h": 56
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "counter",
+              "kind": "nav-counter",
+              "box": {
+                "x": 831.9,
+                "y": 1301,
+                "w": 80.1,
+                "h": 30
+              },
+              "status": "fixed",
+              "required": true,
+              "text": "01 / 05"
+            },
+            {
+              "id": "swipe-arrow",
+              "kind": "nav-arrow",
+              "box": {
+                "x": 928,
+                "y": 1288,
+                "w": 56,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "role": "inner-steps",
+          "description": "Numbered point — huge blush numeral, title + body anchored at y 500",
+          "files": {
+            "html": "templates/C-02.html",
+            "png": "exports/C-02.png",
+            "annotated": "exports/C-02.annotated.png"
+          },
+          "elements": [
+            {
+              "id": "runner",
+              "kind": "label",
+              "box": {
+                "x": 842.7,
+                "y": 96,
+                "w": 141.3,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "step-number",
+              "kind": "text",
+              "box": {
+                "x": 861,
+                "y": 150,
+                "w": 135,
+                "h": 300
+              },
+              "status": "adaptable",
+              "required": false,
+              "sample": true,
+              "sample_text": "1"
+            },
+            {
+              "id": "content-block",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 500,
+                "w": 888,
+                "h": 473.6
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "point-title",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 500,
+                "w": 888,
+                "h": 237.6
+              },
+              "status": "adaptable",
+              "required": false,
+              "ink": {
+                "x": 501,
+                "y": 519,
+                "w": 480,
+                "h": 227
+              },
+              "sample": true,
+              "sample_text": "بتقولي «آه» وإنتي عايزة تقولي «لأ»"
+            },
+            {
+              "id": "point-body",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 769.6,
+                "w": 888,
+                "h": 204
+              },
+              "status": "adaptable",
+              "required": false,
+              "sample": true,
+              "sample_text": "بتوافقي عشان محدش يزعل، حتى لو ده على حساب وقتك وطاقتك وراحتك. ومع الوقت بتحسّي إنك مش موجودة."
+            },
+            {
+              "id": "logo",
+              "kind": "logo",
+              "box": {
+                "x": 96,
+                "y": 1288,
+                "w": 175,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            },
+            {
+              "id": "nav",
+              "kind": "text",
+              "box": {
+                "x": 829.2,
+                "y": 1288,
+                "w": 154.8,
+                "h": 56
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "counter",
+              "kind": "nav-counter",
+              "box": {
+                "x": 829.2,
+                "y": 1301,
+                "w": 82.8,
+                "h": 30
+              },
+              "status": "fixed",
+              "required": true,
+              "text": "02 / 05"
+            },
+            {
+              "id": "swipe-arrow",
+              "kind": "nav-arrow",
+              "box": {
+                "x": 928,
+                "y": 1288,
+                "w": 56,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "role": "inner-explanation",
+          "description": "Explanation + example — label/explanation anchored at y 216, blush example card at y 600, aside line",
+          "files": {
+            "html": "templates/C-03.html",
+            "png": "exports/C-03.png",
+            "annotated": "exports/C-03.annotated.png"
+          },
+          "elements": [
+            {
+              "id": "runner",
+              "kind": "label",
+              "box": {
+                "x": 842.7,
+                "y": 96,
+                "w": 141.3,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "content-block",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 216,
+                "w": 888,
+                "h": 226
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "label",
+              "kind": "label",
+              "box": {
+                "x": 96,
+                "y": 216,
+                "w": 888,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "explanation",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 274,
+                "w": 888,
+                "h": 168
+              },
+              "status": "adaptable",
+              "required": false,
+              "ink": {
+                "x": 331,
+                "y": 289,
+                "w": 652,
+                "h": 145
+              },
+              "sample": true,
+              "sample_text": "لأننا اتربّينا إن احتياجاتنا تيجي في الآخر، وإن البنت «الكويسة» دايمًا متاحة."
+            },
+            {
+              "id": "example-card",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 600,
+                "w": 888,
+                "h": 330
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "example-label",
+              "kind": "label",
+              "box": {
+                "x": 160,
+                "y": 656,
+                "w": 760,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "example",
+              "kind": "text",
+              "box": {
+                "x": 160,
+                "y": 718,
+                "w": 760,
+                "h": 156
+              },
+              "status": "adaptable",
+              "required": false,
+              "ink": {
+                "x": 307,
+                "y": 732,
+                "w": 612,
+                "h": 142
+              },
+              "sample": true,
+              "sample_text": "صاحبتك تطلب منك خدمة في يوم إجازتك الوحيد… وتوافقي وإنتي تعبانة."
+            },
+            {
+              "id": "aside",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 1040,
+                "w": 888,
+                "h": 68
+              },
+              "status": "adaptable",
+              "required": false,
+              "sample": true,
+              "sample_text": "ده مش كرم… ده خوف متنكّر في شكل طيبة."
+            },
+            {
+              "id": "logo",
+              "kind": "logo",
+              "box": {
+                "x": 96,
+                "y": 1288,
+                "w": 175,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            },
+            {
+              "id": "nav",
+              "kind": "text",
+              "box": {
+                "x": 828.7,
+                "y": 1288,
+                "w": 155.3,
+                "h": 56
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "counter",
+              "kind": "nav-counter",
+              "box": {
+                "x": 828.7,
+                "y": 1301,
+                "w": 83.3,
+                "h": 30
+              },
+              "status": "fixed",
+              "required": true,
+              "text": "03 / 05"
+            },
+            {
+              "id": "swipe-arrow",
+              "kind": "nav-arrow",
+              "box": {
+                "x": 928,
+                "y": 1288,
+                "w": 56,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "role": "inner-steps",
+          "description": "Practice — label + title at y 216, 2–4 numbered step rows from y 560 on lavender-mist gradient",
+          "files": {
+            "html": "templates/C-04.html",
+            "png": "exports/C-04.png",
+            "annotated": "exports/C-04.annotated.png"
+          },
+          "elements": [
+            {
+              "id": "runner",
+              "kind": "label",
+              "box": {
+                "x": 842.7,
+                "y": 96,
+                "w": 141.3,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "content-block",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 216,
+                "w": 888,
+                "h": 176.8
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "label",
+              "kind": "label",
+              "box": {
+                "x": 96,
+                "y": 216,
+                "w": 888,
+                "h": 42
+              },
+              "status": "fixed",
+              "required": false
+            },
+            {
+              "id": "practice-title",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 274,
+                "w": 888,
+                "h": 118.8
+              },
+              "status": "adaptable",
+              "required": false,
+              "ink": {
+                "x": 224,
+                "y": 284,
+                "w": 757,
+                "h": 98
+              },
+              "sample": true,
+              "sample_text": "وقفة الـ 3 أنفاس قبل الـ«آه»"
+            },
+            {
+              "id": "steps",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 560,
+                "w": 888,
+                "h": 602
+              },
+              "status": "adaptable",
+              "required": false,
+              "sample": true,
+              "sample_text": "1\nلما حد يطلب منك حاجة، خدي نفس عميق قبل ما تردّي.\n2\nاسألي جسمك: حاسة بإيه دلوقتي؟ تقل؟ راحة؟\n3\nقولي: «هرد عليكي كمان شوية»… وإدّي نفسك وقت."
+            },
+            {
+              "id": "logo",
+              "kind": "logo",
+              "box": {
+                "x": 96,
+                "y": 1288,
+                "w": 175,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            },
+            {
+              "id": "nav",
+              "kind": "text",
+              "box": {
+                "x": 827.2,
+                "y": 1288,
+                "w": 156.8,
+                "h": 56
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "counter",
+              "kind": "nav-counter",
+              "box": {
+                "x": 827.2,
+                "y": 1301,
+                "w": 84.8,
+                "h": 30
+              },
+              "status": "fixed",
+              "required": true,
+              "text": "04 / 05"
+            },
+            {
+              "id": "swipe-arrow",
+              "kind": "nav-arrow",
+              "box": {
+                "x": 928,
+                "y": 1288,
+                "w": 56,
+                "h": 56
+              },
+              "status": "fixed",
+              "required": true
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "role": "closing",
+          "description": "Closing — stacked logo, one line, lavender (primary) + white (secondary) pills, handle; no arrow",
+          "files": {
+            "html": "templates/C-05.html",
+            "png": "exports/C-05.png",
+            "annotated": "exports/C-05.annotated.png"
+          },
+          "elements": [
+            {
+              "id": "closing-block",
+              "kind": "text",
+              "box": {
+                "x": 96,
+                "y": 248,
+                "w": 888,
+                "h": 944
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "logo",
+              "kind": "logo",
+              "box": {
+                "x": 390,
+                "y": 379.5,
+                "w": 300,
+                "h": 237
+              },
+              "status": "fixed",
+              "required": true
+            },
+            {
+              "id": "closing-line",
+              "kind": "text",
+              "box": {
+                "x": 140,
+                "y": 688.5,
+                "w": 800,
+                "h": 168
+              },
+              "status": "adaptable",
+              "required": false,
+              "ink": {
+                "x": 260,
+                "y": 707,
+                "w": 561,
+                "h": 146
+              },
+              "sample": true,
+              "sample_text": "لو البوست ده لمسك، احفظيه… وابعتيه لحد محتاج يسمعه."
+            },
+            {
+              "id": "cta-pills",
+              "kind": "text",
+              "box": {
+                "x": 300.7,
+                "y": 904.5,
+                "w": 478.6,
+                "h": 80
+              },
+              "status": "adaptable",
+              "required": false,
+              "sample": true,
+              "sample_text": "احفظي البوست\nشاركيه"
+            },
+            {
+              "id": "handle",
+              "kind": "text",
+              "box": {
+                "x": 417.9,
+                "y": 1024.5,
+                "w": 244.3,
+                "h": 36
+              },
+              "status": "adaptable",
+              "required": false,
+              "text": "@coachyasminnasr"
+            },
+            {
+              "id": "nav",
+              "kind": "text",
+              "box": {
+                "x": 900.6,
+                "y": 1288,
+                "w": 83.4,
+                "h": 56
+              },
+              "status": "adaptable",
+              "required": false
+            },
+            {
+              "id": "counter",
+              "kind": "nav-counter",
+              "box": {
+                "x": 900.6,
+                "y": 1301,
+                "w": 83.4,
+                "h": 30
+              },
+              "status": "fixed",
+              "required": true,
+              "text": "05 / 05"
+            }
+          ]
+        }
+      ],
+      "fixed": [
+        "navigation (counter + arrow) bottom-right on every slide, no arrow on the last",
+        "small logo bottom-left on cover and inner slides",
+        "runner label top-right on inner slides",
+        "inner content anchored to fixed tops (216 / 500) so it lines up on swipe"
+      ],
+      "adaptable": [
+        "number of C02 slides (repeat per point)",
+        "copy",
+        "2–4 practice steps"
+      ],
+      "optional": [
+        "C03 aside line",
+        "C04 practice slide",
+        "handle line on closing"
+      ],
+      "sequence_rule": "cover → C02 × n (one per point) → C03 / C04 as needed → C05. Counter total = real number of slides."
+    },
+    {
+      "name": "Concept Explainer",
+      "group": "Educational",
+      "purpose": "Define one concept simply, then list its signs or key points — a dictionary entry with warmth",
+      "use_cases": [
+        "codependency, shame vs guilt, masculine/feminine energy, somatic thinking",
+        "definitions",
+        "'what does X mean'"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror: left-aligned, numbers on the left)"
+      ],
+      "ground": "split: Muted Lavender band 0–584 full-bleed / offwhite below",
+      "image": null,
+      "fixed": [
+        "plum band height 584",
+        "term bottom-anchored in band in plum-deep",
+        "definition → label → numbered points order",
+        "logo"
+      ],
+      "adaptable": [
+        "term 1-2 lines",
+        "definition 2-3 lines",
+        "3-4 points"
+      ],
+      "optional": [
+        "points (definition-only post)",
+        "points label"
+      ],
+      "id": "E02",
+      "elements": [
+        {
+          "id": "plum-band",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 584
+          },
+          "status": "fixed",
+          "note": "full-bleed Muted Lavender #A696C8, height 584",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 840.5,
+            "y": 96,
+            "w": 143.5,
+            "h": 42
+          },
+          "style": "ar-label in plum-deep + offwhite dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "term",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 371.6,
+            "w": 888,
+            "h": 140.4
+          },
+          "ink": {
+            "x": 341,
+            "y": 398,
+            "w": 637,
+            "h": 99
+          },
+          "style": "ar-display in plum-deep",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 28,
+          "note": "bottom-anchored in the band: last baseline sits 72px above the band edge; 2 lines grow upward",
+          "sample": true,
+          "sample_text": "الاعتمادية العاطفية"
+        },
+        {
+          "id": "body-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 664,
+            "w": 888,
+            "h": 483
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, top 664",
+          "required": false
+        },
+        {
+          "id": "definition",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 664,
+            "w": 888,
+            "h": 136
+          },
+          "style": "ar-body",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 120,
+          "sample": true,
+          "sample_text": "لما إحساسك بقيمتك وأمانك يبقى متعلّق بشخص تاني، لدرجة إنك تنسي نفسك واحتياجاتك."
+        },
+        {
+          "id": "points-label",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 848,
+            "w": 888,
+            "h": 42
+          },
+          "style": "ar-label",
+          "status": "optional",
+          "max_chars": 20,
+          "required": false
+        },
+        {
+          "id": "points",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 906,
+            "w": 888,
+            "h": 241
+          },
+          "style": "ar-body rows; numerals Lyon Medium 44 lavender-deep, Western digits",
+          "status": "adaptable",
+          "max_lines": 4,
+          "max_chars": 40,
+          "note": "3-4 one-line points, 8px between rows; gap 48 before label, 16 after",
+          "required": false,
+          "sample": true,
+          "sample_text": "1\nبتحسّي بالذنب لما تقولي «لأ»\n2\nمزاجك مربوط بمزاجه\n3\nبتخافي من الوحدة أكتر من الأذى"
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/E02.html",
+        "png": "exports/E02.png",
+        "annotated": "exports/E02.annotated.png",
+        "prompt": "prompts/E02.md"
+      }
+    },
+    {
+      "name": "Story with a Photo · A Grayscale + 45° brand wash",
+      "group": "Story & proof",
+      "variant_of": "P01",
+      "purpose": "Yasmin's journey or a real moment: one full photo + one short story line",
+      "use_cases": [
+        "Yasmin's story",
+        "life moments",
+        "reflections with a photo"
+      ],
+      "use_when": "emotional, contemplative or low-quality photos; unifies mixed photos into the brand mood",
+      "type": "static",
+      "ground": "photo",
+      "image": {
+        "role": "humanises / sets mood",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440
+        },
+        "focal": {
+          "x": 120,
+          "y": 80,
+          "w": 840,
+          "h": 640
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 880,
+            "w": 888,
+            "h": 336
+          }
+        ],
+        "treatment": "Grayscale photo multiplied by a 45° Soft Blush→Muted Lavender gradient, then an Off-White scrim from the bottom-right corner: linear-gradient(to top left, Off-White 96% 0%, 88% 26%, 0 50%). Text Plum.",
+        "placement_options": [
+          "bottom text band (built)",
+          "top band if subject is low: mirror scrim direction"
+        ],
+        "generation_prompt": "Only for non-person mood photos (never a stand-in for Yasmin): [scene], soft natural light, warm muted tones, subject in the upper half, lower 40% calm and low-detail, vertical 3:4, no text, no logos."
+      },
+      "fixed": [
+        "text bottom-right band",
+        "logo bottom-centre",
+        "treatment recipe for this variant"
+      ],
+      "adaptable": [
+        "photo",
+        "story 2-3 lines"
+      ],
+      "optional": [
+        "series label"
+      ],
+      "id": "P01-A",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "note": "supplied photo; object-fit cover, focal point 50% 20%",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "gradient-wash",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "text-scrim",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "story-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 904.4,
+            "w": 888,
+            "h": 295.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, bottom edge at y 1200 (D: top 952)",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 840.1,
+            "y": 904.4,
+            "w": 143.9,
+            "h": 42
+          },
+          "style": "ar-label in lavender-deep + blush dot",
+          "status": "optional",
+          "max_chars": 20,
+          "required": false
+        },
+        {
+          "id": "story",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 962.4,
+            "w": 888,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 347,
+            "y": 972,
+            "w": 634,
+            "h": 236
+          },
+          "style": "ar-h1 in plum",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 55,
+          "sample": true,
+          "sample_text": "التعافي بيبدأ من جوّه…\nمش من اللي حواليّا."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/P01-A.html",
+        "png": "exports/P01-A.png",
+        "annotated": "exports/P01-A.annotated.png",
+        "prompt": "prompts/P01-A.md"
+      }
+    },
+    {
+      "name": "Story with a Photo · B Full colour + text-side fade",
+      "group": "Story & proof",
+      "variant_of": "P01",
+      "purpose": "Yasmin's journey or a real moment: one full photo + one short story line",
+      "use_cases": [
+        "Yasmin's story",
+        "life moments",
+        "reflections with a photo"
+      ],
+      "use_when": "warm, bright, good-quality photos of Yasmin or real moments you want shown true to life",
+      "type": "static",
+      "ground": "photo",
+      "image": {
+        "role": "humanises / sets mood",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440
+        },
+        "focal": {
+          "x": 120,
+          "y": 80,
+          "w": 840,
+          "h": 640
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 880,
+            "w": 888,
+            "h": 336
+          }
+        ],
+        "treatment": "Photo untouched in full colour. Off-White fade from the text side only: linear-gradient(to top, Off-White 97% 0%, 90% 30%, 0 56%). Text Plum.",
+        "placement_options": [
+          "bottom text band (built)",
+          "top band if subject is low: mirror scrim direction"
+        ],
+        "generation_prompt": "Only for non-person mood photos (never a stand-in for Yasmin): [scene], soft natural light, warm muted tones, subject in the upper half, lower 40% calm and low-detail, vertical 3:4, no text, no logos."
+      },
+      "fixed": [
+        "text bottom-right band",
+        "logo bottom-centre",
+        "treatment recipe for this variant"
+      ],
+      "adaptable": [
+        "photo",
+        "story 2-3 lines"
+      ],
+      "optional": [
+        "series label"
+      ],
+      "id": "P01-B",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "note": "supplied photo; object-fit cover, focal point 50% 20%",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "text-scrim",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "story-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 904.4,
+            "w": 888,
+            "h": 295.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, bottom edge at y 1200 (D: top 952)",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 840.1,
+            "y": 904.4,
+            "w": 143.9,
+            "h": 42
+          },
+          "style": "ar-label in lavender-deep + blush dot",
+          "status": "optional",
+          "max_chars": 20,
+          "required": false
+        },
+        {
+          "id": "story",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 962.4,
+            "w": 888,
+            "h": 237.6
+          },
+          "ink": {
+            "x": 347,
+            "y": 972,
+            "w": 634,
+            "h": 236
+          },
+          "style": "ar-h1 in plum",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 55,
+          "sample": true,
+          "sample_text": "التعافي بيبدأ من جوّه…\nمش من اللي حواليّا."
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/P01-B.html",
+        "png": "exports/P01-B.png",
+        "annotated": "exports/P01-B.annotated.png",
+        "prompt": "prompts/P01-B.md"
+      }
+    },
+    {
+      "name": "Masterclass Invitation · B Side portrait + icon list + full button",
+      "group": "Offers & invitations",
+      "purpose": "Invitation with Yasmin on the end side and the title on the start side; details as an icon list; a strong full-width CTA button",
+      "use_cases": [
+        "free masterclass",
+        "live sessions",
+        "free coaching calls",
+        "workshops"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (same centred layout)"
+      ],
+      "ground": "studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+      "image": {
+        "role": "humanises — Yasmin as host",
+        "frame": {
+          "x": -70,
+          "y": 216,
+          "w": 620,
+          "h": 877
+        },
+        "focal": {
+          "x": 380,
+          "y": 160,
+          "w": 360,
+          "h": 360
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 672,
+            "w": 888,
+            "h": 672
+          }
+        ],
+        "treatment": "Yasmin cut-out, grayscale, on the LEFT (end side), mask opaque to 55% → transparent at 78%",
+        "generation_prompt": "never generate — use a supplied photo of Yasmin, background removed"
+      },
+      "fixed": [
+        "house frame",
+        "portrait on end side / title column on start side",
+        "icon list",
+        "full-width plum CTA button"
+      ],
+      "adaptable": [
+        "title",
+        "date/time/place values",
+        "kicker and CTA wording"
+      ],
+      "optional": [
+        "4th row/card for price",
+        "note under time (e.g. بتوقيت القاهرة)"
+      ],
+      "variant_of": "O01",
+      "id": "O01-B",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "house-frame",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "note": "Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo.",
+          "file": "brand/frame-layout-gradient.png",
+          "required": false
+        },
+        {
+          "id": "title-block",
+          "kind": "shape",
+          "box": {
+            "x": 484,
+            "y": 288,
+            "w": 500,
+            "h": 428.1
+          },
+          "status": "fixed",
+          "note": "start-side column x 484–984 (w 500), top 288, right-aligned: kicker pill then title 32px below",
+          "required": false
+        },
+        {
+          "id": "kicker",
+          "kind": "label",
+          "box": {
+            "x": 484,
+            "y": 288,
+            "w": 500,
+            "h": 62
+          },
+          "style": "off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 30,
+          "note": "event type · format"
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 484,
+            "y": 382,
+            "w": 500,
+            "h": 334.1
+          },
+          "ink": {
+            "x": 636,
+            "y": 396,
+            "w": 348,
+            "h": 320
+          },
+          "style": "Lyon Black 96 / 1.16 off-white, #79689C under-bars",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 24,
+          "note": "one word or short phrase per line",
+          "sample": true,
+          "sample_text": "استرجعي\nقوّتك\nوقيمتك"
+        },
+        {
+          "id": "details-list",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 872,
+            "w": 888,
+            "h": 288
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "from y 872, rows 88 tall 12 apart: 80px off-white circle with lavender-deep line icon (44px) + value Lyon Medium 44 plum-deep (+ optional note Tajawal Medium 28 plum-deep). 2–4 rows.",
+          "sample": true,
+          "sample_text": "الخميس 4 ديسمبر\n8 مساءً\nبتوقيت القاهرة\nأونلاين على زووم"
+        },
+        {
+          "id": "cta-button",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1208,
+            "w": 888,
+            "h": 112
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "off-white pill 888x112 at y 1208, soft lavender shadow; Tajawal Bold 40 plum-deep + lavender-deep arrow ←",
+          "sample": true,
+          "sample_text": "احجزي مكانك مجانًا\n←"
+        }
+      ],
+      "files": {
+        "html": "templates/O01-B.html",
+        "png": "exports/O01-B.png",
+        "annotated": "exports/O01-B.annotated.png",
+        "prompt": "prompts/O01-B.md"
+      }
+    },
+    {
+      "name": "Masterclass Invitation · D Title + subtitle + icon chips + plum button",
+      "group": "Offers & invitations",
+      "purpose": "Centred invitation with a subtitle that says what she will gain, compact icon chips for details, and a plum CTA button",
+      "use_cases": [
+        "free masterclass",
+        "live sessions",
+        "free coaching calls",
+        "workshops"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (same centred layout)"
+      ],
+      "ground": "studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+      "image": {
+        "role": "humanises — Yasmin as host",
+        "frame": {
+          "x": 250,
+          "y": 72,
+          "w": 580,
+          "h": 820
+        },
+        "focal": {
+          "x": 380,
+          "y": 160,
+          "w": 360,
+          "h": 360
+        },
+        "quiet_areas": [
+          {
+            "x": 96,
+            "y": 672,
+            "w": 888,
+            "h": 672
+          }
+        ],
+        "treatment": "Yasmin cut-out, grayscale, centred; mask opaque to 48% → transparent at 68%",
+        "generation_prompt": "never generate — use a supplied photo of Yasmin, background removed"
+      },
+      "fixed": [
+        "house frame",
+        "centred stack: kicker → title → subtitle → chips → button",
+        "plum CTA with blush ring"
+      ],
+      "adaptable": [
+        "title",
+        "date/time/place values",
+        "kicker and CTA wording"
+      ],
+      "optional": [
+        "4th row/card for price",
+        "note under time (e.g. بتوقيت القاهرة)"
+      ],
+      "variant_of": "O01",
+      "id": "O01-D",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "adaptable",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "house-frame",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1440
+          },
+          "status": "fixed",
+          "note": "Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo.",
+          "file": "brand/frame-layout-gradient.png",
+          "required": false
+        },
+        {
+          "id": "kicker",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 544,
+            "w": 888,
+            "h": 62
+          },
+          "style": "off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 30,
+          "note": "centred at y 544"
+        },
+        {
+          "id": "title-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 616,
+            "w": 888,
+            "h": 372.7
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 616,
+            "w": 888,
+            "h": 237.1
+          },
+          "ink": {
+            "x": 244,
+            "y": 624,
+            "w": 592,
+            "h": 231
+          },
+          "style": "Lyon Black 104 / 1.14 off-white, #79689C under-bars, centred at y 616",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 26,
+          "sample": true,
+          "sample_text": "استرجعي قوّتك\nوقيمتك"
+        },
+        {
+          "id": "subtitle",
+          "kind": "text",
+          "box": {
+            "x": 140,
+            "y": 877.1,
+            "w": 800,
+            "h": 111.6
+          },
+          "style": "Tajawal Medium 36 / 1.55 plum-deep, centred, max width 800, 24px under the title",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 90,
+          "note": "the promise: what she will understand/gain, in one warm sentence",
+          "sample": true,
+          "sample_text": "ساعة مع ياسمين تفهمي فيها ليه بتنسي نفسك في علاقاتك، وإزاي ترجعي لها خطوة بخطوة."
+        },
+        {
+          "id": "details-chips",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1040,
+            "w": 888,
+            "h": 72
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "one centred row at y 1040, 12px gaps: off-white pills 72 tall, padding 0 24, line icon 34px lavender-deep + value Tajawal Medium 30 plum; 2–3 chips, values max 16 chars",
+          "sample": true,
+          "sample_text": "الخميس 4 ديسمبر\n8 مساءً\nعلى زووم"
+        },
+        {
+          "id": "cta-button",
+          "kind": "shape",
+          "box": {
+            "x": 160,
+            "y": 1180,
+            "w": 760,
+            "h": 112
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "off-white pill 760x112 centred at y 1180 with a 6px Soft Blush 75% ring; Tajawal Bold 40 plum-deep + lavender-deep arrow ←",
+          "sample": true,
+          "sample_text": "احجزي مكانك مجانًا\n←"
+        }
+      ],
+      "files": {
+        "html": "templates/O01-D.html",
+        "png": "exports/O01-D.png",
+        "annotated": "exports/O01-D.annotated.png",
+        "prompt": "prompts/O01-D.md"
+      }
+    },
+    {
+      "name": "Guide / Program",
+      "group": "Offers & invitations",
+      "purpose": "Promote a free guide (lead magnet) or the 3-month program: a cover mockup built from brand parts, the promise, one CTA",
+      "use_cases": [
+        "free guide '5 Hidden Blocks'",
+        "3-month program launch (cover → program name)",
+        "workbooks, journals"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror; cover text left-aligned)"
+      ],
+      "ground": "offwhite with a blush stage panel 1080x800 at top (bottom corners radius 80)",
+      "image": null,
+      "fixed": [
+        "blush stage + tilted plum cover",
+        "centred promise → CTA",
+        "logo bottom-centre"
+      ],
+      "adaptable": [
+        "cover title/tag",
+        "headline",
+        "CTA wording"
+      ],
+      "optional": [
+        "subtitle",
+        "real cover image of the product instead of the live mockup (same box, same tilt)"
+      ],
+      "id": "O02",
+      "elements": [
+        {
+          "id": "blush-stage",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 800
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 805.7,
+            "y": 96,
+            "w": 178.3,
+            "h": 42
+          },
+          "style": "ar-label in plum + offwhite dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "guide-cover",
+          "kind": "shape",
+          "box": {
+            "x": 300,
+            "y": 148,
+            "w": 480,
+            "h": 600
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "live book mockup in box (300,148) 480x600, rotated -3°: off-white page block offset 14px left / 12px down with fine page lines on the left and bottom edges; lavender cover 452x576 radius 6/18/18/6, gradient 160° #BCB0DA→#A696C8→#9384B9, shadow 18 26 44 lavender-deep 30%; 26px shaded spine on the right; white sheen 115° 28%→0 at 40%; off-white phoenix ghost at 22% bleeding off the cover's left. Cover content centred: off-white pill tag (Tajawal Bold 22 plum-deep), 56px, title Lyon Medium 62/1.25 plum-deep (2-3 lines), 24px, sub Tajawal Medium 26 plum-deep, author 'ياسمين نصر' Lyon 28 plum-deep 80% at the bottom.",
+          "sample": true,
+          "sample_text": "دليل مجاني\nاكسري دايرة\nالاعتمادية\n5 عوائق خفية مخلياكي محلّك\nياسمين نصر"
+        },
+        {
+          "id": "copy-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 840,
+            "w": 888,
+            "h": 286
+          },
+          "status": "fixed",
+          "note": "centred, top 840",
+          "required": false
+        },
+        {
+          "id": "headline",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 840,
+            "w": 888,
+            "h": 216
+          },
+          "ink": {
+            "x": 348,
+            "y": 860,
+            "w": 384,
+            "h": 204
+          },
+          "style": "Lyon Medium 80 / 1.35 plum, centred",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 32,
+          "note": "the promise / hook",
+          "sample": true,
+          "sample_text": "5 عوائق خفية\nمخلياكي محلّك"
+        },
+        {
+          "id": "subtitle",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1072,
+            "w": 888,
+            "h": 54
+          },
+          "style": "Tajawal Medium 36 / 1.5 lavender-deep, centred",
+          "status": "optional",
+          "max_lines": 1,
+          "max_chars": 45,
+          "required": false,
+          "sample": true,
+          "sample_text": "اعرفيها… وابدئي تتحرري منها النهارده."
+        },
+        {
+          "id": "cta-button",
+          "kind": "shape",
+          "box": {
+            "x": 180,
+            "y": 1140,
+            "w": 720,
+            "h": 104
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "Muted Lavender pill 720x104 centred at y 1140; Tajawal Bold 38 plum-deep + off-white ←",
+          "sample": true,
+          "sample_text": "حمّلي الدليل مجانًا\n←"
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/O02.html",
+        "png": "exports/O02.png",
+        "annotated": "exports/O02.annotated.png",
+        "prompt": "prompts/O02.md"
+      }
+    },
+    {
+      "name": "Testimonial",
+      "group": "Story & proof",
+      "purpose": "A client's words about her change, with one concrete result and a discreet identity",
+      "use_cases": [
+        "client testimonials",
+        "program results",
+        "social proof before launches"
+      ],
+      "type": "static",
+      "language_variants": [
+        "ar (built)",
+        "en (LTR mirror)"
+      ],
+      "ground": "Lavender shade #79689C flat, full bleed — all text off-white",
+      "image": null,
+      "fixed": [
+        "#79689C ground, off-white text",
+        "testimonial → result pill → client row",
+        "blush initials circle",
+        "reversed logo"
+      ],
+      "adaptable": [
+        "testimonial 3-5 lines",
+        "result",
+        "name/context"
+      ],
+      "optional": [
+        "result pill",
+        "client context",
+        "client photo instead of initials (consent only)"
+      ],
+      "id": "P02",
+      "elements": [
+        {
+          "id": "series-label",
+          "kind": "label",
+          "box": {
+            "x": 782.4,
+            "y": 96,
+            "w": 201.6,
+            "h": 42
+          },
+          "style": "ar-label in off-white + blush dot",
+          "status": "fixed",
+          "required": true,
+          "max_chars": 20
+        },
+        {
+          "id": "quote-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 360,
+            "w": 888,
+            "h": 411.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, top 360",
+          "required": false
+        },
+        {
+          "id": "testimonial",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 360,
+            "w": 888,
+            "h": 297.6
+          },
+          "ink": {
+            "x": 348,
+            "y": 381,
+            "w": 639,
+            "h": 275
+          },
+          "style": "Lyon Regular 64 / 1.55, off-white",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 5,
+          "max_chars": 140,
+          "note": "the client's own words, lightly edited only for length; no quote marks needed",
+          "sample": true,
+          "sample_text": "كنت فاكرة إن الحب يعني إني أنسى نفسي. مع ياسمين اتعلّمت إن أول حب لازم يكون لنفسي."
+        },
+        {
+          "id": "result-pill",
+          "kind": "label",
+          "box": {
+            "x": 465.8,
+            "y": 705.6,
+            "w": 518.2,
+            "h": 66
+          },
+          "style": "blush-tint #F6DEDD pill; 'النتيجة:' Tajawal Bold 30 + result Tajawal Medium 30, plum-deep",
+          "status": "optional",
+          "max_chars": 36,
+          "note": "48px below the testimonial; one concrete change, in her words",
+          "required": false,
+          "sample": true,
+          "sample_text": "النتيجة:\nبقيت أقول «لأ» من غير ذنب"
+        },
+        {
+          "id": "client",
+          "kind": "shape",
+          "box": {
+            "x": 572.2,
+            "y": 968,
+            "w": 411.8,
+            "h": 112
+          },
+          "status": "fixed",
+          "note": "row at top 968: initials circle (start side) + 28px + name/context",
+          "required": false
+        },
+        {
+          "id": "initials",
+          "kind": "portrait",
+          "box": {
+            "x": 872,
+            "y": 968,
+            "w": 112,
+            "h": 112
+          },
+          "style": "112px circle, Soft Blush fill, Lyon Medium 44 plum-deep",
+          "status": "fixed",
+          "required": true,
+          "note": "initials by default for privacy; a client photo only with written consent",
+          "sample": true,
+          "sample_text": "س.م"
+        },
+        {
+          "id": "client-name",
+          "kind": "text",
+          "box": {
+            "x": 572.2,
+            "y": 974.4,
+            "w": 271.8,
+            "h": 57.2
+          },
+          "style": "Lyon Medium 44 / 1.3, off-white",
+          "status": "adaptable",
+          "required": true,
+          "max_chars": 20,
+          "note": "first name + initial, or anonymous by request",
+          "sample": true,
+          "sample_text": "سارة م."
+        },
+        {
+          "id": "client-context",
+          "kind": "text",
+          "box": {
+            "x": 572.2,
+            "y": 1031.6,
+            "w": 271.8,
+            "h": 42
+          },
+          "style": "Tajawal Medium 28, off-white",
+          "status": "optional",
+          "max_chars": 32,
+          "required": false,
+          "sample": true,
+          "sample_text": "خريجة برنامج الـ 3 شهور"
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 440,
+            "y": 1280,
+            "w": 200,
+            "h": 64
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-reversed-offwhite.png"
+        }
+      ],
+      "files": {
+        "html": "templates/P02.html",
+        "png": "exports/P02.png",
+        "annotated": "exports/P02.annotated.png",
+        "prompt": "prompts/P02.md"
+      }
+    },
+    {
+      "group": "Reels",
+      "type": "static",
+      "ground": "vertical gradient studio grey #CACACA → #C4C2C8 → #A7A1B2 → Muted Lavender #A696C8",
+      "image": {
+        "role": "humanises — Yasmin as host",
+        "treatment": "Yasmin cut-out, grayscale, contained & top-anchored, mask opaque to 48% → transparent at 70%",
+        "generation_prompt": "never generate — supplied photo of Yasmin, background removed",
+        "frame": {
+          "x": 150,
+          "y": 178,
+          "w": 780,
+          "h": 1102
+        }
+      },
+      "name": "Reel Feed Thumbnail (3:4)",
+      "purpose": "The 3:4 image the Reel shows in the profile grid — same design as R01, re-composed so it sits with the static posts",
+      "use_cases": [
+        "grid preview of every Reel (upload as the custom profile-grid crop)"
+      ],
+      "fixed": [
+        "gradient",
+        "cut-out photo",
+        "stacked logo top-left inside the grid crop",
+        "barred hook inside the safe zone"
+      ],
+      "adaptable": [
+        "photo",
+        "hook"
+      ],
+      "optional": [],
+      "vertical_balance": "photo-top → hook-ink-bottom block centred in the safe band (equal gaps ±10px); photo and hook share one centre axis",
+      "id": "R02",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 150,
+            "y": 178,
+            "w": 780,
+            "h": 1102
+          },
+          "status": "adaptable",
+          "note": "(150,178) 780×1102",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 96,
+            "y": 96,
+            "w": 150,
+            "h": 119
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "150×119 at (96,96)",
+          "file": "brand/logo-stacked-reversed-offwhite.png"
+        },
+        {
+          "id": "hook-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 978,
+            "w": 888,
+            "h": 282.7
+          },
+          "status": "fixed",
+          "note": "centred, top 978",
+          "required": false
+        },
+        {
+          "id": "hook",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 978,
+            "w": 888,
+            "h": 282.7
+          },
+          "ink": {
+            "x": 219,
+            "y": 983,
+            "w": 642,
+            "h": 279
+          },
+          "style": "Lyon Black 124 / 1.14 off-white, #79689C under-bars",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 24,
+          "sample": true,
+          "sample_text": "ليه بنخاف\nنكون لوحدنا؟"
+        }
+      ],
+      "files": {
+        "html": "templates/R02.html",
+        "png": "exports/R02.png",
+        "annotated": "exports/R02.annotated.png",
+        "prompt": "prompts/R02.md"
+      }
+    },
+    {
+      "name": "Episode Feed Thumbnail",
+      "group": "Podcast · كرمة",
+      "purpose": "Each episode's post in the Instagram grid: show logo, Yasmin, episode number, title, where to watch",
+      "use_cases": [
+        "every كرمة episode announcement / clip cover in the grid"
+      ],
+      "type": "static",
+      "ground": "Muted Lavender + Soft Blush radial glow",
+      "image": {
+        "role": "host",
+        "frame": {
+          "x": 220,
+          "y": 372,
+          "w": 640,
+          "h": 905
+        },
+        "treatment": "Yasmin cut-out, grayscale, mask opaque to 52% → transparent at 74%",
+        "generation_prompt": "never generate"
+      },
+      "fixed": [
+        "show logo top",
+        "episode pill → barred title → watch chip",
+        "lavender + blush glow"
+      ],
+      "adaptable": [
+        "title",
+        "episode number",
+        "portrait"
+      ],
+      "optional": [],
+      "id": "K02",
+      "elements": [
+        {
+          "id": "glow",
+          "kind": "background",
+          "box": {
+            "x": 40,
+            "y": 420,
+            "w": 1000,
+            "h": 1000
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "show-logo",
+          "kind": "logo",
+          "box": {
+            "x": 330,
+            "y": 96,
+            "w": 420,
+            "h": 258
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "420×258 centred at y 96",
+          "file": "brand/podcast-logo-karma-offwhite.png"
+        },
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 220,
+            "y": 372,
+            "w": 640,
+            "h": 905
+          },
+          "status": "adaptable",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "episode-number",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 872,
+            "w": 888,
+            "h": 58
+          },
+          "style": "Off-White pill, Tajawal Bold 30 plum-deep",
+          "status": "fixed",
+          "required": true,
+          "note": "'الحلقة NN', 2-digit Western"
+        },
+        {
+          "id": "title-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 944,
+            "w": 888,
+            "h": 237.1
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 944,
+            "w": 888,
+            "h": 237.1
+          },
+          "ink": {
+            "x": 235,
+            "y": 959,
+            "w": 610,
+            "h": 249
+          },
+          "style": "Lyon Black 104 / 1.14 off-white, #79689C under-bars",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 26,
+          "sample": true,
+          "sample_text": "الحب مش إنك\nتنسي نفسك"
+        },
+        {
+          "id": "watch-chip",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 1262,
+            "w": 888,
+            "h": 64
+          },
+          "style": "#79689C pill 64 tall, Off-White Tajawal Bold 28 + simple play-screen line icon",
+          "status": "fixed",
+          "required": true,
+          "note": "'الحلقة كاملة على يوتيوب' — never the YouTube logo"
+        }
+      ],
+      "files": {
+        "html": "templates/K02.html",
+        "png": "exports/K02.png",
+        "annotated": "exports/K02.annotated.png",
+        "prompt": "prompts/K02.md"
+      }
+    },
+    {
+      "name": "Episode Details",
+      "group": "Podcast · كرمة",
+      "purpose": "What the episode is about: number, title, one-line description, 3 topics, where/how long/when",
+      "use_cases": [
+        "episode launch post (2nd slide or standalone)",
+        "YouTube community post image"
+      ],
+      "type": "static",
+      "ground": "Off-White → lavender mist; Muted Lavender header 1080×400 with rounded bottom corners",
+      "image": null,
+      "fixed": [
+        "lavender header + show logo",
+        "pill on the header edge",
+        "title → description → topics → chips",
+        "Yasmin Nasr logo bottom-left"
+      ],
+      "adaptable": [
+        "all copy",
+        "3–4 topics",
+        "chips"
+      ],
+      "optional": [
+        "date chip"
+      ],
+      "id": "K03",
+      "elements": [
+        {
+          "id": "header",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 400
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "show-logo",
+          "kind": "logo",
+          "box": {
+            "x": 355,
+            "y": 100,
+            "w": 370,
+            "h": 228
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "370×228 centred at y 100",
+          "file": "brand/podcast-logo-karma-offwhite.png"
+        },
+        {
+          "id": "episode-number",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 368,
+            "w": 888,
+            "h": 58
+          },
+          "style": "Off-White pill straddling the header edge, Tajawal Bold 30 plum-deep, soft shadow",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "content-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 488,
+            "w": 888,
+            "h": 513.6
+          },
+          "status": "fixed",
+          "note": "right-aligned, w 888, top 488",
+          "required": false
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 488,
+            "w": 888,
+            "h": 108
+          },
+          "ink": {
+            "x": 247,
+            "y": 508,
+            "w": 733,
+            "h": 97
+          },
+          "style": "Lyon Medium 80 plum",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 40,
+          "sample": true,
+          "sample_text": "الحب مش إنك تنسي نفسك"
+        },
+        {
+          "id": "description",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 616,
+            "w": 888,
+            "h": 118.8
+          },
+          "style": "Tajawal 36 / 1.65 lavender-deep",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 3,
+          "max_chars": 110,
+          "sample": true,
+          "sample_text": "حلقة عن الفرق بين العطاء الصحي والاعتمادية، وإزاي تحبي من غير ما تختفي."
+        },
+        {
+          "id": "topics-label",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 774.8,
+            "w": 888,
+            "h": 42
+          },
+          "style": "ar-label",
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "topics",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 828.8,
+            "w": 888,
+            "h": 172.8
+          },
+          "style": "Tajawal Medium 36 / 1.6 plum, 14px blush dot per row",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 4,
+          "max_chars": 38,
+          "note": "3–4 topics, one line each",
+          "sample": true,
+          "sample_text": "ليه بنحس بالذنب لما نختار نفسنا\nعلامات إنك بتدّي أكتر من طاقتك\nتمرين بسيط ترجعي بيه لجسمك"
+        },
+        {
+          "id": "details-chips",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1120,
+            "w": 888,
+            "h": 72
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "row at y 1120: '#79689C' YouTube chip (off-white text + play-screen icon) first, then off-white chips with line icons: duration, date",
+          "sample": true,
+          "sample_text": "على يوتيوب\n45 دقيقة\nالخميس 4 ديسمبر"
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 96,
+            "y": 1288,
+            "w": 175,
+            "h": 56
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "175×56 bottom-left — ties the podcast to Yasmin's brand",
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/K03.html",
+        "png": "exports/K03.png",
+        "annotated": "exports/K03.annotated.png",
+        "prompt": "prompts/K03.md"
+      }
+    },
+    {
+      "name": "Episode Quote",
+      "group": "Podcast · كرمة",
+      "purpose": "One strong line from an episode, sourced to the episode — drives viewers to YouTube",
+      "use_cases": [
+        "quote from each episode",
+        "carousel slide 1 of an episode recap"
+      ],
+      "type": "static",
+      "ground": "Off-White; blush-tint quote panel",
+      "image": null,
+      "fixed": [
+        "show logo top",
+        "blush-tint quote panel",
+        "source chip",
+        "Yasmin Nasr logo bottom-centre"
+      ],
+      "adaptable": [
+        "quote"
+      ],
+      "optional": [],
+      "id": "K05",
+      "elements": [
+        {
+          "id": "show-logo",
+          "kind": "logo",
+          "box": {
+            "x": 375,
+            "y": 112,
+            "w": 330,
+            "h": 203
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "330×203 centred at y 112 (lavender version on off-white)",
+          "file": "brand/podcast-logo-karma-lavender.png"
+        },
+        {
+          "id": "quote-panel",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 392,
+            "w": 888,
+            "h": 720
+          },
+          "status": "fixed",
+          "note": "blush-tint #F6DEDD, radius 56, (96,392) 888×720, content centred, padding 0 80",
+          "required": false
+        },
+        {
+          "id": "quote",
+          "kind": "text",
+          "box": {
+            "x": 176,
+            "y": 553,
+            "w": 728,
+            "h": 324
+          },
+          "ink": {
+            "x": 273,
+            "y": 572,
+            "w": 534,
+            "h": 299
+          },
+          "style": "Lyon Regular 72 / 1.5 plum, centred, in « »",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 4,
+          "max_chars": 90,
+          "sample": true,
+          "sample_text": "«التعافي مش إنك ترجعي زي ما كنتي… التعافي إنك تتولدي من جديد.»"
+        },
+        {
+          "id": "speaker",
+          "kind": "text",
+          "box": {
+            "x": 455.5,
+            "y": 913,
+            "w": 169,
+            "h": 38
+          },
+          "style": "Tajawal Medium 32 lavender-deep",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "source-chip",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 1176,
+            "w": 888,
+            "h": 68
+          },
+          "style": "#79689C pill 68 tall, play-screen icon + 'من الحلقة NN · على يوتيوب' Tajawal Bold 30 off-white",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 452,
+            "y": 1288,
+            "w": 175,
+            "h": 56
+          },
+          "status": "fixed",
+          "required": true,
+          "file": "brand/logo-horizontal-gradient.png"
+        }
+      ],
+      "files": {
+        "html": "templates/K05.html",
+        "png": "exports/K05.png",
+        "annotated": "exports/K05.annotated.png",
+        "prompt": "prompts/K05.md"
+      }
+    }
+  ],
+  "color_rule": "Grounds, panels, cards, buttons and overlays use only Muted Lavender #A696C8, Soft Blush #ECBCBA, Soft Off-White #F1F2F2 and their tints (plus #79689C bars / #CACACA grey from Yasmin's own house frame). Plum and Plum-Deep are text ink only. When the full background is #79689C, every text element is Off-White #F1F2F2 (user rule 2026-11-22).",
+  "brand_handles": {
+    "instagram": "@coachyasminnasr"
+  },
+  "podcast": {
+    "name": "كرمة بودكاست",
+    "logos": [
+      "brand/podcast-logo-karma-lavender.png",
+      "brand/podcast-logo-karma-offwhite.png"
+    ],
+    "platforms_now": [
+      "YouTube"
+    ],
+    "format": "video podcast; audio platforms later",
+    "host": "Yasmin Nasr (solo)"
+  }
+}

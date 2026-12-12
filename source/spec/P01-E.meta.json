@@ -1,0 +1,92 @@
+{
+ "name": "Story with a Photo · E House frame (Yasmin's layout file)",
+ "group": "Story & proof",
+ "variant_of": "P01",
+ "purpose": "Yasmin's own layout file is the template: any grayscale photo of her underneath, the frame (gradient + logo lockup mark) on top, a barred headline as content",
+ "use_cases": [
+  "statements and invitations with Yasmin's photo",
+  "offers",
+  "announcements"
+ ],
+ "use_when": "any post led by a photo of Yasmin; the house look of her existing feed",
+ "type": "static",
+ "ground": "photo + brand/frame-layout-gradient.png overlay (transparent grey at top → solid #9587B4 lavender from y≈1150)",
+ "image": {
+  "role": "humanises — Yasmin's photo",
+  "frame": {
+   "x": 0,
+   "y": 0,
+   "w": 1080,
+   "h": 1440
+  },
+  "focal": {
+   "x": 300,
+   "y": 200,
+   "w": 520,
+   "h": 460
+  },
+  "quiet_areas": [
+   {
+    "x": 96,
+    "y": 936,
+    "w": 888,
+    "h": 400
+   }
+  ],
+  "treatment": "grayscale, full bleed, object-fit cover, anchored top; face in the upper half (y 160–700) so the frame's gradient fades her body into lavender. A plain/studio background works best; a cut-out on #C9C9C9 also works.",
+  "generation_prompt": "never generate — use a supplied photo of Yasmin"
+ },
+ "elements": {
+  "photo": {
+   "kind": "image",
+   "status": "adaptable",
+   "required": false,
+   "note": "content slot: any photo of Yasmin, grayscale; sample = her cut-out on studio grey"
+  },
+  "house-frame": {
+   "kind": "background",
+   "file": "brand/frame-layout-gradient.png",
+   "status": "fixed",
+   "note": "THE TEMPLATE LAYER — Yasmin's supplied layout PNG, placed 1:1 at (0,0) over the photo. Contains the gradient, the stacked logo + 'Codependency Coach' (50,59 → 240,181). Never edit, move or redraw its parts."
+  },
+  "phoenix-wings": {
+   "kind": "background",
+   "file": "brand/symbol-phoenix-offwhite.png",
+   "status": "optional",
+   "note": "1020x1596 at (30,860), 26% opacity, clipped by the canvas; wings frame the headline"
+  },
+  "story-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "centred, top 936"
+  },
+  "story": {
+   "kind": "text",
+   "style": "Lyon Black 900, 128 / 1.12, off-white, centred; a #79689C bar under each line covering 58–86% of the line height, 24px side padding",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 28
+  },
+  "sub-line": {
+   "kind": "text",
+   "style": "ar-body in plum-deep, centred",
+   "status": "optional",
+   "max_lines": 2,
+   "max_chars": 60
+  }
+ },
+ "fixed": [
+  "house frame layer (gradient + logo lockup) exactly as supplied",
+  "grayscale photo underneath",
+  "headline position and bar style"
+ ],
+ "adaptable": [
+  "photo",
+  "headline 1-2 lines"
+ ],
+ "optional": [
+  "phoenix wings",
+  "sub-line"
+ ]
+}

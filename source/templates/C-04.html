@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>C04 · Practice — Yasmin Nasr carousel</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="carousel.css">
+<style>
+  @font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Black.otf");font-weight:900}
+  body{background:linear-gradient(180deg,#F1F2F2 0%,#E4DEF0 100%)}
+  .anchor .ar-label{display:block}
+  .anchor .ar-h1{margin-top:16px}
+  .steps{position:absolute;left:96px;right:96px;top:560px;list-style:none}
+  .steps li{display:flex;align-items:flex-start;gap:28px;background:rgba(255,255,255,.7);border-radius:28px;padding:32px 40px}
+  .steps li+li{margin-top:16px}
+  .steps .n{width:64px;height:64px;border-radius:50%;background:var(--lavender);color:var(--plum-deep);flex:none;display:flex;align-items:center;justify-content:center;
+    font-family:"Lyon";font-weight:500;font-size:36px;padding-top:4px}
+  .steps .ar-body{line-height:1.5;padding-top:6px}
+</style>
+</head>
+<body data-canvas="1080x1440">
+  <div class="runner" data-el="runner"><span class="dot"></span><span class="ar ar-label" lang="ar">3 علامات</span></div>
+  <div class="anchor" data-el="content-block">
+    <span class="ar ar-label" data-el="label" lang="ar">جرّبي دلوقتي</span>
+    <p class="ar ar-h1 balance" data-el="practice-title" data-ink data-sample lang="ar">وقفة الـ 3 أنفاس قبل الـ«آه»</p>
+  </div>
+  <ol class="steps" data-el="steps" data-sample>
+    <li><span class="n">1</span><span class="ar ar-body" lang="ar">لما حد يطلب منك حاجة، خدي نفس عميق قبل ما تردّي.</span></li>
+    <li><span class="n">2</span><span class="ar ar-body" lang="ar">اسألي جسمك: حاسة بإيه دلوقتي؟ تقل؟ راحة؟</span></li>
+    <li><span class="n">3</span><span class="ar ar-body" lang="ar">قولي: «هرد عليكي كمان شوية»… وإدّي نفسك وقت.</span></li>
+  </ol>
+  <div class="logo-sm" data-el="logo"><img src="../brand/logo-horizontal-gradient.png" alt="Yasmin Nasr"></div>
+  <div class="nav on-light" data-el="nav">
+    <span class="count" data-el="counter">04 / 05</span>
+    <span class="arrow" data-el="swipe-arrow"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14h18M16 7l7 7-7 7"/></svg></span>
+  </div>
+</body>
+</html>

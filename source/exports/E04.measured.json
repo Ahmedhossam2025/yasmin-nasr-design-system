@@ -1,0 +1,127 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/E04.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "series-label",
+      "box": {
+        "x": 753.11,
+        "y": 96,
+        "w": 230.89,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "وقفة مع نفسك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    },
+    {
+      "id": "headline",
+      "box": {
+        "x": 96,
+        "y": 200,
+        "w": 888,
+        "h": 237.59
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "بتعملي كده من غير ما تاخدي بالك؟",
+      "font_family": "Lyon",
+      "font_size": 88,
+      "font_weight": "500",
+      "line_height": "118.8px",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true,
+      "ink": {
+        "x": 436,
+        "y": 220,
+        "w": 545,
+        "h": 218
+      }
+    },
+    {
+      "id": "checklist",
+      "box": {
+        "x": 96,
+        "y": 488,
+        "w": 888,
+        "h": 584
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "بتعتذري حتى لما مش غلطانة\nبتوافقي عشان تتجنّبي الزعل\nبتحسّي إنك مسؤولة عن مشاعر الكل\nبتأجّلي احتياجاتك لآخر اليوم\nبتقلقي لو حد سكت فجأة",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    },
+    {
+      "id": "footnote",
+      "box": {
+        "x": 96,
+        "y": 1112,
+        "w": 888,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو علّمتي على 3 أو أكتر… ده مش عيب، ده نداء إنك تهتمي بنفسك.",
+      "font_family": "Tajawal",
+      "font_size": 28,
+      "font_weight": "400",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

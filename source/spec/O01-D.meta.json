@@ -1,0 +1,110 @@
+{
+ "name": "Masterclass Invitation · D Title + subtitle + icon chips + plum button",
+ "group": "Offers & invitations",
+ "purpose": "Centred invitation with a subtitle that says what she will gain, compact icon chips for details, and a plum CTA button",
+ "use_cases": [
+  "free masterclass",
+  "live sessions",
+  "free coaching calls",
+  "workshops"
+ ],
+ "type": "static",
+ "language_variants": [
+  "ar (built)",
+  "en (same centred layout)"
+ ],
+ "ground": "studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+ "image": {
+  "role": "humanises — Yasmin as host",
+  "frame": {
+   "x": 250,
+   "y": 72,
+   "w": 580,
+   "h": 820
+  },
+  "focal": {
+   "x": 380,
+   "y": 160,
+   "w": 360,
+   "h": 360
+  },
+  "quiet_areas": [
+   {
+    "x": 96,
+    "y": 672,
+    "w": 888,
+    "h": 672
+   }
+  ],
+  "treatment": "Yasmin cut-out, grayscale, centred; mask opaque to 48% → transparent at 68%",
+  "generation_prompt": "never generate — use a supplied photo of Yasmin, background removed"
+ },
+ "elements": {
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable"
+  },
+  "house-frame": {
+   "kind": "background",
+   "file": "brand/frame-layout-gradient.png",
+   "status": "fixed",
+   "note": "Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo."
+  },
+  "kicker": {
+   "kind": "label",
+   "style": "off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 30,
+   "note": "centred at y 544"
+  },
+  "title-block": {
+   "kind": "shape",
+   "status": "fixed"
+  },
+  "title": {
+   "kind": "text",
+   "style": "Lyon Black 104 / 1.14 off-white, #79689C under-bars, centred at y 616",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 26
+  },
+  "cta-button": {
+   "kind": "shape",
+   "status": "fixed",
+   "required": true,
+   "note": "off-white pill 760x112 centred at y 1180 with a 6px Soft Blush 75% ring; Tajawal Bold 40 plum-deep + lavender-deep arrow ←"
+  },
+  "subtitle": {
+   "kind": "text",
+   "style": "Tajawal Medium 36 / 1.55 plum-deep, centred, max width 800, 24px under the title",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 90,
+   "note": "the promise: what she will understand/gain, in one warm sentence"
+  },
+  "details-chips": {
+   "kind": "shape",
+   "status": "adaptable",
+   "required": true,
+   "note": "one centred row at y 1040, 12px gaps: off-white pills 72 tall, padding 0 24, line icon 34px lavender-deep + value Tajawal Medium 30 plum; 2–3 chips, values max 16 chars"
+  }
+ },
+ "fixed": [
+  "house frame",
+  "centred stack: kicker → title → subtitle → chips → button",
+  "plum CTA with blush ring"
+ ],
+ "adaptable": [
+  "title",
+  "date/time/place values",
+  "kicker and CTA wording"
+ ],
+ "optional": [
+  "4th row/card for price",
+  "note under time (e.g. بتوقيت القاهرة)"
+ ],
+ "variant_of": "O01"
+}

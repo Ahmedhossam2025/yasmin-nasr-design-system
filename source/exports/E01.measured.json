@@ -1,0 +1,199 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/E01.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "series-label",
+      "box": {
+        "x": 791.55,
+        "y": 96,
+        "w": 192.45,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ما وراء الكلام",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "say-block",
+      "box": {
+        "x": 96,
+        "y": 365.8,
+        "w": 888,
+        "h": 198.39
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "اللي بنقوله\n\n«أنا خايفة أكون لوحدي»",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "say-label",
+      "box": {
+        "x": 96,
+        "y": 365.8,
+        "w": 888,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "اللي بنقوله",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "say-text",
+      "box": {
+        "x": 96,
+        "y": 423.8,
+        "w": 888,
+        "h": 140.39
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "«أنا خايفة أكون لوحدي»",
+      "font_family": "Lyon",
+      "font_size": 104,
+      "font_weight": "500",
+      "line_height": "140.4px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 148,
+        "y": 438,
+        "w": 832,
+        "h": 127
+      }
+    },
+    {
+      "id": "feel-card",
+      "box": {
+        "x": 96,
+        "y": 660.19,
+        "w": 888,
+        "h": 438
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "اللي بنحسّه فعلًا\n\nلو فضلت لوحدي، يبقى أنا مش مستاهلة الحب. ومش عارفة أصلًا أستمتع بصحبة نفسي.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "feel-label",
+      "box": {
+        "x": 160,
+        "y": 716.19,
+        "w": 760,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "اللي بنحسّه فعلًا",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "feel-text",
+      "box": {
+        "x": 160,
+        "y": 782.19,
+        "w": 760,
+        "h": 252
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو فضلت لوحدي، يبقى أنا مش مستاهلة الحب. ومش عارفة أصلًا أستمتع بصحبة نفسي.",
+      "font_family": "Lyon",
+      "font_size": 56,
+      "font_weight": "400",
+      "line_height": "84px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 374,
+        "y": 794,
+        "w": 544,
+        "h": 240
+      }
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

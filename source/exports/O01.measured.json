@@ -1,0 +1,171 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/O01.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "photo",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1440
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "house-frame",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1440
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "kicker",
+      "box": {
+        "x": 96,
+        "y": 672,
+        "w": 888,
+        "h": 62
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ماستر كلاس مجاني · أونلاين",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title-block",
+      "box": {
+        "x": 96,
+        "y": 752,
+        "w": 888,
+        "h": 255.34
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "استرجعي قوّتك\nوقيمتك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title",
+      "box": {
+        "x": 96,
+        "y": 752,
+        "w": 888,
+        "h": 255.34
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "استرجعي قوّتك\nوقيمتك",
+      "font_family": "Lyon",
+      "font_size": 112,
+      "font_weight": "900",
+      "line_height": "127.68px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true,
+      "ink": {
+        "x": 219,
+        "y": 760,
+        "w": 642,
+        "h": 249
+      }
+    },
+    {
+      "id": "details-card",
+      "box": {
+        "x": 96,
+        "y": 1056,
+        "w": 888,
+        "h": 152
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "اليوم\nالخميس 4 ديسمبر\nالساعة\n8 مساءً\nالمكان\nعلى زووم",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "cta",
+      "box": {
+        "x": 96,
+        "y": 1248,
+        "w": 888,
+        "h": 47.59
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "سجّلي من اللينك في البايو",
+      "font_family": "Tajawal",
+      "font_size": 34,
+      "font_weight": "700",
+      "line_height": "47.6px",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

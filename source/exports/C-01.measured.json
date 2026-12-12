@@ -1,0 +1,193 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/C-01.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "series-label",
+      "box": {
+        "x": 791.55,
+        "y": 96,
+        "w": 192.45,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ما وراء الكلام",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "hook-block",
+      "box": {
+        "x": 96,
+        "y": 360,
+        "w": 888,
+        "h": 589.78
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "3 علامات\nإنك بتحبي\nعلى حساب نفسك\n\nولو شفتي نفسك فيهم… ده مش عيب، ده بداية.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "hook",
+      "box": {
+        "x": 96,
+        "y": 360,
+        "w": 888,
+        "h": 432
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "3 علامات\nإنك بتحبي\nعلى حساب نفسك",
+      "font_family": "Lyon",
+      "font_size": 120,
+      "font_weight": "900",
+      "line_height": "144px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true,
+      "ink": {
+        "x": 183,
+        "y": 381,
+        "w": 801,
+        "h": 412
+      }
+    },
+    {
+      "id": "hook-sub",
+      "box": {
+        "x": 264,
+        "y": 832,
+        "w": 720,
+        "h": 117.78
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ولو شفتي نفسك فيهم… ده مش عيب، ده بداية.",
+      "font_family": "Tajawal",
+      "font_size": 38,
+      "font_weight": "500",
+      "line_height": "58.9px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 96,
+        "y": 1288,
+        "w": 175,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": null
+    },
+    {
+      "id": "nav",
+      "box": {
+        "x": 831.89,
+        "y": 1288,
+        "w": 152.11,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "01 / 05",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "counter",
+      "box": {
+        "x": 831.89,
+        "y": 1301,
+        "w": 80.11,
+        "h": 30
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "01 / 05",
+      "font_family": "Tajawal",
+      "font_size": 26,
+      "font_weight": "500",
+      "line_height": "26px",
+      "letter_spacing": "1.04px",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "swipe-arrow",
+      "box": {
+        "x": 928,
+        "y": 1288,
+        "w": 56,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(121, 104, 156)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

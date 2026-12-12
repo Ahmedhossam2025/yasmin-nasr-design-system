@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>P01-E · Story with a Photo — House frame (layout file) — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  @font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Black.otf");font-weight:900}
+  body{background:#C9C9C9}
+  /* 1 · content: any photo of Yasmin, full bleed, grayscale */
+  .photo{position:absolute;left:0;top:0;width:1080px;height:1440px;overflow:hidden}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block;filter:grayscale(1)}
+  /* 2 · THE TEMPLATE: Yasmin's own layout file — gradient + logo lockup */
+  .frame{position:absolute;left:0;top:0;width:1080px;height:1440px}
+  .frame img{width:100%;height:100%;display:block}
+  /* 3 · optional phoenix wings over the lavender */
+  .wings{position:absolute;left:0;top:0;width:1080px;height:1440px;overflow:hidden;pointer-events:none}
+  .wings img{position:absolute;left:30px;top:860px;width:1020px;height:1596px;opacity:.26;display:block}
+  /* 4 · content: headline with deep-lavender under-bars */
+  .story{position:absolute;left:var(--m);right:var(--m);top:936px;text-align:center}
+  .hl{font-family:"Lyon";font-weight:900;font-size:128px;line-height:1.12;color:var(--offwhite)}
+  .hl span{background:linear-gradient(to bottom,transparent 58%,#79689C 58%,#79689C 86%,transparent 86%);
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 24px}
+  .sub{margin-top:16px;color:var(--plum-deep)}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="photo" data-el="photo" data-sample><img src="../brand/sample/sample-yasmin-studio-portrait.png" alt="Yasmin Nasr"></div>
+
+  <div class="frame" data-el="house-frame"><img src="../brand/frame-layout-gradient.png" alt=""></div>
+
+  <div class="wings" data-el="phoenix-wings"><img src="../brand/symbol-phoenix-offwhite.png" alt=""></div>
+
+  <div class="story" data-el="story-block">
+    <p class="hl ar" data-el="story" data-ink data-sample lang="ar"><span>التعافي بيبدأ</span><br><span>من جوّه</span></p>
+    <p class="sub ar ar-body" data-el="sub-line" data-sample lang="ar">مش من اللي حواليّا.</p>
+  </div>
+
+</body>
+</html>

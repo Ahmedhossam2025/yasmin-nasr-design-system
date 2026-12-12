@@ -1,0 +1,215 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/S03.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "quote-mark",
+      "box": {
+        "x": 848.36,
+        "y": 176,
+        "w": 151.64,
+        "h": 340
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "«",
+      "font_family": "Lyon",
+      "font_size": 340,
+      "font_weight": "400",
+      "line_height": "340px",
+      "letter_spacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "font_loaded": true
+    },
+    {
+      "id": "series-label",
+      "box": {
+        "x": 851.36,
+        "y": 96,
+        "w": 132.64,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "من قلبي",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "quote-block",
+      "box": {
+        "x": 96,
+        "y": 448,
+        "w": 888,
+        "h": 356.39
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو ربنا خلقني بالتحدي ده، فهو كمان إداني الأدوات اللي أقوم بيها من جديد.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "quote",
+      "box": {
+        "x": 96,
+        "y": 448,
+        "w": 888,
+        "h": 356.39
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو ربنا خلقني بالتحدي ده، فهو كمان إداني الأدوات اللي أقوم بيها من جديد.",
+      "font_family": "Lyon",
+      "font_size": 88,
+      "font_weight": "400",
+      "line_height": "118.8px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 285,
+        "y": 469,
+        "w": 697,
+        "h": 342
+      }
+    },
+    {
+      "id": "signature",
+      "box": {
+        "x": 599.19,
+        "y": 976,
+        "w": 384.81,
+        "h": 144
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "PLACEHOLDER\nصورة ياسمين\n(دائرية)\nياسمين نصر\nكوتش تفكير حسّي",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "portrait",
+      "box": {
+        "x": 840,
+        "y": 976,
+        "w": 144,
+        "h": 144
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "PLACEHOLDER\nصورة ياسمين\n(دائرية)",
+      "font_family": "Tajawal",
+      "font_size": 18,
+      "font_weight": "400",
+      "line_height": "24.3px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "name",
+      "box": {
+        "x": 599.19,
+        "y": 998.41,
+        "w": 208.81,
+        "h": 57.19
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ياسمين نصر",
+      "font_family": "Lyon",
+      "font_size": 44,
+      "font_weight": "500",
+      "line_height": "57.2px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "role",
+      "box": {
+        "x": 599.19,
+        "y": 1055.59,
+        "w": 208.81,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "كوتش تفكير حسّي",
+      "font_family": "Tajawal",
+      "font_size": 28,
+      "font_weight": "400",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

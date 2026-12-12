@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>C05 · Closing — Yasmin Nasr carousel</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="carousel.css">
+<style>
+  @font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Black.otf");font-weight:900}
+  body{background:linear-gradient(180deg,#ECBCBA 0%,#EFC9C8 45%,#F1F2F2 85%)}
+  .close{position:absolute;left:96px;right:96px;top:248px;bottom:248px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .stacked{width:300px;height:237px}
+  .stacked img{width:100%;height:100%;display:block}
+  .close .ar-h2{margin-top:72px;max-width:800px}
+  .ctas{display:flex;gap:16px;margin-top:48px}
+  .ctas span{display:inline-flex;align-items:center;height:80px;padding:0 36px;border-radius:999px;font-family:"Tajawal";font-weight:700;font-size:32px;padding-top:6px}
+  .ctas .p{background:var(--lavender);color:var(--plum-deep)}
+  .ctas .s{background:rgba(255,255,255,.75);color:var(--plum)}
+  .handle{margin-top:40px;font-family:"Tajawal";font-weight:500;font-size:30px;color:var(--lavender-deep);direction:ltr}
+</style>
+</head>
+<body data-canvas="1080x1440">
+  <div class="close" data-el="closing-block">
+    <div class="stacked" data-el="logo"><img src="../brand/logo-stacked-gradient.png" alt="Yasmin Nasr"></div>
+    <p class="ar ar-h2 balance" data-el="closing-line" data-ink data-sample lang="ar">لو البوست ده لمسك، احفظيه… وابعتيه لحد محتاج يسمعه.</p>
+    <div class="ctas" data-el="cta-pills" data-sample><span class="ar p" lang="ar">احفظي البوست</span><span class="ar s" lang="ar">شاركيه</span></div>
+    <p class="handle" data-el="handle">@coachyasminnasr</p>
+  </div>
+  <div class="nav on-light" data-el="nav">
+    <span class="count" data-el="counter">05 / 05</span>
+    
+  </div>
+</body>
+</html>

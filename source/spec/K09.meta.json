@@ -1,0 +1,77 @@
+{
+ "name": "New Episode Story (9:16)",
+ "group": "Podcast · كرمة",
+ "type": "static",
+ "purpose": "Story announcing a new episode, with room for Instagram's link sticker",
+ "use_cases": [
+  "launch day story",
+  "reminder story"
+ ],
+ "ground": "Muted Lavender + Soft Blush glow",
+ "image": {
+  "role": "host",
+  "frame": {
+   "x": 203,
+   "y": 640,
+   "w": 620,
+   "h": 876
+  },
+  "treatment": "Yasmin cut-out, grayscale, mask 50% → 72%",
+  "generation_prompt": "never generate"
+ },
+ "elements": {
+  "glow": {
+   "kind": "background",
+   "status": "fixed"
+  },
+  "new-tag": {
+   "kind": "label",
+   "style": "Soft Blush pill, Tajawal Bold 32 plum-deep 'حلقة جديدة'",
+   "status": "fixed",
+   "required": true
+  },
+  "show-logo": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "420×258 centred on x 513 at y 356"
+  },
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable"
+  },
+  "episode-number": {
+   "kind": "label",
+   "style": "Off-White pill, Tajawal Bold 30 plum-deep",
+   "status": "fixed",
+   "required": true
+  },
+  "title-block": {
+   "kind": "shape",
+   "status": "fixed"
+  },
+  "title": {
+   "kind": "text",
+   "style": "Lyon Black 100 / 1.14 off-white, #79689C under-bars",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 26
+  },
+  "link-sticker-area": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "500×96 at (263,1478): keep EMPTY for Instagram's link sticker — the dashed guide is not exported in the final"
+  }
+ },
+ "fixed": [
+  "حلقة جديدة pill → show logo → Yasmin → episode pill → title → sticker space"
+ ],
+ "adaptable": [
+  "title",
+  "episode number"
+ ],
+ "optional": [],
+ "axis": "all content centred on x 513 (centre of 96–930)"
+}

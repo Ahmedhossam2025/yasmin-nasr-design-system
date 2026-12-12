@@ -1,0 +1,149 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/K05.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "show-logo",
+      "box": {
+        "x": 375,
+        "y": 112,
+        "w": 330,
+        "h": 203
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "quote-panel",
+      "box": {
+        "x": 96,
+        "y": 392,
+        "w": 888,
+        "h": 720
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "«التعافي مش إنك ترجعي زي ما كنتي… التعافي إنك تتولدي من جديد.»\n\nياسمين نصر",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "quote",
+      "box": {
+        "x": 176,
+        "y": 553,
+        "w": 728,
+        "h": 324
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "«التعافي مش إنك ترجعي زي ما كنتي… التعافي إنك تتولدي من جديد.»",
+      "font_family": "Lyon",
+      "font_size": 72,
+      "font_weight": "400",
+      "line_height": "108px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 273,
+        "y": 572,
+        "w": 534,
+        "h": 299
+      }
+    },
+    {
+      "id": "speaker",
+      "box": {
+        "x": 455.5,
+        "y": 913,
+        "w": 169,
+        "h": 38
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ياسمين نصر",
+      "font_family": "Tajawal",
+      "font_size": 32,
+      "font_weight": "500",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "source-chip",
+      "box": {
+        "x": 96,
+        "y": 1176,
+        "w": 888,
+        "h": 68
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "من الحلقة 03 · على يوتيوب",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 452,
+        "y": 1288,
+        "w": 175,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

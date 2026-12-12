@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>E02 · Concept Explainer — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* top band: deep plum "dictionary head" */
+  .band{position:absolute;left:0;top:0;width:1080px;height:584px;background:var(--lavender)}
+  .series{right:var(--m)}
+  .series .dot{background:var(--offwhite)}
+  .series .ar-label{color:var(--plum-deep)}
+  .term{position:absolute;right:var(--m);bottom:calc(1440px - 584px + 72px);width:888px;text-align:right;color:var(--plum-deep)}
+  /* body on off-white */
+  .body{position:absolute;right:var(--m);top:664px;width:888px;text-align:right}
+  .body .def{}
+  .body .pts-label{display:block;margin-top:48px}
+  .pts{list-style:none;margin-top:16px}
+  .pts li{display:flex;align-items:baseline;gap:24px}
+  .pts li+li{margin-top:8px}
+  .pts .n{font-family:"Lyon";font-weight:500;font-size:44px;line-height:1.5;color:var(--lavender-deep);width:32px;flex:none;text-align:center}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="band" data-el="plum-band"></div>
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="ar ar-label" lang="ar">يعني إيه؟</span>
+  </div>
+
+  <h1 class="term ar ar-display balance" data-el="term" data-ink data-sample lang="ar">الاعتمادية العاطفية</h1>
+
+  <div class="body" data-el="body-block">
+    <p class="ar ar-body def" data-el="definition" data-sample lang="ar">لما إحساسك بقيمتك وأمانك يبقى متعلّق بشخص تاني، لدرجة إنك تنسي نفسك واحتياجاتك.</p>
+    <span class="ar ar-label pts-label" data-el="points-label" lang="ar">من علاماتها</span>
+    <ul class="pts" data-el="points" data-sample>
+      <li><span class="n">1</span><span class="ar ar-body" lang="ar">بتحسّي بالذنب لما تقولي «لأ»</span></li>
+      <li><span class="n">2</span><span class="ar ar-body" lang="ar">مزاجك مربوط بمزاجه</span></li>
+      <li><span class="n">3</span><span class="ar ar-body" lang="ar">بتخافي من الوحدة أكتر من الأذى</span></li>
+    </ul>
+  </div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-gradient.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

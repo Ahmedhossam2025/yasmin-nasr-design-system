@@ -1,0 +1,51 @@
+/* Yasmin Nasr — social template system v1 · shared foundations */
+@font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Light.otf");font-weight:300}
+@font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Regular.otf");font-weight:400}
+@font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Medium.otf");font-weight:500}
+@font-face{font-family:"Lyon";src:url("../fonts/COMM_-_Lyon_Arabic_Display_Bold.otf");font-weight:700}
+@font-face{font-family:"Tajawal";src:url("../fonts/Tajawal-Light.ttf");font-weight:300}
+@font-face{font-family:"Tajawal";src:url("../fonts/Tajawal-Regular.ttf");font-weight:400}
+@font-face{font-family:"Tajawal";src:url("../fonts/Tajawal-Medium.ttf");font-weight:500}
+@font-face{font-family:"Tajawal";src:url("../fonts/Tajawal-Bold.ttf");font-weight:700}
+
+:root{
+  --offwhite:#F1F2F2;   /* canvas 60% */
+  --lavender:#A696C8;   /* brand 30%: shapes, rules, logo — never body text */
+  --blush:#ECBCBA;      /* accent 10%: fields, highlights — never white text on it */
+  --plum:#3D3352;       /* ink: all text on light grounds (10.4:1 on off-white) */
+  --lavender-deep:#6E5F94; /* labels/secondary text (5.0:1 on off-white) */
+  --plum-deep:#2F2742;  /* text on lavender grounds (5.25:1) */
+  --lavender-tint:#CBC4DD; /* lavender 50% into off-white */
+  --lavender-mist:#E4DEF0; /* lavender 25% */
+  --blush-tint:#F6DEDD;    /* blush 50% */
+  --lavender-shade:#79689C; /* full-background colour from Yasmin's posts — text on it is always off-white */
+  --m:96px;             /* outer margin */
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1440px;overflow:hidden}
+body{background:var(--offwhite);color:var(--plum);position:relative;font-size:30px;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+
+/* ---------- Arabic styles (RTL) ---------- */
+.ar{font-feature-settings:"kern","liga","calt";letter-spacing:0}
+.ar-display{font-family:"Lyon";font-weight:500;font-size:104px;line-height:1.35}
+.ar-h1{font-family:"Lyon";font-weight:500;font-size:88px;line-height:1.35}
+.ar-h2{font-family:"Lyon";font-weight:400;font-size:56px;line-height:1.5}
+.ar-body{font-family:"Tajawal";font-weight:400;font-size:40px;line-height:1.7}
+.ar-label{font-family:"Tajawal";font-weight:500;font-size:30px;line-height:1.4;color:var(--lavender-deep)}
+.ar-caption{font-family:"Tajawal";font-weight:400;font-size:28px;line-height:1.5;color:var(--lavender-deep)}
+
+/* ---------- English styles (LTR) ---------- */
+.en-display{font-family:"Lyon";font-weight:500;font-size:96px;line-height:1.1}
+.en-h1{font-family:"Lyon";font-weight:500;font-size:80px;line-height:1.12}
+.en-h2{font-family:"Lyon";font-weight:400;font-size:50px;line-height:1.3}
+.en-body{font-family:"Tajawal";font-weight:400;font-size:36px;line-height:1.5}
+.en-label{font-family:"Tajawal";font-weight:500;font-size:26px;line-height:1.3;letter-spacing:.12em;text-transform:uppercase;color:var(--lavender-deep)}
+.en-caption{font-family:"Tajawal";font-weight:400;font-size:26px;line-height:1.4;color:var(--lavender-deep)}
+
+/* ---------- shared pieces ---------- */
+.series{position:absolute;top:var(--m);display:flex;align-items:center;gap:16px}
+.series .dot{width:14px;height:14px;border-radius:50%;background:var(--blush);flex:none}
+.logo{position:absolute;left:440px;top:1280px;width:200px;height:64px}
+.logo img{width:100%;height:100%;display:block}
+.balance{text-wrap:balance}

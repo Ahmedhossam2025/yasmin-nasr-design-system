@@ -1,0 +1,95 @@
+{
+ "name": "Story with a Photo · C Grayscale + radial glow",
+ "group": "Story & proof",
+ "variant_of": "P01",
+ "purpose": "Yasmin's journey or a real moment: one full photo + one short story line",
+ "use_cases": [
+  "Yasmin's story",
+  "life moments",
+  "reflections with a photo"
+ ],
+ "use_when": "busy photos that need a calm area; softer, lighter mood",
+ "type": "static",
+ "ground": "photo",
+ "image": {
+  "role": "humanises / sets mood",
+  "frame": {
+   "x": 0,
+   "y": 0,
+   "w": 1080,
+   "h": 1440
+  },
+  "focal": {
+   "x": 120,
+   "y": 80,
+   "w": 840,
+   "h": 640
+  },
+  "quiet_areas": [
+   {
+    "x": 96,
+    "y": 880,
+    "w": 888,
+    "h": 336
+   }
+  ],
+  "treatment": "Grayscale photo (brightness 1.08, contrast .9) with a light lavender→blush tint at 28%, then a radial glow behind the text: ellipse 120%×62% at (50%, 92%) Off-White 97% → 93% at 38% → Soft Blush 55% at 62% → 0 at 80%. Text Plum.",
+  "placement_options": [
+   "bottom text band (built)",
+   "top band if subject is low: mirror scrim direction"
+  ],
+  "generation_prompt": "Only for non-person mood photos (never a stand-in for Yasmin): [scene], soft natural light, warm muted tones, subject in the upper half, lower 40% calm and low-detail, vertical 3:4, no text, no logos."
+ },
+ "elements": {
+  "photo": {
+   "kind": "image",
+   "status": "adaptable",
+   "note": "supplied photo; object-fit cover, focal point 50% 20%"
+  },
+  "story-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "right-aligned, w 888, bottom edge at y 1200 (D: top 952)"
+  },
+  "series-label": {
+   "kind": "label",
+   "style": "ar-label in lavender-deep + blush dot, sits directly above the story",
+   "status": "optional",
+   "max_chars": 20
+  },
+  "story": {
+   "kind": "text",
+   "style": "ar-h1 in plum",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 3,
+   "max_chars": 55
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true
+  },
+  "gradient-wash": {
+   "kind": "background",
+   "status": "fixed"
+  },
+  "text-glow": {
+   "kind": "background",
+   "status": "fixed"
+  }
+ },
+ "fixed": [
+  "text bottom-right band",
+  "logo bottom-centre",
+  "treatment recipe for this variant"
+ ],
+ "adaptable": [
+  "photo",
+  "story 2-3 lines"
+ ],
+ "optional": [
+  "series label"
+ ]
+}

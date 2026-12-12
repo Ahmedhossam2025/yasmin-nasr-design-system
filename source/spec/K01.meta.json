@@ -1,0 +1,57 @@
+{
+ "name": "Podcast Cover Art (كرمة)",
+ "group": "Podcast · كرمة",
+ "purpose": "The show artwork for YouTube (channel/playlist) now and audio platforms later — must read at 55px",
+ "use_cases": [
+  "YouTube playlist/channel art (crop to need)",
+  "Spotify / Apple / Anghami show cover later"
+ ],
+ "type": "static",
+ "ground": "Muted Lavender #A696C8 + Soft Blush radial glow behind Yasmin",
+ "image": {
+  "role": "humanises — the host",
+  "frame": {
+   "x": 820,
+   "y": 1560,
+   "w": 1360,
+   "h": 1922
+  },
+  "treatment": "Yasmin cut-out, grayscale, bleeds off the bottom edge",
+  "generation_prompt": "never generate — supplied photo of Yasmin"
+ },
+ "elements": {
+  "glow": {
+   "kind": "background",
+   "status": "fixed",
+   "note": "2400px circle at (300,1250): blush 85% → 45% at 40% → 0 at 68%; clipped by the canvas"
+  },
+  "show-logo": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "2220×1366 at (390,300) — the hero; never redraw or recolour"
+  },
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable",
+   "note": "(820,1560) 1360×1922 inside a canvas-size clip; bleeds off the bottom"
+  },
+  "host": {
+   "kind": "label",
+   "style": "Off-White pill, Tajawal Bold 96 plum-deep, centred at y 2570",
+   "status": "fixed",
+   "required": true,
+   "note": "'مع ياسمين نصر'"
+  }
+ },
+ "fixed": [
+  "lavender ground + blush glow",
+  "show logo top, off-white, 74% of width",
+  "host pill"
+ ],
+ "adaptable": [
+  "portrait"
+ ],
+ "optional": []
+}

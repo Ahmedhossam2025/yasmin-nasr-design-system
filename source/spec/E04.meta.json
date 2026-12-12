@@ -1,0 +1,10 @@
+{"name":"Self Check-in","group":"Educational","purpose":"A gentle self-recognition checklist: 'do you do this?' with tickable rows, ending in a kind note","use_cases":["signs of codependency","people-pleasing patterns","weekly check-in ritual"],"type":"static","language_variants":["ar (built)","en (LTR mirror: checkbox on the left)"],"ground":"Muted Lavender #A696C8 flat, full bleed","image":null,
+"elements":{
+"series-label":{"kind":"label","style":"ar-label in plum-deep + offwhite dot","status":"fixed","required":true,"max_chars":20},
+"headline":{"kind":"text","style":"ar-h1 in plum-deep","status":"adaptable","required":true,"max_lines":2,"max_chars":40},
+"checklist":{"kind":"shape","status":"adaptable","required":true,"note":"4–6 rows; each row 888x104 offwhite, radius 28, padding 0 40, 16px apart; checkbox 44x44 radius 12 3px lavender border at the start side, 28px gap; text ar-body (Tajawal 40/1.3) in plum, one line, max 34 chars. 6 rows → move headline to 1 line or drop footnote"},
+"footnote":{"kind":"text","style":"ar-caption in plum-deep","status":"optional","max_lines":2,"max_chars":75,"note":"kind closing note, never a diagnosis; 40px below the last row"},
+"logo":{"kind":"logo","file":"brand/logo-horizontal-reversed-offwhite.png","status":"fixed","required":true}},
+"fixed":["lavender ground","off-white rows with empty lavender checkboxes","plum-deep text on lavender","reversed logo"],
+"adaptable":["headline 1-2 lines","4-6 rows"],
+"optional":["footnote","series label"]}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>P02 · Testimonial — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  body{background:var(--lavender-shade);color:var(--offwhite)}
+  .series{right:var(--m)}
+  .series .dot{background:var(--blush)}
+  .series .ar-label{color:var(--offwhite)}
+  /* oversized soft quote mark, lavender at low strength */
+  .qmarks{position:absolute;left:64px;top:96px;font-family:"Lyon";font-weight:400;font-size:420px;line-height:1;color:var(--lavender);opacity:.35}
+  .quote{position:absolute;right:var(--m);top:360px;width:888px;text-align:right}
+  .quote .tq{font-family:"Lyon";font-weight:400;font-size:64px;line-height:1.55}
+  /* result pill: what changed */
+  .result{display:inline-flex;align-items:center;gap:16px;margin-top:48px;background:var(--blush-tint);color:var(--plum-deep);
+    border-radius:999px;padding:14px 32px 10px}
+  .result .k{font-family:"Tajawal";font-weight:700;font-size:30px;line-height:1.4}
+  .result .v{font-family:"Tajawal";font-weight:500;font-size:30px;line-height:1.4}
+  /* client row */
+  .client{position:absolute;right:var(--m);top:968px;display:flex;align-items:center;gap:28px}
+  .initials{width:112px;height:112px;border-radius:50%;background:var(--blush);color:var(--plum-deep);flex:none;
+    display:flex;align-items:center;justify-content:center;font-family:"Lyon";font-weight:500;font-size:44px;padding-top:6px}
+  .who .nm{font-family:"Lyon";font-weight:500;font-size:44px;line-height:1.3;display:block}
+  .who .ctx{color:var(--offwhite);display:block;font-weight:500}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="ar ar-label" lang="ar">قصص تعافي</span>
+  </div>
+
+  <div class="quote" data-el="quote-block">
+    <p class="ar tq balance" data-el="testimonial" data-ink data-sample lang="ar">كنت فاكرة إن الحب يعني إني أنسى نفسي. مع ياسمين اتعلّمت إن أول حب لازم يكون لنفسي.</p>
+    <div class="result" data-el="result-pill" data-sample><span class="ar k" lang="ar">النتيجة:</span><span class="ar v" lang="ar">بقيت أقول «لأ» من غير ذنب</span></div>
+  </div>
+
+  <div class="client" data-el="client">
+    <div class="initials" data-el="initials" data-sample lang="ar">س.م</div>
+    <div class="who">
+      <span class="ar nm" data-el="client-name" data-sample lang="ar">سارة م.</span>
+      <span class="ar ar-caption ctx" data-el="client-context" data-sample lang="ar">خريجة برنامج الـ 3 شهور</span>
+    </div>
+  </div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-reversed-offwhite.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

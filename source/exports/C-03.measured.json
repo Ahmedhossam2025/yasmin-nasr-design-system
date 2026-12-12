@@ -1,0 +1,287 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/C-03.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "runner",
+      "box": {
+        "x": 842.73,
+        "y": 96,
+        "w": 141.27,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "3 علامات",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "content-block",
+      "box": {
+        "x": 96,
+        "y": 216,
+        "w": 888,
+        "h": 226
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ليه بيحصل كده؟\n\nلأننا اتربّينا إن احتياجاتنا تيجي في الآخر، وإن البنت «الكويسة» دايمًا متاحة.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "label",
+      "box": {
+        "x": 96,
+        "y": 216,
+        "w": 888,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ليه بيحصل كده؟",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "explanation",
+      "box": {
+        "x": 96,
+        "y": 274,
+        "w": 888,
+        "h": 168
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لأننا اتربّينا إن احتياجاتنا تيجي في الآخر، وإن البنت «الكويسة» دايمًا متاحة.",
+      "font_family": "Lyon",
+      "font_size": 56,
+      "font_weight": "400",
+      "line_height": "84px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 331,
+        "y": 289,
+        "w": 652,
+        "h": 145
+      }
+    },
+    {
+      "id": "example-card",
+      "box": {
+        "x": 96,
+        "y": 600,
+        "w": 888,
+        "h": 330
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "مثال\n\nصاحبتك تطلب منك خدمة في يوم إجازتك الوحيد… وتوافقي وإنتي تعبانة.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "example-label",
+      "box": {
+        "x": 160,
+        "y": 656,
+        "w": 760,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "مثال",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "example",
+      "box": {
+        "x": 160,
+        "y": 718,
+        "w": 760,
+        "h": 156
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "صاحبتك تطلب منك خدمة في يوم إجازتك الوحيد… وتوافقي وإنتي تعبانة.",
+      "font_family": "Lyon",
+      "font_size": 52,
+      "font_weight": "400",
+      "line_height": "78px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 307,
+        "y": 732,
+        "w": 612,
+        "h": 142
+      }
+    },
+    {
+      "id": "aside",
+      "box": {
+        "x": 96,
+        "y": 1040,
+        "w": 888,
+        "h": 68
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ده مش كرم… ده خوف متنكّر في شكل طيبة.",
+      "font_family": "Tajawal",
+      "font_size": 40,
+      "font_weight": "400",
+      "line_height": "68px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 96,
+        "y": 1288,
+        "w": 175,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "nav",
+      "box": {
+        "x": 828.73,
+        "y": 1288,
+        "w": 155.27,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "03 / 05",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "counter",
+      "box": {
+        "x": 828.73,
+        "y": 1301,
+        "w": 83.27,
+        "h": 30
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "03 / 05",
+      "font_family": "Tajawal",
+      "font_size": 26,
+      "font_weight": "500",
+      "line_height": "26px",
+      "letter_spacing": "1.04px",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "swipe-arrow",
+      "box": {
+        "x": 928,
+        "y": 1288,
+        "w": 56,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "ltr",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

@@ -1,0 +1,199 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/E03.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "series-label",
+      "box": {
+        "x": 409.13,
+        "y": 96,
+        "w": 261.75,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "أعيدي كتابة قصتك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "new-block",
+      "box": {
+        "x": 120,
+        "y": 423.2,
+        "w": 840,
+        "h": 297.59
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "القصة الجديدة\n\nاحتياجاتي مهمة، وكلمة «لأ» بتحميني.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "new-label",
+      "box": {
+        "x": 449.63,
+        "y": 431.2,
+        "w": 180.73,
+        "h": 30
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "القصة الجديدة",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "new-story",
+      "box": {
+        "x": 120,
+        "y": 483.2,
+        "w": 840,
+        "h": 237.59
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "احتياجاتي مهمة، وكلمة «لأ» بتحميني.",
+      "font_family": "Lyon",
+      "font_size": 88,
+      "font_weight": "500",
+      "line_height": "118.8px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 251,
+        "y": 504,
+        "w": 579,
+        "h": 225
+      }
+    },
+    {
+      "id": "old-block",
+      "box": {
+        "x": 178.08,
+        "y": 848.8,
+        "w": 723.86,
+        "h": 144
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "القصة القديمة\n\nلو قلت «لأ» هبقى أنانية ومحدش هيحبني.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "old-label",
+      "box": {
+        "x": 449.05,
+        "y": 856.8,
+        "w": 181.92,
+        "h": 30
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "القصة القديمة",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "old-story",
+      "box": {
+        "x": 178.08,
+        "y": 908.8,
+        "w": 723.86,
+        "h": 84
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لو قلت «لأ» هبقى أنانية ومحدش هيحبني.",
+      "font_family": "Lyon",
+      "font_size": 56,
+      "font_weight": "300",
+      "line_height": "84px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 181,
+        "y": 922,
+        "w": 719,
+        "h": 71
+      }
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

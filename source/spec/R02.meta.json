@@ -1,0 +1,60 @@
+{
+ "group": "Reels",
+ "type": "static",
+ "ground": "vertical gradient studio grey #CACACA → #C4C2C8 → #A7A1B2 → Muted Lavender #A696C8",
+ "image": {
+  "role": "humanises — Yasmin as host",
+  "treatment": "Yasmin cut-out, grayscale, contained & top-anchored, mask opaque to 48% → transparent at 70%",
+  "generation_prompt": "never generate — supplied photo of Yasmin, background removed",
+  "frame": {
+   "x": 150,
+   "y": 178,
+   "w": 780,
+   "h": 1102
+  }
+ },
+ "name": "Reel Feed Thumbnail (3:4)",
+ "purpose": "The 3:4 image the Reel shows in the profile grid — same design as R01, re-composed so it sits with the static posts",
+ "use_cases": [
+  "grid preview of every Reel (upload as the custom profile-grid crop)"
+ ],
+ "elements": {
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable",
+   "note": "(150,178) 780×1102"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-stacked-reversed-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "150×119 at (96,96)"
+  },
+  "hook-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "centred, top 978"
+  },
+  "hook": {
+   "kind": "text",
+   "style": "Lyon Black 124 / 1.14 off-white, #79689C under-bars",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 24
+  }
+ },
+ "fixed": [
+  "gradient",
+  "cut-out photo",
+  "stacked logo top-left inside the grid crop",
+  "barred hook inside the safe zone"
+ ],
+ "adaptable": [
+  "photo",
+  "hook"
+ ],
+ "optional": [],
+ "vertical_balance": "photo-top → hook-ink-bottom block centred in the safe band (equal gaps ±10px); photo and hook share one centre axis"
+}

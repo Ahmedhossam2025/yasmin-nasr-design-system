@@ -1,0 +1,75 @@
+{
+ "name": "Episode Feed Thumbnail",
+ "group": "Podcast · كرمة",
+ "purpose": "Each episode's post in the Instagram grid: show logo, Yasmin, episode number, title, where to watch",
+ "use_cases": [
+  "every كرمة episode announcement / clip cover in the grid"
+ ],
+ "type": "static",
+ "ground": "Muted Lavender + Soft Blush radial glow",
+ "image": {
+  "role": "host",
+  "frame": {
+   "x": 220,
+   "y": 372,
+   "w": 640,
+   "h": 905
+  },
+  "treatment": "Yasmin cut-out, grayscale, mask opaque to 52% → transparent at 74%",
+  "generation_prompt": "never generate"
+ },
+ "elements": {
+  "glow": {
+   "kind": "background",
+   "status": "fixed"
+  },
+  "show-logo": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-offwhite.png",
+   "status": "fixed",
+   "required": true,
+   "note": "420×258 centred at y 96"
+  },
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable"
+  },
+  "episode-number": {
+   "kind": "label",
+   "style": "Off-White pill, Tajawal Bold 30 plum-deep",
+   "status": "fixed",
+   "required": true,
+   "note": "'الحلقة NN', 2-digit Western"
+  },
+  "title-block": {
+   "kind": "shape",
+   "status": "fixed"
+  },
+  "title": {
+   "kind": "text",
+   "style": "Lyon Black 104 / 1.14 off-white, #79689C under-bars",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 26
+  },
+  "watch-chip": {
+   "kind": "label",
+   "style": "#79689C pill 64 tall, Off-White Tajawal Bold 28 + simple play-screen line icon",
+   "status": "fixed",
+   "required": true,
+   "note": "'الحلقة كاملة على يوتيوب' — never the YouTube logo"
+  }
+ },
+ "fixed": [
+  "show logo top",
+  "episode pill → barred title → watch chip",
+  "lavender + blush glow"
+ ],
+ "adaptable": [
+  "title",
+  "episode number",
+  "portrait"
+ ],
+ "optional": []
+}

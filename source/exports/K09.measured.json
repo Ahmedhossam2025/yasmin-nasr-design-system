@@ -1,0 +1,193 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/podcast/K09.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "elements": [
+    {
+      "id": "glow",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 1920
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "new-tag",
+      "box": {
+        "x": 96,
+        "y": 270,
+        "w": 834,
+        "h": 54
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "حلقة جديدة",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "show-logo",
+      "box": {
+        "x": 303,
+        "y": 356,
+        "w": 420,
+        "h": 258
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "photo",
+      "box": {
+        "x": 203,
+        "y": 640,
+        "w": 620,
+        "h": 876
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "episode-number",
+      "box": {
+        "x": 96,
+        "y": 1120,
+        "w": 834,
+        "h": 48
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحلقة 03",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title-block",
+      "box": {
+        "x": 96,
+        "y": 1196,
+        "w": 834,
+        "h": 228
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحب مش إنك\nتنسي نفسك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title",
+      "box": {
+        "x": 96,
+        "y": 1196,
+        "w": 834,
+        "h": 228
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحب مش إنك\nتنسي نفسك",
+      "font_family": "Lyon",
+      "font_size": 100,
+      "font_weight": "900",
+      "line_height": "114px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true,
+      "ink": {
+        "x": 219,
+        "y": 1210,
+        "w": 588,
+        "h": 239
+      }
+    },
+    {
+      "id": "link-sticker-area",
+      "box": {
+        "x": 263,
+        "y": 1478,
+        "w": 500,
+        "h": 96
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "PLACEHOLDER: ستيكر اللينك",
+      "font_family": "Tajawal",
+      "font_size": 26,
+      "font_weight": "500",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

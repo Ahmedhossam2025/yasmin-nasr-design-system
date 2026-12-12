@@ -1,0 +1,237 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/K03.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "header",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 400
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "show-logo",
+      "box": {
+        "x": 355,
+        "y": 100,
+        "w": 370,
+        "h": 228
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "episode-number",
+      "box": {
+        "x": 96,
+        "y": 368,
+        "w": 888,
+        "h": 58
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحلقة 03",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "content-block",
+      "box": {
+        "x": 96,
+        "y": 488,
+        "w": 888,
+        "h": 513.56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحب مش إنك تنسي نفسك\n\nحلقة عن الفرق بين العطاء الصحي والاعتمادية، وإزاي تحبي من غير ما تختفي.\n\nفي الحلقة دي\nليه بنحس بالذنب لما نختار نفسنا\nعلامات إنك بتدّي أكتر من طاقتك\nتمرين بسيط ترجعي بيه لجسمك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "title",
+      "box": {
+        "x": 96,
+        "y": 488,
+        "w": 888,
+        "h": 108
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الحب مش إنك تنسي نفسك",
+      "font_family": "Lyon",
+      "font_size": 80,
+      "font_weight": "500",
+      "line_height": "108px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 247,
+        "y": 508,
+        "w": 733,
+        "h": 97
+      }
+    },
+    {
+      "id": "description",
+      "box": {
+        "x": 96,
+        "y": 616,
+        "w": 888,
+        "h": 118.78
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "حلقة عن الفرق بين العطاء الصحي والاعتمادية، وإزاي تحبي من غير ما تختفي.",
+      "font_family": "Tajawal",
+      "font_size": 36,
+      "font_weight": "400",
+      "line_height": "59.4px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "topics-label",
+      "box": {
+        "x": 96,
+        "y": 774.78,
+        "w": 888,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "في الحلقة دي",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "topics",
+      "box": {
+        "x": 96,
+        "y": 828.78,
+        "w": 888,
+        "h": 172.78
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "ليه بنحس بالذنب لما نختار نفسنا\nعلامات إنك بتدّي أكتر من طاقتك\nتمرين بسيط ترجعي بيه لجسمك",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "details-chips",
+      "box": {
+        "x": 96,
+        "y": 1120,
+        "w": 888,
+        "h": 72
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "على يوتيوب\n45 دقيقة\nالخميس 4 ديسمبر",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 96,
+        "y": 1288,
+        "w": 175,
+        "h": 56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

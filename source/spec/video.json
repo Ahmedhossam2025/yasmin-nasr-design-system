@@ -1,0 +1,984 @@
+{
+  "brand": "Yasmin Nasr",
+  "system": "social-template-system · vertical video (Reels, stories, clips)",
+  "version": "1.0.0",
+  "status": "approved",
+  "updated": "2026-11-22",
+  "sources": {
+    "confirmed": [
+      "Palette #A696C8 / #ECBCBA / #F1F2F2 and 30/10/60 usage (brand guidelines v1.0)",
+      "Logo files supplied: horizontal, stacked, symbol, reversed, gradient",
+      "Logo min 160px wide, clear space 0.5x logo height",
+      "AA contrast; no white text on blush",
+      "Fonts: Lyon Arabic Display (headlines/subheads) + Tajawal (body) for AR and EN (user, 2026-11-22)",
+      "One language per post: Arabic-only or English-only (user)",
+      "Sign as Yasmin Nasr (user)"
+    ],
+    "proposed": [
+      "Plum ink #3D3352",
+      "Lavender-deep #6E5F94 for labels",
+      "96px margins",
+      "12-col grid",
+      "Logo bottom-centre, not mirrored",
+      "Type scale"
+    ]
+  },
+  "grid": {
+    "columns": 12,
+    "gutter": 24,
+    "column_width": 52,
+    "baseline": 8
+  },
+  "spacing": {
+    "unit": 8,
+    "scale": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      56,
+      64,
+      96,
+      128
+    ]
+  },
+  "colors": [
+    {
+      "name": "offwhite",
+      "hex": "#F1F2F2",
+      "role": "canvas ground (60%)",
+      "confirmed": true
+    },
+    {
+      "name": "lavender",
+      "hex": "#A696C8",
+      "role": "brand colour (30%): shapes, rules, logo, large fields; never text on off-white (2.4:1)",
+      "confirmed": true
+    },
+    {
+      "name": "blush",
+      "hex": "#ECBCBA",
+      "role": "accent (10%): feeling/highlight fields, dots; never white text on it",
+      "confirmed": true
+    },
+    {
+      "name": "plum",
+      "hex": "#3D3352",
+      "role": "TEXT INK ONLY on light grounds (10.4:1 on off-white). Never a ground, panel, button or overlay (user rule 2026-11-22).",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-deep",
+      "hex": "#6E5F94",
+      "role": "labels and secondary text on off-white (5.0:1)",
+      "confirmed": false
+    },
+    {
+      "name": "plum-deep",
+      "hex": "#2F2742",
+      "role": "TEXT INK ONLY on Muted Lavender grounds/buttons (5.25:1). Never a fill.",
+      "confirmed": false
+    },
+    {
+      "name": "bar-lavender",
+      "hex": "#79689C",
+      "role": "= lavender-shade: highlight bars in the house-frame style AND full backgrounds (with off-white text)",
+      "confirmed": true
+    },
+    {
+      "name": "studio-grey",
+      "hex": "#CACACA",
+      "role": "top of the portrait-hero gradient (sampled from Yasmin's posts)",
+      "confirmed": true
+    },
+    {
+      "name": "lavender-tint",
+      "hex": "#CBC4DD",
+      "role": "lavender 50% into off-white — soft fields",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-mist",
+      "hex": "#E4DEF0",
+      "role": "lavender 25% — gradient ends, quiet grounds",
+      "confirmed": false
+    },
+    {
+      "name": "blush-tint",
+      "hex": "#F6DEDD",
+      "role": "blush 50% — pills, soft highlights",
+      "confirmed": false
+    },
+    {
+      "name": "lavender-shade",
+      "hex": "#79689C",
+      "role": "full-background colour (also the house-frame bars). On it ALL text is Off-White #F1F2F2 (4.38:1 — keep text ≥ 26px and Medium weight or heavier); accents in Soft Blush.",
+      "confirmed": true
+    }
+  ],
+  "typography": {
+    "fonts": [
+      {
+        "family": "Lyon Arabic Display",
+        "css_family": "Lyon",
+        "files": [
+          "fonts/COMM_-_Lyon_Arabic_Display_Light.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Regular.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Medium.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Bold.otf",
+          "fonts/COMM_-_Lyon_Arabic_Display_Black.otf"
+        ],
+        "language": [
+          "ar",
+          "en"
+        ],
+        "use": "headlines, subheads, quotes",
+        "confirmed": true
+      },
+      {
+        "family": "Tajawal",
+        "files": [
+          "fonts/Tajawal-Light.ttf",
+          "fonts/Tajawal-Regular.ttf",
+          "fonts/Tajawal-Medium.ttf",
+          "fonts/Tajawal-Bold.ttf"
+        ],
+        "language": [
+          "ar",
+          "en"
+        ],
+        "use": "body, labels, captions",
+        "confirmed": true
+      }
+    ],
+    "styles": [
+      {
+        "name": "ar-display",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 104,
+        "line_height": 1.35,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-h1",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 88,
+        "line_height": 1.35,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-h2",
+        "language": "ar",
+        "family": "Lyon",
+        "weight": 400,
+        "size": 56,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-body",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 40,
+        "line_height": 1.7,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "ar-label",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 500,
+        "size": 30,
+        "line_height": 1.4,
+        "letter_spacing": 0,
+        "color": "lavender-deep (plum on blush)"
+      },
+      {
+        "name": "ar-caption",
+        "language": "ar",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 28,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "lavender-deep"
+      },
+      {
+        "name": "en-display",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 96,
+        "line_height": 1.1,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-h1",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 500,
+        "size": 80,
+        "line_height": 1.12,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-h2",
+        "language": "en",
+        "family": "Lyon",
+        "weight": 400,
+        "size": 50,
+        "line_height": 1.3,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-body",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 36,
+        "line_height": 1.5,
+        "letter_spacing": 0,
+        "color": "plum"
+      },
+      {
+        "name": "en-label",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 500,
+        "size": 26,
+        "line_height": 1.3,
+        "letter_spacing": "0.12em",
+        "transform": "uppercase",
+        "color": "lavender-deep"
+      },
+      {
+        "name": "en-caption",
+        "language": "en",
+        "family": "Tajawal",
+        "weight": 400,
+        "size": 26,
+        "line_height": 1.4,
+        "letter_spacing": 0,
+        "color": "lavender-deep"
+      }
+    ]
+  },
+  "logo": {
+    "files": [
+      {
+        "file": "brand/logo-horizontal-gradient.png",
+        "use_on": [
+          "offwhite",
+          "blush-free light grounds"
+        ],
+        "default": true
+      },
+      {
+        "file": "brand/logo-horizontal-lavender.png",
+        "use_on": [
+          "offwhite",
+          "photo with light overlay"
+        ]
+      },
+      {
+        "file": "brand/logo-horizontal-reversed-offwhite.png",
+        "use_on": [
+          "plum",
+          "lavender",
+          "dark photo overlay"
+        ]
+      },
+      {
+        "file": "brand/logo-stacked-gradient.png",
+        "use_on": [
+          "covers and closing slides on offwhite"
+        ]
+      },
+      {
+        "file": "brand/logo-stacked-reversed-offwhite.png",
+        "use_on": [
+          "covers/closing on plum or lavender"
+        ]
+      },
+      {
+        "file": "brand/symbol-phoenix-gradient.png",
+        "use_on": [
+          "large background watermark at low opacity; hero symbol"
+        ]
+      }
+    ],
+    "primary_position": {
+      "x": 440,
+      "y": 1280,
+      "w": 200,
+      "h": 64
+    },
+    "mirrors_in_rtl": false,
+    "clear_space": {
+      "rule": "0.5 x logo height",
+      "px": 32
+    },
+    "min_width": 160
+  },
+  "language": {
+    "mode": "single-language per post: arabic-only (RTL) or english-only (LTR mirror)",
+    "numerals": "tbd",
+    "rules": [
+      "Arabic letter-spacing 0",
+      "no isolated last word",
+      "Arabic samples in warm Egyptian colloquial, matching the brand plan's Pain Language Grid"
+    ]
+  },
+  "color_rule": "Grounds, panels, cards, buttons and overlays use only Muted Lavender #A696C8, Soft Blush #ECBCBA, Soft Off-White #F1F2F2 and their tints (plus #79689C bars / #CACACA grey from Yasmin's own house frame). Plum and Plum-Deep are text ink only. When the full background is #79689C, every text element is Off-White #F1F2F2 (user rule 2026-11-22).",
+  "brand_handles": {
+    "instagram": "@coachyasminnasr"
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "unit": "px",
+    "origin": "top-left",
+    "margins": {
+      "top": 220,
+      "right": 150,
+      "bottom": 420,
+      "left": 96
+    },
+    "safe_zone": {
+      "x": 96,
+      "y": 220,
+      "w": 834,
+      "h": 1280
+    },
+    "crop_bands": {
+      "grid 3:4 (profile grid shows y 240–1680)": {
+        "top": 240,
+        "bottom": 240
+      }
+    },
+    "ui_overlays": {
+      "top": "0–220 account name / audio",
+      "right": "930–1080, y 900–1700 like/comment/share buttons",
+      "bottom": "1500–1920 caption, audio, progress"
+    },
+    "notes": "Covers: keep the hook and face inside y 240–1680 so the grid crop still works; keep text inside the safe zone so it is never under Instagram's buttons or caption."
+  },
+  "navigation": {
+    "static_posts": "none"
+  },
+  "templates": [
+    {
+      "group": "Reels",
+      "type": "static",
+      "ground": "vertical gradient studio grey #CACACA → #C4C2C8 → #A7A1B2 → Muted Lavender #A696C8",
+      "image": {
+        "role": "humanises — Yasmin as host",
+        "treatment": "Yasmin cut-out, grayscale, contained & top-anchored, mask opaque to 48% → transparent at 70%",
+        "generation_prompt": "never generate — supplied photo of Yasmin, background removed",
+        "frame": {
+          "x": 63,
+          "y": 304,
+          "w": 900,
+          "h": 1272
+        }
+      },
+      "name": "Reel Cover (9:16)",
+      "purpose": "The Reel's cover frame: Yasmin + a short hook, designed so the 3:4 grid crop (y 240–1680) still works and nothing sits under Instagram's UI",
+      "use_cases": [
+        "every Reel by Yasmin"
+      ],
+      "fixed": [
+        "gradient",
+        "cut-out photo",
+        "stacked logo top-left inside the grid crop",
+        "barred hook inside the safe zone"
+      ],
+      "adaptable": [
+        "photo",
+        "hook"
+      ],
+      "optional": [],
+      "vertical_balance": "photo-top → hook-ink-bottom block centred in the safe band (equal gaps ±10px); photo and hook share one centre axis",
+      "id": "R01",
+      "elements": [
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 63,
+            "y": 304,
+            "w": 900,
+            "h": 1272
+          },
+          "status": "adaptable",
+          "note": "(63,304) 900×1272; centred on the hook axis x 513",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "logo",
+          "kind": "logo",
+          "box": {
+            "x": 96,
+            "y": 272,
+            "w": 150,
+            "h": 119
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "stacked off-white 150×119 at (96,272) — inside the grid crop",
+          "file": "brand/logo-stacked-reversed-offwhite.png"
+        },
+        {
+          "id": "hook-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1124,
+            "w": 834,
+            "h": 282.7
+          },
+          "status": "fixed",
+          "note": "x 96–930, top 1124",
+          "required": false
+        },
+        {
+          "id": "hook",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1124,
+            "w": 834,
+            "h": 282.7
+          },
+          "ink": {
+            "x": 192,
+            "y": 1129,
+            "w": 642,
+            "h": 279
+          },
+          "style": "Lyon Black 124 / 1.14 off-white, #79689C under-bars",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 24,
+          "sample": true,
+          "sample_text": "ليه بنخاف\nنكون لوحدنا؟"
+        }
+      ],
+      "files": {
+        "html": "templates/video/R01.html",
+        "png": "exports/R01.png",
+        "annotated": "exports/R01.annotated.png",
+        "prompt": "prompts/R01.md"
+      }
+    },
+    {
+      "name": "Reel Hook Overlay",
+      "group": "Reels",
+      "type": "overlay",
+      "purpose": "The hook text on top of the video for the first ~3 seconds — readable on any footage",
+      "use_cases": [
+        "first 3 s of every Reel",
+        "episode clips (with K06 colours)"
+      ],
+      "ground": "transparent (video underneath)",
+      "exports": {
+        "transparent": "exports/overlays/R03-overlay-transparent.png"
+      },
+      "fixed": [
+        "one block per line",
+        "off-white + one blush accent",
+        "inside the Reels safe zone"
+      ],
+      "adaptable": [
+        "text",
+        "top/centre placement"
+      ],
+      "optional": [
+        "blush accent line"
+      ],
+      "id": "R03",
+      "elements": [
+        {
+          "id": "video-frame",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1920
+          },
+          "status": "adaptable",
+          "note": "PREVIEW ONLY — sample frame, hidden in the transparent export",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "hook",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 300,
+            "w": 834,
+            "h": 275.6
+          },
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 24,
+          "note": "stack centred on x 513 (band 96–930), top 300: each line its own Off-White rounded block (radius 22, padding 6/32/0, soft lavender shadow), Lyon Black 96/1.3 plum-deep; the key line on a Soft Blush block; 14px between blocks. Move to the centre band (top ~800) only if a face sits in the top third.",
+          "sample": true,
+          "sample_text": "ليه بنخاف\nنكون لوحدنا؟"
+        }
+      ],
+      "files": {
+        "html": "templates/video/R03.html",
+        "png": "exports/R03.png",
+        "annotated": "exports/R03.annotated.png",
+        "prompt": "prompts/R03.md"
+      }
+    },
+    {
+      "name": "Captions + Lower Third",
+      "group": "Reels",
+      "type": "overlay",
+      "purpose": "Name strip for the first seconds + the caption style for the whole talking video",
+      "use_cases": [
+        "talking-head Reels",
+        "podcast clips"
+      ],
+      "ground": "transparent (video underneath)",
+      "exports": {
+        "transparent": "exports/overlays/R04-overlay-transparent.png"
+      },
+      "fixed": [
+        "caption position y 1250–1480",
+        "#79689C blocks + off-white text",
+        "blush active word",
+        "lower third left"
+      ],
+      "adaptable": [
+        "caption text"
+      ],
+      "optional": [
+        "active-word highlight"
+      ],
+      "id": "R04",
+      "elements": [
+        {
+          "id": "video-frame",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1920
+          },
+          "status": "adaptable",
+          "note": "PREVIEW ONLY",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "lower-third",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1036,
+            "w": 335.4,
+            "h": 128
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "Off-White pill at (96,1036), padding 14/36/14/18, shadow; gradient phoenix 64×100 + 'ياسمين نصر' Lyon Medium 42 plum + 'كوتش تفكير حسّي' Tajawal Medium 26 lavender-deep. Left side on purpose: Instagram's buttons cover the right at this height. Show 0–4 s, fade in/out 300 ms."
+        },
+        {
+          "id": "captions",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1250,
+            "w": 834,
+            "h": 189
+          },
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 40,
+          "note": "centred on x 513, top 1250: Tajawal Bold 54/1.75 Off-White on #79689C blocks (radius 14, padding 6/20/2, per line); the word being spoken on a Soft Blush chip with plum-deep text. Max 2 lines, ~6–8 words per screen.",
+          "sample": true,
+          "sample_text": "الوحدة مش عقاب… دي مساحة ترجعي فيها لنفسك"
+        }
+      ],
+      "files": {
+        "html": "templates/video/R04.html",
+        "png": "exports/R04.png",
+        "annotated": "exports/R04.annotated.png",
+        "prompt": "prompts/R04.md"
+      }
+    },
+    {
+      "name": "Episode Clip Hook (9:16)",
+      "group": "Podcast · كرمة",
+      "type": "frame+overlay",
+      "purpose": "First frame / first 3 s of a vertical clip cut from the episode: podcast badge + hook",
+      "use_cases": [
+        "every vertical clip from a كرمة episode"
+      ],
+      "ground": "the clip itself + lavender shade from 45% down",
+      "exports": {
+        "transparent": "exports/overlays/K06-overlay-transparent.png"
+      },
+      "fixed": [
+        "badge top-left on #79689C capsule",
+        "hook blocks inside the Reels safe zone",
+        "lavender shade at the bottom"
+      ],
+      "adaptable": [
+        "hook",
+        "clip"
+      ],
+      "optional": [],
+      "id": "K06",
+      "elements": [
+        {
+          "id": "video-frame",
+          "kind": "image",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1920
+          },
+          "status": "adaptable",
+          "note": "PREVIEW — the clip's frame",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "frame-shade",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1920
+          },
+          "status": "fixed",
+          "note": "lavender 0% at 45% → 55% at 70% → 85% at bottom",
+          "required": false
+        },
+        {
+          "id": "podcast-badge",
+          "kind": "logo",
+          "box": {
+            "x": 96,
+            "y": 240,
+            "w": 409.2,
+            "h": 131
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "#79689C capsule top-left at (96,240): off-white show logo 180×111 + off-white 'الحلقة NN' pill; never over the face",
+          "file": "brand/podcast-logo-karma-offwhite.png"
+        },
+        {
+          "id": "hook",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1080,
+            "w": 834,
+            "h": 265.2
+          },
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 26,
+          "note": "centred on x 513, top 1080: line blocks — first #79689C with off-white Lyon Black 92, key line Off-White with plum-deep",
+          "sample": true,
+          "sample_text": "إنتي مش أنانية\nلما تختاري نفسك"
+        }
+      ],
+      "files": {
+        "html": "templates/podcast/K06.html",
+        "png": "exports/K06.png",
+        "annotated": "exports/K06.annotated.png",
+        "prompt": "prompts/K06.md"
+      }
+    },
+    {
+      "name": "New Episode Story (9:16)",
+      "group": "Podcast · كرمة",
+      "type": "static",
+      "purpose": "Story announcing a new episode, with room for Instagram's link sticker",
+      "use_cases": [
+        "launch day story",
+        "reminder story"
+      ],
+      "ground": "Muted Lavender + Soft Blush glow",
+      "image": {
+        "role": "host",
+        "frame": {
+          "x": 203,
+          "y": 640,
+          "w": 620,
+          "h": 876
+        },
+        "treatment": "Yasmin cut-out, grayscale, mask 50% → 72%",
+        "generation_prompt": "never generate"
+      },
+      "fixed": [
+        "حلقة جديدة pill → show logo → Yasmin → episode pill → title → sticker space"
+      ],
+      "adaptable": [
+        "title",
+        "episode number"
+      ],
+      "optional": [],
+      "axis": "all content centred on x 513 (centre of 96–930)",
+      "id": "K09",
+      "elements": [
+        {
+          "id": "glow",
+          "kind": "background",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 1080,
+            "h": 1920
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "new-tag",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 270,
+            "w": 834,
+            "h": 54
+          },
+          "style": "Soft Blush pill, Tajawal Bold 32 plum-deep 'حلقة جديدة'",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "show-logo",
+          "kind": "logo",
+          "box": {
+            "x": 303,
+            "y": 356,
+            "w": 420,
+            "h": 258
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "420×258 centred on x 513 at y 356",
+          "file": "brand/podcast-logo-karma-offwhite.png"
+        },
+        {
+          "id": "photo",
+          "kind": "portrait",
+          "box": {
+            "x": 203,
+            "y": 640,
+            "w": 620,
+            "h": 876
+          },
+          "status": "adaptable",
+          "required": false,
+          "sample": true,
+          "sample_text": ""
+        },
+        {
+          "id": "episode-number",
+          "kind": "label",
+          "box": {
+            "x": 96,
+            "y": 1120,
+            "w": 834,
+            "h": 48
+          },
+          "style": "Off-White pill, Tajawal Bold 30 plum-deep",
+          "status": "fixed",
+          "required": true
+        },
+        {
+          "id": "title-block",
+          "kind": "shape",
+          "box": {
+            "x": 96,
+            "y": 1196,
+            "w": 834,
+            "h": 228
+          },
+          "status": "fixed",
+          "required": false
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1196,
+            "w": 834,
+            "h": 228
+          },
+          "ink": {
+            "x": 219,
+            "y": 1210,
+            "w": 588,
+            "h": 239
+          },
+          "style": "Lyon Black 100 / 1.14 off-white, #79689C under-bars",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 26,
+          "sample": true,
+          "sample_text": "الحب مش إنك\nتنسي نفسك"
+        },
+        {
+          "id": "link-sticker-area",
+          "kind": "shape",
+          "box": {
+            "x": 263,
+            "y": 1478,
+            "w": 500,
+            "h": 96
+          },
+          "status": "fixed",
+          "note": "500×96 at (263,1478): keep EMPTY for Instagram's link sticker — the dashed guide is not exported in the final",
+          "required": false
+        }
+      ],
+      "files": {
+        "html": "templates/podcast/K09.html",
+        "png": "exports/K09.png",
+        "annotated": "exports/K09.annotated.png",
+        "prompt": "prompts/K09.md"
+      }
+    },
+    {
+      "name": "Audiogram (9:16)",
+      "group": "Podcast · كرمة",
+      "type": "frame",
+      "purpose": "Audio-only clips (for audio platforms later): cover art, episode, waveform, captions",
+      "use_cases": [
+        "audio snippets when the podcast reaches Spotify/Apple"
+      ],
+      "ground": "Muted Lavender → #9A8ABF",
+      "image": null,
+      "fixed": [
+        "cover art on top",
+        "waveform",
+        "caption style"
+      ],
+      "adaptable": [
+        "episode info",
+        "captions"
+      ],
+      "optional": [],
+      "id": "K07",
+      "elements": [
+        {
+          "id": "cover-art",
+          "kind": "logo",
+          "box": {
+            "x": 153,
+            "y": 260,
+            "w": 720,
+            "h": 720
+          },
+          "status": "fixed",
+          "required": true,
+          "note": "K01 at 720×720, radius 40, (153,260), shadow",
+          "file": "exports/K01.png"
+        },
+        {
+          "id": "episode-info",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1010,
+            "w": 834,
+            "h": 118.6
+          },
+          "style": "title Lyon Medium 52 off-white + 'الحلقة NN' off-white pill",
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 1,
+          "max_chars": 28
+        },
+        {
+          "id": "waveform",
+          "kind": "shape",
+          "box": {
+            "x": 153,
+            "y": 1170,
+            "w": 720,
+            "h": 150
+          },
+          "status": "adaptable",
+          "required": true,
+          "note": "40 rounded bars 10px wide across x 153–873, y 1170–1320; played part Soft Blush, rest off-white 90%; animate with the audio"
+        },
+        {
+          "id": "captions",
+          "kind": "text",
+          "box": {
+            "x": 96,
+            "y": 1340,
+            "w": 834,
+            "h": 74.8
+          },
+          "status": "adaptable",
+          "required": true,
+          "max_lines": 2,
+          "max_chars": 40,
+          "note": "R04 caption style at 44px: off-white on #79689C blocks",
+          "sample": true,
+          "sample_text": "إنتي تستاهلي حب ما يطلبش منك تختفي"
+        }
+      ],
+      "files": {
+        "html": "templates/podcast/K07.html",
+        "png": "exports/K07.png",
+        "annotated": "exports/K07.annotated.png",
+        "prompt": "prompts/K07.md"
+      }
+    }
+  ],
+  "podcast": {
+    "name": "كرمة بودكاست",
+    "logos": [
+      "brand/podcast-logo-karma-lavender.png",
+      "brand/podcast-logo-karma-offwhite.png"
+    ],
+    "platforms_now": [
+      "YouTube"
+    ],
+    "format": "video podcast; audio platforms later",
+    "host": "Yasmin Nasr (solo)"
+  }
+}

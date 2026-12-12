@@ -1,0 +1,11 @@
+{"name":"Phoenix Statement","group":"Statements & reflection","purpose":"One strong belief or philosophy line, held by the rising phoenix","use_cases":["Yasmin's philosophy","beliefs from the Tribe Thesis","reframes of shame/guilt"],"type":"static","language_variants":["ar (built)","en (LTR: centred layout unchanged, en-display 96 / en-body 36)"],"ground":"offwhite","image":null,
+"elements":{
+"phoenix-watermark":{"kind":"background","file":"brand/symbol-phoenix-gradient.png","status":"fixed","note":"whole symbol, never cropped, 678x1060 centred at x 201, y 168, opacity 13%; ends above logo clear space"},
+"series-label":{"kind":"label","style":"ar-label + blush dot","status":"fixed","required":true,"max_chars":20,"note":"centred top"},
+"statement-block":{"kind":"shape","status":"fixed","note":"flex container y 248–1216, content centred both ways"},
+"statement":{"kind":"text","style":"ar-display centred","status":"adaptable","required":true,"max_lines":3,"max_chars":45,"note":"max width 792; break lines by meaning"},
+"support-line":{"kind":"text","style":"ar-body in lavender-deep, centred","status":"optional","max_lines":2,"max_chars":60,"note":"48px below statement, max width 760"},
+"logo":{"kind":"logo","file":"brand/logo-horizontal-gradient.png","status":"fixed","required":true}},
+"fixed":["whole phoenix watermark centred at 13%","centred composition","series label top-centre","logo bottom-centre"],
+"adaptable":["statement 2-3 lines","series name"],
+"optional":["support line","series label"]}

@@ -1,0 +1,149 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/S04.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "halo",
+      "box": {
+        "x": 90,
+        "y": 270,
+        "w": 900,
+        "h": 900
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "series-label",
+      "box": {
+        "x": 458.58,
+        "y": 96,
+        "w": 162.84,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "كرّري معايا",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "affirmation-block",
+      "box": {
+        "x": 96,
+        "y": 248,
+        "w": 888,
+        "h": 968
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "أنا أستاهل حب\nهادي وآمن.\n\nخدي نفس عميق… وقوليها بصوت عالي.",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "affirmation",
+      "box": {
+        "x": 274.39,
+        "y": 550.61,
+        "w": 531.23,
+        "h": 280.78
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "أنا أستاهل حب\nهادي وآمن.",
+      "font_family": "Lyon",
+      "font_size": 104,
+      "font_weight": "500",
+      "line_height": "140.4px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true,
+      "ink": {
+        "x": 278,
+        "y": 565,
+        "w": 524,
+        "h": 267
+      }
+    },
+    {
+      "id": "breath-cue",
+      "box": {
+        "x": 316.94,
+        "y": 871.39,
+        "w": 446.14,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "خدي نفس عميق… وقوليها بصوت عالي.",
+      "font_family": "Tajawal",
+      "font_size": 28,
+      "font_weight": "400",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

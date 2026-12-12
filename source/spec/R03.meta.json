@@ -1,0 +1,41 @@
+{
+ "name": "Reel Hook Overlay",
+ "group": "Reels",
+ "type": "overlay",
+ "purpose": "The hook text on top of the video for the first ~3 seconds — readable on any footage",
+ "use_cases": [
+  "first 3 s of every Reel",
+  "episode clips (with K06 colours)"
+ ],
+ "ground": "transparent (video underneath)",
+ "exports": {
+  "transparent": "exports/overlays/R03-overlay-transparent.png"
+ },
+ "elements": {
+  "video-frame": {
+   "kind": "image",
+   "status": "adaptable",
+   "note": "PREVIEW ONLY — sample frame, hidden in the transparent export"
+  },
+  "hook": {
+   "kind": "text",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 24,
+   "note": "stack centred on x 513 (band 96–930), top 300: each line its own Off-White rounded block (radius 22, padding 6/32/0, soft lavender shadow), Lyon Black 96/1.3 plum-deep; the key line on a Soft Blush block; 14px between blocks. Move to the centre band (top ~800) only if a face sits in the top third."
+  }
+ },
+ "fixed": [
+  "one block per line",
+  "off-white + one blush accent",
+  "inside the Reels safe zone"
+ ],
+ "adaptable": [
+  "text",
+  "top/centre placement"
+ ],
+ "optional": [
+  "blush accent line"
+ ]
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>S04 · Affirmation — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* ground: brand gradient, blush (bottom-left) → lavender (top-right), 45° */
+  body{background:linear-gradient(45deg,#ECBCBA 0%,#D9B6CC 45%,#A696C8 100%)}
+  /* halo: a soft off-white light the affirmation rises inside */
+  .halo{position:absolute;left:90px;top:270px;width:900px;height:900px;border-radius:50%;
+    background:radial-gradient(circle at 50% 50%,rgba(241,242,242,.92) 0%,rgba(241,242,242,.75) 45%,rgba(241,242,242,0) 70%)}
+  .series{right:50%;transform:translateX(50%)}
+  .series .dot{background:var(--offwhite)}
+  .series .ar-label{color:var(--plum)}
+  .aff{position:absolute;left:var(--m);right:var(--m);top:248px;bottom:224px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .aff .ar-display{max-width:720px}
+  .aff .ar-caption{margin-top:40px;color:var(--plum);max-width:600px}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="halo" data-el="halo"></div>
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="ar ar-label" lang="ar">كرّري معايا</span>
+  </div>
+
+  <div class="aff" data-el="affirmation-block">
+    <p class="ar ar-display balance" data-el="affirmation" data-ink data-sample lang="ar">أنا أستاهل حب<br>هادي وآمن.</p>
+    <p class="ar ar-caption balance" data-el="breath-cue" data-sample lang="ar">خدي نفس عميق… وقوليها بصوت عالي.</p>
+  </div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-reversed-offwhite.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+{"name":"Masterclass Invitation","group":"Offers & invitations","purpose":"Invite to a masterclass, live session or free discovery calls: Yasmin's face, the title, the when/where, one CTA — in the house frame","use_cases":["free masterclass","live sessions","free coaching calls","workshops"],"type":"static","language_variants":["ar (built)","en (same centred layout)"],"ground":"studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+"image":{"role":"humanises — Yasmin as host","frame":{"x":200,"y":72,"w":680,"h":961},"focal":{"x":380,"y":160,"w":360,"h":360},"quiet_areas":[{"x":96,"y":672,"w":888,"h":672}],"treatment":"Yasmin cut-out, grayscale, contained top-anchored in the frame; mask opaque to 50% → transparent at 70% (she fades out above the kicker)","generation_prompt":"never generate — use a supplied photo of Yasmin, background removed"},
+"elements":{
+"photo":{"kind":"portrait","status":"adaptable","note":"cut-out of Yasmin, face between y 160 and 560"},
+"house-frame":{"kind":"background","file":"brand/frame-layout-gradient.png","status":"fixed","note":"Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo."},
+"kicker":{"kind":"label","style":"off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8","status":"fixed","required":true,"max_chars":30,"note":"event type · format"},
+"title-block":{"kind":"shape","status":"fixed"},
+"title":{"kind":"text","style":"Lyon Black 112 / 1.14 off-white, #79689C under-bars 58–86% (as P01-E)","status":"adaptable","required":true,"max_lines":2,"max_chars":26},
+"details-card":{"kind":"shape","status":"adaptable","required":true,"note":"off-white card 888x152 radius 32 at y 1056; 3 equal columns: label Tajawal Medium 26 lavender-deep + value Lyon Medium 40 plum; values max 16 chars each (date / time / place). 2 columns if only two facts."},
+"cta":{"kind":"text","style":"Tajawal Bold 34 plum-deep, centred","status":"fixed","required":true,"max_chars":32,"note":"single action"}},
+"fixed":["house frame layer","kicker pill → barred title → details card → CTA","Yasmin cut-out fading above the kicker"],
+"adaptable":["title","date/time/place values","kicker and CTA wording"],
+"optional":["2-column details","price in place of 'المكان' for paid events"]}

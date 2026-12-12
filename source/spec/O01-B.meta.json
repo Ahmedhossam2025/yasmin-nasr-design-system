@@ -1,0 +1,104 @@
+{
+ "name": "Masterclass Invitation · B Side portrait + icon list + full button",
+ "group": "Offers & invitations",
+ "purpose": "Invitation with Yasmin on the end side and the title on the start side; details as an icon list; a strong full-width CTA button",
+ "use_cases": [
+  "free masterclass",
+  "live sessions",
+  "free coaching calls",
+  "workshops"
+ ],
+ "type": "static",
+ "language_variants": [
+  "ar (built)",
+  "en (same centred layout)"
+ ],
+ "ground": "studio grey #C9C9C9 + photo + brand/frame-layout-gradient.png",
+ "image": {
+  "role": "humanises — Yasmin as host",
+  "frame": {
+   "x": -70,
+   "y": 216,
+   "w": 620,
+   "h": 877
+  },
+  "focal": {
+   "x": 380,
+   "y": 160,
+   "w": 360,
+   "h": 360
+  },
+  "quiet_areas": [
+   {
+    "x": 96,
+    "y": 672,
+    "w": 888,
+    "h": 672
+   }
+  ],
+  "treatment": "Yasmin cut-out, grayscale, on the LEFT (end side), mask opaque to 55% → transparent at 78%",
+  "generation_prompt": "never generate — use a supplied photo of Yasmin, background removed"
+ },
+ "elements": {
+  "photo": {
+   "kind": "portrait",
+   "status": "adaptable"
+  },
+  "house-frame": {
+   "kind": "background",
+   "file": "brand/frame-layout-gradient.png",
+   "status": "fixed",
+   "note": "Yasmin's layout file 1:1 at (0,0): gradient + logo lockup. No other logo."
+  },
+  "title-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "start-side column x 484–984 (w 500), top 288, right-aligned: kicker pill then title 32px below"
+  },
+  "kicker": {
+   "kind": "label",
+   "style": "off-white pill, Tajawal Bold 30 plum-deep, padding 12/32/8",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 30,
+   "note": "event type · format"
+  },
+  "title": {
+   "kind": "text",
+   "style": "Lyon Black 96 / 1.16 off-white, #79689C under-bars",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 3,
+   "max_chars": 24,
+   "note": "one word or short phrase per line"
+  },
+  "details-list": {
+   "kind": "shape",
+   "status": "adaptable",
+   "required": true,
+   "note": "from y 872, rows 88 tall 12 apart: 80px off-white circle with lavender-deep line icon (44px) + value Lyon Medium 44 plum-deep (+ optional note Tajawal Medium 28 plum-deep). 2–4 rows."
+  },
+  "cta-button": {
+   "kind": "shape",
+   "status": "fixed",
+   "required": true,
+   "note": "off-white pill 888x112 at y 1208, soft lavender shadow; Tajawal Bold 40 plum-deep + lavender-deep arrow ←"
+  }
+ },
+ "fixed": [
+  "house frame",
+  "portrait on end side / title column on start side",
+  "icon list",
+  "full-width plum CTA button"
+ ],
+ "adaptable": [
+  "title",
+  "date/time/place values",
+  "kicker and CTA wording"
+ ],
+ "optional": [
+  "4th row/card for price",
+  "note under time (e.g. بتوقيت القاهرة)"
+ ],
+ "variant_of": "O01"
+}

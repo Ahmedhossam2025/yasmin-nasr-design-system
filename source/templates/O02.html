@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>O02 · Guide / Program — Yasmin Nasr</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  /* top stage: blush panel the guide sits on */
+  .stage{position:absolute;left:0;top:0;width:1080px;height:800px;background:var(--blush);border-radius:0 0 80px 80px}
+  .series{right:var(--m)}
+  .series .dot{background:var(--offwhite)}
+  .series .ar-label{color:var(--plum)}
+  /* guide mockup — built live from brand parts: page block + cover + spine + sheen + contact shadow */
+  .mock{position:absolute;left:300px;top:148px;width:480px;height:600px}
+  .floor{position:absolute;left:30px;right:10px;bottom:-14px;height:44px;border-radius:50%;
+    background:radial-gradient(ellipse at center,rgba(110,95,148,.38) 0%,rgba(110,95,148,0) 70%);filter:blur(4px)}
+  .tilt{position:absolute;inset:0;transform:rotate(-3deg)}
+  .pages{position:absolute;left:-14px;top:12px;width:452px;height:576px;border-radius:10px 6px 6px 10px;
+    background:repeating-linear-gradient(90deg,#F7F4F2 0px,#F7F4F2 2px,#E6DFE0 2px,#E6DFE0 3px);
+    box-shadow:0 2px 0 #D9D1D3}
+  .pages:after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:12px;border-radius:0 0 6px 10px;
+    background:repeating-linear-gradient(180deg,#F7F4F2 0px,#F7F4F2 2px,#E3DCDD 2px,#E3DCDD 3px)}
+  .cover{position:absolute;left:0;top:0;width:452px;height:576px;border-radius:6px 18px 18px 6px;overflow:hidden;
+    background:linear-gradient(160deg,#BCB0DA 0%,#A696C8 50%,#9384B9 100%);color:var(--plum-deep);
+    box-shadow:18px 26px 44px rgba(110,95,148,.30),inset 0 0 0 1px rgba(255,255,255,.12)}
+  .cover .ghost{position:absolute;left:-60px;top:120px;width:380px;height:595px;opacity:.22}
+  .cover .ghost img{width:100%;height:100%;display:block}
+  .cover .spine{position:absolute;right:0;top:0;width:26px;height:100%;
+    background:linear-gradient(90deg,rgba(110,95,148,.05) 0%,rgba(255,255,255,.22) 30%,rgba(110,95,148,.40) 60%,rgba(110,95,148,.18) 100%)}
+  .cover .sheen{position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.28) 0%,rgba(255,255,255,0) 40%)}
+  .cover .in{position:absolute;left:40px;right:62px;top:56px;bottom:44px;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .cover .tag{display:inline-block;background:var(--offwhite);color:var(--plum-deep);border-radius:999px;padding:8px 22px 4px;
+    font-family:"Tajawal";font-weight:700;font-size:22px;line-height:1.4}
+  .cover .bt{font-family:"Lyon";font-weight:500;font-size:62px;line-height:1.25;margin-top:56px}
+  .cover .bs{font-family:"Tajawal";font-weight:500;font-size:26px;line-height:1.5;margin-top:24px;color:var(--plum-deep)}
+  .cover .au{margin-top:auto;font-family:"Lyon";font-weight:400;font-size:28px;line-height:1.3;color:rgba(47,39,66,.8)}
+  /* below the stage */
+  .copy{position:absolute;left:var(--m);right:var(--m);top:840px;text-align:center}
+  .copy .ar-h1{font-size:80px}
+  .copy .sub{margin-top:16px;font-family:"Tajawal";font-weight:500;font-size:36px;line-height:1.5;color:var(--lavender-deep)}
+  .cta{position:absolute;left:180px;right:180px;top:1140px;height:104px;border-radius:999px;background:var(--lavender);
+    display:flex;align-items:center;justify-content:center;gap:20px;color:var(--plum-deep)}
+  .cta .t{font-family:"Tajawal";font-weight:700;font-size:38px;line-height:1;padding-top:6px}
+  .cta .arr{font-family:"Tajawal";font-weight:700;font-size:42px;line-height:1;color:var(--offwhite)}
+</style>
+</head>
+<body data-canvas="1080x1440">
+
+  <div class="stage" data-el="blush-stage"></div>
+
+  <div class="series" data-el="series-label">
+    <span class="dot"></span>
+    <span class="ar ar-label" lang="ar">هدية مجانية</span>
+  </div>
+
+  <div class="mock" data-el="guide-cover" data-sample>
+    <div class="floor"></div>
+    <div class="tilt">
+      <div class="pages"></div>
+      <div class="cover">
+        <div class="ghost"><img src="../brand/symbol-phoenix-offwhite.png" alt=""></div>
+        <div class="in">
+          <span class="ar tag" lang="ar">دليل مجاني</span>
+          <div class="ar bt" lang="ar">اكسري دايرة<br>الاعتمادية</div>
+          <div class="ar bs" lang="ar">5 عوائق خفية مخلياكي محلّك</div>
+          <div class="ar au" lang="ar">ياسمين نصر</div>
+        </div>
+        <div class="spine"></div>
+        <div class="sheen"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copy" data-el="copy-block">
+    <p class="ar ar-h1 balance" data-el="headline" data-ink data-sample lang="ar">5 عوائق خفية<br>مخلياكي محلّك</p>
+    <p class="ar sub balance" data-el="subtitle" data-sample lang="ar">اعرفيها… وابدئي تتحرري منها النهارده.</p>
+  </div>
+
+  <div class="cta" data-el="cta-button" data-sample><span class="ar t" lang="ar">حمّلي الدليل مجانًا</span><span class="arr">←</span></div>
+
+  <div class="logo" data-el="logo"><img src="../brand/logo-horizontal-gradient.png" alt="Yasmin Nasr"></div>
+
+</body>
+</html>

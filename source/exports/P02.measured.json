@@ -1,0 +1,215 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/P02.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "series-label",
+      "box": {
+        "x": 782.42,
+        "y": 96,
+        "w": 201.58,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "قصص تعافي",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "quote-block",
+      "box": {
+        "x": 96,
+        "y": 360,
+        "w": 888,
+        "h": 411.56
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "كنت فاكرة إن الحب يعني إني أنسى نفسي. مع ياسمين اتعلّمت إن أول حب لازم يكون لنفسي.\n\nالنتيجة:\nبقيت أقول «لأ» من غير ذنب",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "testimonial",
+      "box": {
+        "x": 96,
+        "y": 360,
+        "w": 888,
+        "h": 297.56
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "كنت فاكرة إن الحب يعني إني أنسى نفسي. مع ياسمين اتعلّمت إن أول حب لازم يكون لنفسي.",
+      "font_family": "Lyon",
+      "font_size": 64,
+      "font_weight": "400",
+      "line_height": "99.2px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true,
+      "ink": {
+        "x": 348,
+        "y": 381,
+        "w": 639,
+        "h": 275
+      }
+    },
+    {
+      "id": "result-pill",
+      "box": {
+        "x": 465.81,
+        "y": 705.56,
+        "w": 518.19,
+        "h": 66
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "النتيجة:\nبقيت أقول «لأ» من غير ذنب",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    },
+    {
+      "id": "client",
+      "box": {
+        "x": 572.23,
+        "y": 968,
+        "w": 411.77,
+        "h": 112
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "س.م\nسارة م.\nخريجة برنامج الـ 3 شهور",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "initials",
+      "box": {
+        "x": 872,
+        "y": 968,
+        "w": 112,
+        "h": 112
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "س.م",
+      "font_family": "Lyon",
+      "font_size": 44,
+      "font_weight": "500",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true
+    },
+    {
+      "id": "client-name",
+      "box": {
+        "x": 572.23,
+        "y": 974.41,
+        "w": 271.77,
+        "h": 57.19
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "سارة م.",
+      "font_family": "Lyon",
+      "font_size": 44,
+      "font_weight": "500",
+      "line_height": "57.2px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "client-context",
+      "box": {
+        "x": 572.23,
+        "y": 1031.59,
+        "w": 271.77,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "خريجة برنامج الـ 3 شهور",
+      "font_family": "Tajawal",
+      "font_size": 28,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(241, 242, 242)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}

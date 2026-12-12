@@ -1,0 +1,62 @@
+{
+ "name": "Episode Quote",
+ "group": "Podcast · كرمة",
+ "purpose": "One strong line from an episode, sourced to the episode — drives viewers to YouTube",
+ "use_cases": [
+  "quote from each episode",
+  "carousel slide 1 of an episode recap"
+ ],
+ "type": "static",
+ "ground": "Off-White; blush-tint quote panel",
+ "image": null,
+ "elements": {
+  "show-logo": {
+   "kind": "logo",
+   "file": "brand/podcast-logo-karma-lavender.png",
+   "status": "fixed",
+   "required": true,
+   "note": "330×203 centred at y 112 (lavender version on off-white)"
+  },
+  "quote-panel": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "blush-tint #F6DEDD, radius 56, (96,392) 888×720, content centred, padding 0 80"
+  },
+  "quote": {
+   "kind": "text",
+   "style": "Lyon Regular 72 / 1.5 plum, centred, in « »",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 4,
+   "max_chars": 90
+  },
+  "speaker": {
+   "kind": "text",
+   "style": "Tajawal Medium 32 lavender-deep",
+   "status": "fixed",
+   "required": true
+  },
+  "source-chip": {
+   "kind": "label",
+   "style": "#79689C pill 68 tall, play-screen icon + 'من الحلقة NN · على يوتيوب' Tajawal Bold 30 off-white",
+   "status": "fixed",
+   "required": true
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true
+  }
+ },
+ "fixed": [
+  "show logo top",
+  "blush-tint quote panel",
+  "source chip",
+  "Yasmin Nasr logo bottom-centre"
+ ],
+ "adaptable": [
+  "quote"
+ ],
+ "optional": []
+}

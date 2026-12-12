@@ -1,0 +1,91 @@
+{
+ "name": "What We Say / What We Feel (English)",
+ "group": "Educational",
+ "purpose": "Reveal the real feeling hidden under a sentence people say out loud (Pain Language Grid)",
+ "use_cases": [
+  "Pain Language Grid entries",
+  "recognition posts",
+  "series ما وراء الكلام"
+ ],
+ "type": "static",
+ "language_variants": [
+  "en (LTR mirror of E01)"
+ ],
+ "ground": "offwhite",
+ "image": null,
+ "elements": {
+  "series-label": {
+   "kind": "label",
+   "style": "en-label + blush dot 14px",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 20,
+   "note": "top-left (LTR start)"
+  },
+  "say-block": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "container: say-label + say-text, right-aligned"
+  },
+  "say-label": {
+   "kind": "label",
+   "style": "en-label",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 20
+  },
+  "say-text": {
+   "kind": "text",
+   "style": "en-display",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 2,
+   "max_chars": 36,
+   "note": "sentence in curly quotes “ ”, 1-2 lines"
+  },
+  "feel-card": {
+   "kind": "shape",
+   "status": "fixed",
+   "note": "blush field, radius 40, padding 56/64/64, 96px below say-text; height adapts to content; flow centred in y 248–1216"
+  },
+  "feel-label": {
+   "kind": "label",
+   "style": "en-label in plum (on blush)",
+   "status": "fixed",
+   "required": true,
+   "max_chars": 24
+  },
+  "feel-text": {
+   "kind": "text",
+   "style": "en-h2",
+   "status": "adaptable",
+   "required": true,
+   "max_lines": 4,
+   "max_chars": 100,
+   "note": "what they really feel, first person, 2-4 lines"
+  },
+  "logo": {
+   "kind": "logo",
+   "file": "brand/logo-horizontal-gradient.png",
+   "status": "fixed",
+   "required": true
+  }
+ },
+ "fixed": [
+  "series label top-left",
+  "label → statement → blush card order, 96px gap",
+  "logo bottom-centre 200x64",
+  "96px margins",
+  "plum ink, lavender-deep labels"
+ ],
+ "adaptable": [
+  "say-text 1-2 lines",
+  "feel-text 2-4 lines (card grows upward; whole flow re-centres between y 248 and 1216)",
+  "series name"
+ ],
+ "optional": [
+  "series label can be removed for one-off posts"
+ ],
+ "variant_of": "E01",
+ "language": "en"
+}

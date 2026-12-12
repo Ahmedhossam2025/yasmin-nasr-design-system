@@ -1,0 +1,193 @@
+{
+  "template_file": "/home/claude/sts-yasmin-nasr/templates/E02.html",
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  },
+  "elements": [
+    {
+      "id": "plum-band",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1080,
+        "h": 584
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    },
+    {
+      "id": "series-label",
+      "box": {
+        "x": 840.53,
+        "y": 96,
+        "w": 143.47,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "يعني إيه؟",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "term",
+      "box": {
+        "x": 96,
+        "y": 371.61,
+        "w": 888,
+        "h": 140.39
+      },
+      "ink_requested": true,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "الاعتمادية العاطفية",
+      "font_family": "Lyon",
+      "font_size": 104,
+      "font_weight": "500",
+      "line_height": "140.4px",
+      "letter_spacing": "normal",
+      "color": "rgb(47, 39, 66)",
+      "font_loaded": true,
+      "ink": {
+        "x": 341,
+        "y": 398,
+        "w": 637,
+        "h": 99
+      }
+    },
+    {
+      "id": "body-block",
+      "box": {
+        "x": 96,
+        "y": 664,
+        "w": 888,
+        "h": 483
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لما إحساسك بقيمتك وأمانك يبقى متعلّق بشخص تاني، لدرجة إنك تنسي نفسك واحتياجاتك.\n\nمن علاماتها\n1\nبتحسّي بالذنب لما تقولي «لأ»\n2\nمزاجك مربوط بمزاجه\n3\nبتخافي من الوحدة أكتر من الأذى",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "definition",
+      "box": {
+        "x": 96,
+        "y": 664,
+        "w": 888,
+        "h": 136
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "لما إحساسك بقيمتك وأمانك يبقى متعلّق بشخص تاني، لدرجة إنك تنسي نفسك واحتياجاتك.",
+      "font_family": "Tajawal",
+      "font_size": 40,
+      "font_weight": "400",
+      "line_height": "68px",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "points-label",
+      "box": {
+        "x": 96,
+        "y": 848,
+        "w": 888,
+        "h": 42
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "من علاماتها",
+      "font_family": "Tajawal",
+      "font_size": 30,
+      "font_weight": "500",
+      "line_height": "42px",
+      "letter_spacing": "normal",
+      "color": "rgb(110, 95, 148)",
+      "font_loaded": true
+    },
+    {
+      "id": "points",
+      "box": {
+        "x": 96,
+        "y": 906,
+        "w": 888,
+        "h": 241
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": true,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "1\nبتحسّي بالذنب لما تقولي «لأ»\n2\nمزاجك مربوط بمزاجه\n3\nبتخافي من الوحدة أكتر من الأذى",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": true
+    },
+    {
+      "id": "logo",
+      "box": {
+        "x": 440,
+        "y": 1280,
+        "w": 200,
+        "h": 64
+      },
+      "ink_requested": false,
+      "pair_of": null,
+      "sample": false,
+      "lang": "ar",
+      "dir": "rtl",
+      "text": "",
+      "font_family": "Times New Roman",
+      "font_size": 30,
+      "font_weight": "400",
+      "line_height": "normal",
+      "letter_spacing": "normal",
+      "color": "rgb(61, 51, 82)",
+      "font_loaded": null
+    }
+  ],
+  "pairs": [],
+  "warnings": []
+}
